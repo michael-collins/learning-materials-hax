@@ -10,7 +10,7 @@
   "metadata": {
     "pageType": "oer:article",
     "oerPlan": "DART 413:L08",
-    "published": true,
+    "published": false,
     "oerFields": {
       "courses": [
         {
@@ -30,10 +30,11 @@
     "created": 1791383988,
     "images": [],
     "videos": [],
-    "updated": 1791518067,
+    "updated": 1794617026,
     "locked": false,
     "status": "",
-    "icon": ""
+    "icon": "",
+    "overridePathauto": true
   },
   "content": "<p>Describe → analyze (technical) → interpret → suggest; time limits; the maker speaks last.</p>"
 }

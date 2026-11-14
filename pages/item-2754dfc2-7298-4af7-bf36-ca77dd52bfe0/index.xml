@@ -11,7 +11,7 @@
 <metadata>
 <pageType>oer:lesson</pageType>
 <oerPlan>DART 413:M10</oerPlan>
-<published>true</published>
+<published>false</published>
 <oerFields>
 <courses>
 <item>
@@ -47,10 +47,11 @@
 </images>
 <videos>
 </videos>
-<updated>1791518064</updated>
+<updated>1794616886</updated>
 <locked>false</locked>
 <status></status>
 <icon></icon>
+<overridePathauto>true</overridePathauto>
 </metadata>
 <content><![CDATA[<p>CNC relief/tile production; Project 2 crit; documentation of series work.</p><h2>Ideas</h2><p>Surface, relief, and scale; the object series as an argument.</p><h2>In class</h2><ul><li>Work (90 min)</li><li>crit (80 min)</li></ul>]]></content>
 </item>

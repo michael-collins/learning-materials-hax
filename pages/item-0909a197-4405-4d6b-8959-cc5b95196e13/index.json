@@ -10,7 +10,7 @@
   "metadata": {
     "pageType": "oer:activity",
     "oerPlan": "DART 413:A09",
-    "published": true,
+    "published": false,
     "oerFields": {
       "courses": [
         {
@@ -30,10 +30,11 @@
     "created": 1791383988,
     "images": [],
     "videos": [],
-    "updated": 1791518077,
+    "updated": 1794616748,
     "locked": false,
     "status": "",
-    "icon": ""
+    "icon": "",
+    "overridePathauto": true
   },
   "content": "<p>Using the template: the idea, the theme it answers, the processes and machines, a week-by-week production plan with machine time, the materials and cost, and what you don't yet know. Pitch it in five minutes.</p><h2>What to hand in</h2><ul><li>Proposal document</li><li>5-minute pitch</li></ul><h2>What you'll practise</h2><ul><li>Plan production realistically</li><li>Position the work</li></ul><p>Time: 1 week</p>"
 }

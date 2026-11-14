@@ -6,7 +6,7 @@
   "order": 47,
   "parent": "item-3e45e431-c085-4dba-9569-eb5b160ec3ee",
   "title": "Critical Making: Conceptual and Material Studies in Technology and Social Life",
-  "description": "",
+  "description": "Defines critical making — making as a way of thinking critically about technology; frames the final project.",
   "metadata": {
     "pageType": "oer:resource",
     "oerPlan": "DART 413:B12",
@@ -21,12 +21,19 @@
         }
       ],
       "date": "2011",
-      "publisher": "The Information Society"
+      "publisher": "The Information Society",
+      "courses": [
+        {
+          "page": "item-e09826f0-d716-4612-807a-2bbfcff22b36",
+          "version": ""
+        }
+      ]
     },
     "created": 1791383988,
     "images": [],
     "videos": [],
-    "updated": 1791383988
+    "updated": 1794617082,
+    "overridePathauto": true
   },
   "content": "<p>Ratto, M. (2011). Critical making: Conceptual and material studies in technology and social life. The Information Society, 27(4), 252–260. https://doi.org/10.1080/01972243.2011.583819</p>\n<p>Pages: 252–260 (9 pp)</p>\n"
 }

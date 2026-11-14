@@ -9,7 +9,7 @@
 <title>DART 413: Digital Fabrication Studio</title>
 <description>Digital Fabrication Studio, 4 credits.</description>
 <metadata>
-<published>true</published>
+<published>false</published>
 <hideInMenu>true</hideInMenu>
 <overridePathauto>true</overridePathauto>
 <oerFields>
@@ -22,7 +22,7 @@
 </oerFields>
 <pageType>oer:course-site</pageType>
 <created>1791560758</created>
-<updated>1792592652</updated>
+<updated>1794617119</updated>
 <images>
 </images>
 <videos>

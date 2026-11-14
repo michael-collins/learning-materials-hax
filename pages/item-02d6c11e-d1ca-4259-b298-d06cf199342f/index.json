@@ -18,7 +18,11 @@
     "created": 1791383990,
     "images": [],
     "videos": [],
-    "updated": 1791383990
+    "updated": 1794616995,
+    "locked": false,
+    "status": "",
+    "icon": "",
+    "overridePathauto": true
   },
   "content": "<oer-include page=\"item-441bb5a3-2bb6-4c4b-bee9-f9d78eadff4d\"></oer-include>"
 }

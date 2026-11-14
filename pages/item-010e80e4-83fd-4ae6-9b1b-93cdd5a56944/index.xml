@@ -11,7 +11,7 @@
 <metadata>
 <pageType>oer:article</pageType>
 <oerPlan>DART 413:L19</oerPlan>
-<published>true</published>
+<published>false</published>
 <oerFields>
 <courses>
 <item>
@@ -33,10 +33,11 @@
 </images>
 <videos>
 </videos>
-<updated>1791518093</updated>
+<updated>1794617038</updated>
 <locked>false</locked>
 <status></status>
 <icon></icon>
+<overridePathauto>true</overridePathauto>
 </metadata>
 <content><![CDATA[<p>Draft via R010.</p>]]></content>
 </item>

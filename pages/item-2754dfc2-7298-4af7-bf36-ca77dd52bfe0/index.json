@@ -10,7 +10,7 @@
   "metadata": {
     "pageType": "oer:lesson",
     "oerPlan": "DART 413:M10",
-    "published": true,
+    "published": false,
     "oerFields": {
       "courses": [
         {
@@ -43,10 +43,11 @@
     "created": 1791383988,
     "images": [],
     "videos": [],
-    "updated": 1791518064,
+    "updated": 1794616886,
     "locked": false,
     "status": "",
-    "icon": ""
+    "icon": "",
+    "overridePathauto": true
   },
   "content": "<p>CNC relief/tile production; Project 2 crit; documentation of series work.</p><h2>Ideas</h2><p>Surface, relief, and scale; the object series as an argument.</p><h2>In class</h2><ul><li>Work (90 min)</li><li>crit (80 min)</li></ul>"
 }

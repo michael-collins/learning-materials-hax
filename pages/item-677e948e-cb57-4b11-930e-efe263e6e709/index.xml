@@ -21,7 +21,11 @@
 </images>
 <videos>
 </videos>
-<updated>1791383990</updated>
+<updated>1794616957</updated>
+<locked>false</locked>
+<status></status>
+<icon></icon>
+<overridePathauto>true</overridePathauto>
 </metadata>
 <content><![CDATA[<oer-include page="item-c64e34a7-5763-4e28-b1e2-e9b87814daf8"></oer-include>]]></content>
 </item>

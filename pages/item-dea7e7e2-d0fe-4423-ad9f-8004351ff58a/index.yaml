@@ -12,7 +12,7 @@ description: >-
 metadata:
   pageType: oer:lesson
   oerPlan: DART 413:M06
-  published: true
+  published: false
   oerFields:
     courses:
       - page: item-e09826f0-d716-4612-807a-2bbfcff22b36
@@ -48,10 +48,11 @@ metadata:
   created: 1791383988
   images: []
   videos: []
-  updated: 1791518062
+  updated: 1794616873
   locked: false
   status: ''
   icon: ''
+  overridePathauto: true
 content: >-
   <p>How FDM works; slicing; orientation, supports, overhangs, wall thickness,
   infill; materials (PLA/PETG); mesh hygiene (manifold, normals, STL/3MF); the

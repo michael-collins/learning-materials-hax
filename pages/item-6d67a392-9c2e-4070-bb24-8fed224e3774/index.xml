@@ -11,7 +11,7 @@
 <metadata>
 <pageType>oer:quiz</pageType>
 <oerPlan>DART 413:quiz:M09</oerPlan>
-<published>true</published>
+<published>false</published>
 <oerFields>
 <license>CC BY 4.0</license>
 <authors>
@@ -48,10 +48,11 @@
 </images>
 <videos>
 </videos>
-<updated>1791518066</updated>
+<updated>1794617132</updated>
 <locked>false</locked>
 <status></status>
 <icon></icon>
+<overridePathauto>true</overridePathauto>
 </metadata>
 <content><![CDATA[<p>Check your understanding of CNC routing. Your answers aren't recorded.</p><multiple-choice question="In 2.5D milling, what can't a straight end mill cut, whatever the toolpath?" single-option="" randomize="">
   <input type="checkbox" value="An inside corner sharper than the bit's radius" data-correct="true">

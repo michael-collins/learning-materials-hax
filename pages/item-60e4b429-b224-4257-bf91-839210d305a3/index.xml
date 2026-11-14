@@ -7,7 +7,7 @@
 <order>55</order>
 <parent>item-3e45e431-c085-4dba-9569-eb5b160ec3ee</parent>
 <title>The 3D Additivist Manifesto</title>
-<description></description>
+<description>Short, open, 3D-printing-specific, and deliberately provocative — the counterweight to the design-guide readings in the print week; returns in as a critical-making text. Assigned at UNT.</description>
 <metadata>
 <pageType>oer:resource</pageType>
 <oerPlan>DART 413:B24</oerPlan>
@@ -26,13 +26,20 @@
 </item>
 </authors>
 <date>2015</date>
+<courses>
+<item>
+<page>item-e09826f0-d716-4612-807a-2bbfcff22b36</page>
+<version></version>
+</item>
+</courses>
 </oerFields>
 <created>1791383988</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791383988</updated>
+<updated>1794617107</updated>
+<overridePathauto>true</overridePathauto>
 </metadata>
 <content><![CDATA[<p>Allahyari, M., &amp; Rourke, D. (2015). The 3D Additivist Manifesto. https://additivism.org/manifesto (CC BY-NC-SA 4.0).</p>
 ]]></content>

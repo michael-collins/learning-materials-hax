@@ -10,7 +10,7 @@
   "metadata": {
     "pageType": "oer:exercise",
     "oerPlan": "DART 413:A02",
-    "published": true,
+    "published": false,
     "oerFields": {
       "courses": [
         {
@@ -30,10 +30,11 @@
     "created": 1791383988,
     "images": [],
     "videos": [],
-    "updated": 1791518080,
+    "updated": 1794617138,
     "locked": false,
     "status": "",
-    "icon": ""
+    "icon": "",
+    "overridePathauto": true
   },
   "content": "<p>Cut a material test grid (power × speed) and a kerf comb in one sheet material. Measure the kerf. Cut a living-hinge sample. Label everything on the piece itself.</p><h2>What to hand in</h2><ul><li>The cut swatch, labeled</li><li>Settings + kerf measurements in your documentation</li></ul><h2>What you'll practise</h2><ul><li>Prepare a cut-ready file</li><li>Measure kerf and record settings</li></ul><p>Time: 1 week</p>"
 }

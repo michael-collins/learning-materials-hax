@@ -11,7 +11,7 @@ description: >-
 metadata:
   pageType: oer:lesson
   oerPlan: DART 413:M08
-  published: true
+  published: false
   oerFields:
     courses:
       - page: item-e09826f0-d716-4612-807a-2bbfcff22b36
@@ -43,10 +43,11 @@ metadata:
   created: 1791383988
   images: []
   videos: []
-  updated: 1791518091
+  updated: 1794616879
   locked: false
   status: ''
   icon: ''
+  overridePathauto: true
 content: >-
   <p>Project 2 brief; series, editions, variation; precedents; mid-term review
   of process documentation.</p><h2>Ideas</h2><p>The multiple in art and design

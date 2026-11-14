@@ -10,7 +10,7 @@
   "metadata": {
     "pageType": "oer:project",
     "oerPlan": "DART 413:A10",
-    "published": true,
+    "published": false,
     "oerFields": {
       "courses": [
         {
@@ -30,10 +30,11 @@
     "created": 1791383988,
     "images": [],
     "videos": [],
-    "updated": 1791518076,
+    "updated": 1794617122,
     "locked": false,
     "status": "",
-    "icon": ""
+    "icon": "",
+    "overridePathauto": true
   },
   "content": "<p>A self-directed project answering one of the selected themes, using at least two fabrication processes, developed through the proposal, a work-in-progress crit, and a final exhibition. Documentation is part of the work.</p><h2>What to hand in</h2><ul><li>The work, exhibited</li><li>Files published under a license you choose</li><li>Process documentation</li></ul><h2>What you'll practise</h2><ul><li>Integrate processes</li><li>Sustain a project across four weeks</li><li>Present finished work</li></ul><p>Time: 4 weeks</p>"
 }

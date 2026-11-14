@@ -11,7 +11,7 @@
 <metadata>
 <pageType>oer:lecture</pageType>
 <oerPlan>DART 413:L02</oerPlan>
-<published>true</published>
+<published>false</published>
 <oerFields>
 <courses>
 <item>
@@ -33,11 +33,11 @@
 </images>
 <videos>
 </videos>
-<updated>1791518175</updated>
+<updated>1794616932</updated>
 <locked>false</locked>
 <status></status>
 <icon>courseicons:learning-objectives</icon>
-<overridePathauto>false</overridePathauto>
+<overridePathauto>true</overridePathauto>
 <hideInMenu>false</hideInMenu>
 <linkTarget>_self</linkTarget>
 <readtime>12</readtime>

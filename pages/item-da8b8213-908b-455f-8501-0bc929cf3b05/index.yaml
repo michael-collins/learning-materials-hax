@@ -11,7 +11,7 @@ description: >-
 metadata:
   pageType: oer:exercise
   oerPlan: DART 413:A11
-  published: true
+  published: false
   oerFields:
     courses:
       - page: item-e09826f0-d716-4612-807a-2bbfcff22b36
@@ -24,10 +24,11 @@ metadata:
   created: 1791383988
   images: []
   videos: []
-  updated: 1791518070
+  updated: 1794617153
   locked: false
   status: ''
   icon: ''
+  overridePathauto: true
 content: >-
   <p>A single site or PDF documenting every exercise and project: photographs,
   files, settings, failures, and what you would do differently. Follow the

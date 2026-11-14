@@ -10,7 +10,7 @@
   "metadata": {
     "pageType": "oer:exercise",
     "oerPlan": "DART 413:A11",
-    "published": true,
+    "published": false,
     "oerFields": {
       "courses": [
         {
@@ -30,10 +30,11 @@
     "created": 1791383988,
     "images": [],
     "videos": [],
-    "updated": 1791518070,
+    "updated": 1794617153,
     "locked": false,
     "status": "",
-    "icon": ""
+    "icon": "",
+    "overridePathauto": true
   },
   "content": "<p>A single site or PDF documenting every exercise and project: photographs, files, settings, failures, and what you would do differently. Follow the documentation guide.</p><h2>What to hand in</h2><ul><li>Portfolio (site or PDF)</li><li>Published files with license</li></ul><h2>What you'll practise</h2><ul><li>Document making as part of the work</li><li>Publish files responsibly</li></ul><p>Time: ongoing; due week 15</p>"
 }

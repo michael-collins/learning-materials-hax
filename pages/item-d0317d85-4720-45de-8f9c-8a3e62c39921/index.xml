@@ -7,7 +7,7 @@
 <order>36</order>
 <parent>item-3e45e431-c085-4dba-9569-eb5b160ec3ee</parent>
 <title>How to Make Almost Anything: The Digital Fabrication Revolution</title>
-<description></description>
+<description>The accessible statement of the fab-lab thesis: personal fabrication as the next computing revolution. Sets up the course&apos;s central question — what changes when anyone can make (almost) anything?</description>
 <metadata>
 <pageType>oer:resource</pageType>
 <oerPlan>DART 413:B01</oerPlan>
@@ -23,13 +23,20 @@
 </authors>
 <date>2012</date>
 <container>Foreign Affairs</container>
+<courses>
+<item>
+<page>item-e09826f0-d716-4612-807a-2bbfcff22b36</page>
+<version></version>
+</item>
+</courses>
 </oerFields>
 <created>1791383988</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791383988</updated>
+<updated>1794617048</updated>
+<overridePathauto>true</overridePathauto>
 </metadata>
 <content><![CDATA[<p>Gershenfeld, N. (2012). How to make almost anything: The digital fabrication revolution. Foreign Affairs, 91(6), 43–57.</p>
 <p>Pages: 43–57 (15 pp)</p>

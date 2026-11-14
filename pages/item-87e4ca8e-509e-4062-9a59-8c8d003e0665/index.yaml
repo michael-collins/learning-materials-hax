@@ -9,7 +9,7 @@ description: Production; in-progress crit; exhibition planning.
 metadata:
   pageType: oer:lesson
   oerPlan: DART 413:M14
-  published: true
+  published: false
   oerFields:
     courses:
       - page: item-e09826f0-d716-4612-807a-2bbfcff22b36
@@ -30,10 +30,11 @@ metadata:
   created: 1791383988
   images: []
   videos: []
-  updated: 1791518075
+  updated: 1794616898
   locked: false
   status: ''
   icon: ''
+  overridePathauto: true
 content: >-
   <p>Production; in-progress crit; exhibition
   planning.</p><h2>Ideas</h2><p>Editing a body of work; presenting fabricated

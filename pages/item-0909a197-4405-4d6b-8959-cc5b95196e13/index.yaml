@@ -12,7 +12,7 @@ description: >-
 metadata:
   pageType: oer:activity
   oerPlan: DART 413:A09
-  published: true
+  published: false
   oerFields:
     courses:
       - page: item-e09826f0-d716-4612-807a-2bbfcff22b36
@@ -25,10 +25,11 @@ metadata:
   created: 1791383988
   images: []
   videos: []
-  updated: 1791518077
+  updated: 1794616748
   locked: false
   status: ''
   icon: ''
+  overridePathauto: true
 content: >-
   <p>Using the template: the idea, the theme it answers, the processes and
   machines, a week-by-week production plan with machine time, the materials and

@@ -5,7 +5,9 @@ slug: resources/thinking-through-craft-introduction
 order: 51
 parent: item-3e45e431-c085-4dba-9569-eb5b160ec3ee
 title: Thinking Through Craft — Introduction
-description: ''
+description: >-
+  Recommended: craft as a set of positions (supplemental, material, skilled,
+  pastoral, amateur) rather than a category of objects.
 metadata:
   pageType: oer:resource
   oerPlan: DART 413:B16
@@ -16,10 +18,14 @@ metadata:
       - name: Glenn Adamson
         url: ''
     date: '2007'
+    courses:
+      - page: item-e09826f0-d716-4612-807a-2bbfcff22b36
+        version: ''
   created: 1791383988
   images: []
   videos: []
-  updated: 1791383988
+  updated: 1794617094
+  overridePathauto: true
 content: >
   <p>Adamson, G. (2007). Thinking through craft. Berg (Oxford/New York), x + 209
   pp. ISBN 978-1-84520-647-5 (pbk). Introduction.</p>

@@ -17,5 +17,9 @@ metadata:
   created: 1791383990
   images: []
   videos: []
-  updated: 1791383990
+  updated: 1794616854
+  locked: false
+  status: ''
+  icon: ''
+  overridePathauto: true
 content: <oer-include page="item-3eaf0ad2-49f1-48cb-95d1-62c414cde9f1"></oer-include>

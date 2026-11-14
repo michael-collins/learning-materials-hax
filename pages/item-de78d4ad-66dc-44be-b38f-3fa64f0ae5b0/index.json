@@ -10,7 +10,7 @@
   "metadata": {
     "pageType": "oer:article",
     "oerPlan": "DART 413:L10",
-    "published": true,
+    "published": false,
     "oerFields": {
       "courses": [
         {
@@ -30,10 +30,11 @@
     "created": 1791383988,
     "images": [],
     "videos": [],
-    "updated": 1791518069,
+    "updated": 1794617029,
     "locked": false,
     "status": "",
-    "icon": ""
+    "icon": "",
+    "overridePathauto": true
   },
   "content": "<p>Draft via R007.</p>"
 }

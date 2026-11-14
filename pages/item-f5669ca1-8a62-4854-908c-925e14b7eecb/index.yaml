@@ -11,7 +11,7 @@ description: >-
 metadata:
   pageType: oer:exercise
   oerPlan: DART 413:A06
-  published: true
+  published: false
   oerFields:
     courses:
       - page: item-e09826f0-d716-4612-807a-2bbfcff22b36
@@ -24,10 +24,11 @@ metadata:
   created: 1791383988
   images: []
   videos: []
-  updated: 1791518082
+  updated: 1794617147
   locked: false
   status: ''
   icon: ''
+  overridePathauto: true
 content: >-
   <p>Build a parametric model with at least three exposed parameters and
   generate a family of five variants. Print or cut at least two.</p><h2>What to

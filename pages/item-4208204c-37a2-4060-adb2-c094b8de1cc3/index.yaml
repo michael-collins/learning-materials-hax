@@ -5,7 +5,10 @@ slug: resources/nervous-system-studio-project-pages
 order: 54
 parent: item-3e45e431-c085-4dba-9569-eb5b160ec3ee
 title: Nervous System — studio project pages
-description: ''
+description: >-
+  Reference precedent for generative multiples across printing, cutting, and
+  casting. Also cited on slide 9 (Kinematics Dress, 2014) as the course's first
+  additive example — students meet the studio on day one and return to it in.
 metadata:
   pageType: oer:resource
   oerPlan: DART 413:B20
@@ -18,10 +21,14 @@ metadata:
         url: ''
       - name: Jesse Louis-Rosenberg
         url: ''
+    courses:
+      - page: item-e09826f0-d716-4612-807a-2bbfcff22b36
+        version: ''
   created: 1791383988
   images: []
   videos: []
-  updated: 1791383988
+  updated: 1794617104
+  overridePathauto: true
 content: >
   <p>Rosenkrantz, J., &amp; Louis-Rosenberg, J. Nervous System — studio project
   pages. https://n-e-r-v-o-u-s.com/</p>

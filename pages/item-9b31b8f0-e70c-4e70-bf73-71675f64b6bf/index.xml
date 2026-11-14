@@ -11,7 +11,7 @@
 <metadata>
 <pageType>oer:article</pageType>
 <oerPlan>DART 413:L05</oerPlan>
-<published>true</published>
+<published>false</published>
 <oerFields>
 <courses>
 <item>
@@ -33,10 +33,11 @@
 </images>
 <videos>
 </videos>
-<updated>1791518095</updated>
+<updated>1794617023</updated>
 <locked>false</locked>
 <status></status>
 <icon></icon>
+<overridePathauto>true</overridePathauto>
 </metadata>
 <content><![CDATA[<p>Line weights and colors for cut/score/engrave; units; kerf by material; nesting; approved and forbidden materials. Draft via R006.</p>]]></content>
 </item>

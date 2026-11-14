@@ -10,7 +10,7 @@
 <description></description>
 <metadata>
 <pageType>oer:book-site</pageType>
-<published>true</published>
+<published>false</published>
 <hideInMenu>true</hideInMenu>
 <overridePathauto>true</overridePathauto>
 <oerFields>
@@ -26,7 +26,7 @@
 </images>
 <videos>
 </videos>
-<updated>1792592722</updated>
+<updated>1794617821</updated>
 </metadata>
 <content><![CDATA[<p></p>]]></content>
 </item>

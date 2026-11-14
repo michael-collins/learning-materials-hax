@@ -5,7 +5,9 @@ slug: resources/form-code-in-design-art-and-architecture-parameterize
 order: 45
 parent: item-3e45e431-c085-4dba-9569-eb5b160ec3ee
 title: Form+Code in Design, Art, and Architecture — Parameterize
-description: ''
+description: >-
+  Recommended: parametric thinking with art/design examples; a bridge from the
+  program's code-based work to fabrication.
 metadata:
   pageType: oer:resource
   oerPlan: DART 413:B10
@@ -20,10 +22,14 @@ metadata:
         url: ''
     date: '2010'
     publisher: Parameterize
+    courses:
+      - page: item-e09826f0-d716-4612-807a-2bbfcff22b36
+        version: ''
   created: 1791383988
   images: []
   videos: []
-  updated: 1791383988
+  updated: 1794617076
+  overridePathauto: true
 content: >
   <p>Reas, C., McWilliams, C., &amp; LUST. (2010). Form+Code in design, art, and
   architecture. Princeton Architectural Press. ISBN 978-1-56898-937-2. Section:

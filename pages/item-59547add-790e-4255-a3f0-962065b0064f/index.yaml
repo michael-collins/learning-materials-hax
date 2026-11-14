@@ -11,7 +11,7 @@ description: >-
 metadata:
   pageType: oer:project
   oerPlan: DART 413:A04
-  published: true
+  published: false
   oerFields:
     courses:
       - page: item-e09826f0-d716-4612-807a-2bbfcff22b36
@@ -24,10 +24,11 @@ metadata:
   created: 1791383988
   images: []
   videos: []
-  updated: 1791518090
+  updated: 1794617110
   locked: false
   status: ''
   icon: ''
+  overridePathauto: true
 content: >-
   <p>Make a three-dimensional object from flat sheet material using sectioning,
   folding, or joinery, responding to the theme. It must stand, hold together

@@ -7,7 +7,7 @@
 <order>49</order>
 <parent>item-3e45e431-c085-4dba-9569-eb5b160ec3ee</parent>
 <title>Makers: The New Industrial Revolution — ch. 1</title>
-<description></description>
+<description>Recommended as the foil for: the boosterish version of the maker thesis.</description>
 <metadata>
 <pageType>oer:resource</pageType>
 <oerPlan>DART 413:B14</oerPlan>
@@ -22,13 +22,20 @@
 </authors>
 <date>2012</date>
 <container>Crown Business</container>
+<courses>
+<item>
+<page>item-e09826f0-d716-4612-807a-2bbfcff22b36</page>
+<version></version>
+</item>
+</courses>
 </oerFields>
 <created>1791383988</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791383988</updated>
+<updated>1794617088</updated>
+<overridePathauto>true</overridePathauto>
 </metadata>
 <content><![CDATA[<p>Anderson, C. (2012). Makers: The new industrial revolution. Crown Business. ISBN 978-0-307-72095-5. Ch. 1, 'The invention revolution.'</p>
 <p>Pages: ch. 1 (≈15 pp)</p>

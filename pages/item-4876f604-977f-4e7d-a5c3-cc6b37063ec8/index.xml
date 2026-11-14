@@ -14,7 +14,10 @@
 <published>false</published>
 <oerFields>
 <courses>
-<item>DART 413</item>
+<item>
+<page>item-e09826f0-d716-4612-807a-2bbfcff22b36</page>
+<version></version>
+</item>
 </courses>
 <license>CC BY 4.0</license>
 <authors>
@@ -30,7 +33,8 @@
 </images>
 <videos>
 </videos>
-<updated>1791383988</updated>
+<updated>1794616936</updated>
+<overridePathauto>true</overridePathauto>
 </metadata>
 <content><![CDATA[<p></p>]]></content>
 </item>

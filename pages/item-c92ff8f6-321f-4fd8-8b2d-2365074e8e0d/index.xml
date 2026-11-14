@@ -7,7 +7,7 @@
 <order>38</order>
 <parent>item-3e45e431-c085-4dba-9569-eb5b160ec3ee</parent>
 <title>The Nature and Art of Workmanship — the workmanship of risk and of certainty</title>
-<description></description>
+<description>The sharpest available frame for what a machine takes over and what it leaves to the maker. Returns in week 5 when students have felt it on the laser.</description>
 <metadata>
 <pageType>oer:resource</pageType>
 <oerPlan>DART 413:B03</oerPlan>
@@ -23,13 +23,20 @@
 </authors>
 <date>1968</date>
 <publisher>Cambridge University Press</publisher>
+<courses>
+<item>
+<page>item-e09826f0-d716-4612-807a-2bbfcff22b36</page>
+<version></version>
+</item>
+</courses>
 </oerFields>
 <created>1791383988</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791383988</updated>
+<updated>1794617054</updated>
+<overridePathauto>true</overridePathauto>
 </metadata>
 <content><![CDATA[<p>Pye, D. (1968). The nature and art of workmanship. Cambridge University Press. Ch. 2, 'The workmanship of risk and the workmanship of certainty.' (Reissued Herbert Press, 2008, ISBN 978-0-7136-8931-0.)</p>
 <p>Pages: ch. 2 (≈6 pp; pagination varies by edition)</p>

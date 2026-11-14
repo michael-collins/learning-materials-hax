@@ -7,7 +7,7 @@ parent: null
 title: 'DART 413: Digital Fabrication Studio'
 description: Digital Fabrication Studio, 4 credits.
 metadata:
-  published: true
+  published: false
   hideInMenu: true
   overridePathauto: true
   oerFields:
@@ -16,7 +16,7 @@ metadata:
         version: ''
   pageType: oer:course-site
   created: 1791560758
-  updated: 1792592652
+  updated: 1794617119
   images: []
   videos: []
   locked: false

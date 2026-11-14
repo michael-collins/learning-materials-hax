@@ -10,7 +10,7 @@
   "metadata": {
     "pageType": "oer:lesson",
     "oerPlan": "DART 413:M09",
-    "published": true,
+    "published": false,
     "oerFields": {
       "courses": [
         {
@@ -55,10 +55,11 @@
     "created": 1791383988,
     "images": [],
     "videos": [],
-    "updated": 1791518094,
+    "updated": 1794616883,
     "locked": false,
     "status": "",
-    "icon": ""
+    "icon": "",
+    "overridePathauto": true
   },
   "content": "<p>2.5D vs. 3D milling; toolpaths; bits; feeds and speeds; fixturing, tabs, and zeroing; materials; CAM workflow; the CNC job with the lab tech.</p><h2>Ideas</h2><p>Subtractive constraints (tool radius, reach, undercuts); the toolpath as drawing at scale; stock, waste, and nesting; relief and topography.</p><h2>In class</h2><ul><li>Lecture (35 min)</li><li>CAM demo (40 min)</li><li>CNC run with the tech (60 min)</li><li>relief exercise starts</li></ul>"
 }

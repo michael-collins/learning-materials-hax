@@ -9,7 +9,7 @@ description: CNC relief/tile production; Project 2 crit; documentation of series
 metadata:
   pageType: oer:lesson
   oerPlan: DART 413:M10
-  published: true
+  published: false
   oerFields:
     courses:
       - page: item-e09826f0-d716-4612-807a-2bbfcff22b36
@@ -31,10 +31,11 @@ metadata:
   created: 1791383988
   images: []
   videos: []
-  updated: 1791518064
+  updated: 1794616886
   locked: false
   status: ''
   icon: ''
+  overridePathauto: true
 content: >-
   <p>CNC relief/tile production; Project 2 crit; documentation of series
   work.</p><h2>Ideas</h2><p>Surface, relief, and scale; the object series as an

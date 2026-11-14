@@ -5,7 +5,7 @@ slug: sequences/dart-413-15-week-studio
 order: 0
 parent: item-fb7938cc-19c8-4f37-8a00-35ee8dc4f639
 title: 'DART 413: 15-week studio'
-description: ''
+description: '15 weeks, in person: the schedule, assignments and grading for DART 413.'
 metadata:
   pageType: oer:sequence
   published: false
@@ -403,7 +403,11 @@ metadata:
   created: 1791465730
   images: []
   videos: []
-  updated: 1791465730
+  updated: 1794616811
+  locked: false
+  status: ''
+  icon: ''
+  overridePathauto: true
 content: >-
   <p>The 15-week in person run of DART 413: Digital Fabrication Studio, week by
   week. Export it to Canvas to set up a course for your term: you choose the

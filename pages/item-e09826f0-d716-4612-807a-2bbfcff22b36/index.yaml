@@ -8,7 +8,7 @@ title: 'DART 413: Digital Fabrication Studio'
 description: Digital Fabrication Studio, 4 credits.
 metadata:
   pageType: oer:course
-  published: true
+  published: false
   oerCourse: DART 413
   oerFields:
     code: DART 413
@@ -29,11 +29,16 @@ metadata:
         version: ''
     institution: Penn State University
     institutionUrl: https://www.psu.edu/
+    campus: University Park
+    programs:
+      - page: item-0b67e000-9bd9-4c0d-8e04-b9a7b2235e26
+        version: ''
+    program: ''
   created: 1791385274
   images: []
   videos: []
-  updated: 1791517414
-  overridePathauto: false
+  updated: 1794617020
+  overridePathauto: true
   hideInMenu: false
   icon: courseicons:learning-objectives
   linkTarget: _self

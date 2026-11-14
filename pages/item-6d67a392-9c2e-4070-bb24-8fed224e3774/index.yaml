@@ -9,7 +9,7 @@ description: Self-check questions on CNC routing.
 metadata:
   pageType: oer:quiz
   oerPlan: DART 413:quiz:M09
-  published: true
+  published: false
   oerFields:
     license: CC BY 4.0
     authors:
@@ -30,10 +30,11 @@ metadata:
   created: 1791383988
   images: []
   videos: []
-  updated: 1791518066
+  updated: 1794617132
   locked: false
   status: ''
   icon: ''
+  overridePathauto: true
 content: >-
   <p>Check your understanding of CNC routing. Your answers aren't
   recorded.</p><multiple-choice question="In 2.5D milling, what can't a straight

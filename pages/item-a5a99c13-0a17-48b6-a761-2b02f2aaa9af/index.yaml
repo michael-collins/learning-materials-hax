@@ -9,7 +9,7 @@ description: Final critique / exhibition; documentation portfolio due; course re
 metadata:
   pageType: oer:lesson
   oerPlan: DART 413:M15
-  published: true
+  published: false
   oerFields:
     courses:
       - page: item-e09826f0-d716-4612-807a-2bbfcff22b36
@@ -33,10 +33,11 @@ metadata:
   created: 1791383988
   images: []
   videos: []
-  updated: 1791518071
+  updated: 1794616901
   locked: false
   status: ''
   icon: ''
+  overridePathauto: true
 content: >-
   <p>Final critique / exhibition; documentation portfolio due; course
   reflection.</p><h2>Ideas</h2><p>Reflection on the digital–physical loop; what

@@ -11,7 +11,7 @@
 <metadata>
 <pageType>oer:book</pageType>
 <oerPlan>DART 413:book</oerPlan>
-<published>true</published>
+<published>false</published>
 <oerFields>
 <license>CC BY 4.0</license>
 <authors>
@@ -27,11 +27,11 @@
 </images>
 <videos>
 </videos>
-<updated>1791518299</updated>
+<updated>1794616964</updated>
 <locked>false</locked>
 <status></status>
 <icon>courseicons:learning-objectives</icon>
-<overridePathauto>false</overridePathauto>
+<overridePathauto>true</overridePathauto>
 <hideInMenu>false</hideInMenu>
 <linkTarget>_self</linkTarget>
 <readtime>2</readtime>

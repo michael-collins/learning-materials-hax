@@ -11,7 +11,7 @@
 <metadata>
 <pageType>oer:quiz</pageType>
 <oerPlan>DART 413:quiz:M06</oerPlan>
-<published>true</published>
+<published>false</published>
 <oerFields>
 <license>CC BY 4.0</license>
 <authors>
@@ -52,10 +52,11 @@
 </images>
 <videos>
 </videos>
-<updated>1791518061</updated>
+<updated>1794617129</updated>
 <locked>false</locked>
 <status></status>
 <icon></icon>
+<overridePathauto>true</overridePathauto>
 </metadata>
 <content><![CDATA[<p>Check your understanding of 3D printing. Your answers aren't recorded.</p><multiple-choice question="A printed bracket snaps cleanly along a layer line. What is the best design fix?" single-option="" randomize="">
   <input type="checkbox" value="Reorient the print so the load runs along the layers, not across them" data-correct="true">

@@ -10,7 +10,7 @@
   "metadata": {
     "pageType": "oer:lesson",
     "oerPlan": "DART 413:M11",
-    "published": true,
+    "published": false,
     "oerFields": {
       "courses": [
         {
@@ -48,10 +48,11 @@
     "created": 1791383988,
     "images": [],
     "videos": [],
-    "updated": 1791518078,
+    "updated": 1794616889,
     "locked": false,
     "status": "",
-    "icon": ""
+    "icon": "",
+    "overridePathauto": true
   },
   "content": "<p>Combining processes: molds and casting from printed or cut masters; vacuum forming; vinyl cutting for graphics; finishing (sanding, priming, paint, sealing); embedding hardware and light (optional).</p><h2>Ideas</h2><p>Formative processes; the master and the copy; finishing as the difference between prototype and object; material sustainability (PLA, acrylic, MDF waste).</p><h2>In class</h2><ul><li>Demo rotation (60 min)</li><li>finishing workshop (60 min)</li><li>final-project ideation (50 min)</li></ul>"
 }

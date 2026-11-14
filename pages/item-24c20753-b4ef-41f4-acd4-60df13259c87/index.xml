@@ -7,7 +7,7 @@
 <order>51</order>
 <parent>item-3e45e431-c085-4dba-9569-eb5b160ec3ee</parent>
 <title>Thinking Through Craft — Introduction</title>
-<description></description>
+<description>Recommended: craft as a set of positions (supplemental, material, skilled, pastoral, amateur) rather than a category of objects.</description>
 <metadata>
 <pageType>oer:resource</pageType>
 <oerPlan>DART 413:B16</oerPlan>
@@ -21,13 +21,20 @@
 </item>
 </authors>
 <date>2007</date>
+<courses>
+<item>
+<page>item-e09826f0-d716-4612-807a-2bbfcff22b36</page>
+<version></version>
+</item>
+</courses>
 </oerFields>
 <created>1791383988</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791383988</updated>
+<updated>1794617094</updated>
+<overridePathauto>true</overridePathauto>
 </metadata>
 <content><![CDATA[<p>Adamson, G. (2007). Thinking through craft. Berg (Oxford/New York), x + 209 pp. ISBN 978-1-84520-647-5 (pbk). Introduction.</p>
 <p>Pages: Introduction (≈8 pp)</p>

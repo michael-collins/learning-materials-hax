@@ -11,7 +11,7 @@ description: >-
 metadata:
   pageType: oer:exercise
   oerPlan: DART 413:A13
-  published: true
+  published: false
   oerFields:
     courses:
       - page: item-e09826f0-d716-4612-807a-2bbfcff22b36
@@ -24,10 +24,11 @@ metadata:
   created: 1791383988
   images: []
   videos: []
-  updated: 1791518067
+  updated: 1794617159
   locked: false
   status: ''
   icon: ''
+  overridePathauto: true
 content: >-
   <p>Prepared, specific, and generous participation in the four crits, following
   the protocol.</p><h2>What to hand in</h2><ul><li>Presence and contribution at

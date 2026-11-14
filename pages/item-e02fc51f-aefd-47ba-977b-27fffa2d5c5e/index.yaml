@@ -8,7 +8,7 @@ title: 'DART 413: Digital Fabrication Studio'
 description: ''
 metadata:
   pageType: oer:book-site
-  published: true
+  published: false
   hideInMenu: true
   overridePathauto: true
   oerFields:
@@ -18,5 +18,5 @@ metadata:
   created: 1792592722
   images: []
   videos: []
-  updated: 1792592722
+  updated: 1794617821
 content: <p></p>

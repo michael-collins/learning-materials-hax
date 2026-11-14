@@ -7,7 +7,7 @@
 <order>0</order>
 <parent>item-fb7938cc-19c8-4f37-8a00-35ee8dc4f639</parent>
 <title>DART 413: 15-week studio</title>
-<description></description>
+<description>15 weeks, in person: the schedule, assignments and grading for DART 413.</description>
 <metadata>
 <pageType>oer:sequence</pageType>
 <published>false</published>
@@ -692,7 +692,11 @@
 </images>
 <videos>
 </videos>
-<updated>1791465730</updated>
+<updated>1794616811</updated>
+<locked>false</locked>
+<status></status>
+<icon></icon>
+<overridePathauto>true</overridePathauto>
 </metadata>
 <content><![CDATA[<p>The 15-week in person run of DART 413: Digital Fabrication Studio, week by week. Export it to Canvas to set up a course for your term: you choose the dates, breaks and when assignments are due.</p>]]></content>
 </item>

@@ -10,7 +10,7 @@
   "metadata": {
     "pageType": "oer:lesson",
     "oerPlan": "DART 413:M12",
-    "published": true,
+    "published": false,
     "oerFields": {
       "courses": [
         {
@@ -75,10 +75,11 @@
     "created": 1791383988,
     "images": [],
     "videos": [],
-    "updated": 1791518077,
+    "updated": 1794616892,
     "locked": false,
     "status": "",
-    "icon": ""
+    "icon": "",
+    "overridePathauto": true
   },
   "content": "<p>Final project brief (student-defined, theme-driven); proposal presentations; critical perspectives on digital fabrication.</p><h2>Ideas</h2><p>Critical making (Ratto); the maker movement and its critics (Morozov); open hardware, sharing files, and the politics of making; sustainability.</p><h2>In class</h2><ul><li>Lecture/discussion (50 min)</li><li>proposal pitches (80 min)</li><li>planning (40 min)</li></ul>"
 }

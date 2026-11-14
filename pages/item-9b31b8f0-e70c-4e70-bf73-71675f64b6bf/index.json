@@ -10,7 +10,7 @@
   "metadata": {
     "pageType": "oer:article",
     "oerPlan": "DART 413:L05",
-    "published": true,
+    "published": false,
     "oerFields": {
       "courses": [
         {
@@ -30,10 +30,11 @@
     "created": 1791383988,
     "images": [],
     "videos": [],
-    "updated": 1791518095,
+    "updated": 1794617023,
     "locked": false,
     "status": "",
-    "icon": ""
+    "icon": "",
+    "overridePathauto": true
   },
   "content": "<p>Line weights and colors for cut/score/engrave; units; kerf by material; nesting; approved and forbidden materials. Draft via R006.</p>"
 }

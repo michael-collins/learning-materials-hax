@@ -6,7 +6,7 @@
   "order": 48,
   "parent": "item-3e45e431-c085-4dba-9569-eb5b160ec3ee",
   "title": "Making It: Pick up a spot welder and join the revolution",
-  "description": "",
+  "description": "The sharpest popular critique of the maker movement; discussed against Gershenfeld and Anderson.",
   "metadata": {
     "pageType": "oer:resource",
     "oerPlan": "DART 413:B13",
@@ -21,12 +21,19 @@
         }
       ],
       "date": "2014",
-      "publisher": "Pick up a spot welder and join the revolution"
+      "publisher": "Pick up a spot welder and join the revolution",
+      "courses": [
+        {
+          "page": "item-e09826f0-d716-4612-807a-2bbfcff22b36",
+          "version": ""
+        }
+      ]
     },
     "created": 1791383988,
     "images": [],
     "videos": [],
-    "updated": 1791383988
+    "updated": 1794617085,
+    "overridePathauto": true
   },
   "content": "<p>Morozov, E. (2014, January 13). Making it: Pick up a spot welder and join the revolution. The New Yorker (A Critic at Large). https://www.newyorker.com/magazine/2014/01/13/making-it-2</p>\n<p>Pages: ≈6 print pp (not verified)</p>\n"
 }

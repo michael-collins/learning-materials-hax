@@ -10,7 +10,7 @@
   "metadata": {
     "pageType": "oer:book",
     "oerPlan": "DART 413:book",
-    "published": true,
+    "published": false,
     "oerFields": {
       "license": "CC BY 4.0",
       "authors": [
@@ -24,11 +24,11 @@
     "created": 1791383988,
     "images": [],
     "videos": [],
-    "updated": 1791518299,
+    "updated": 1794616964,
     "locked": false,
     "status": "",
     "icon": "courseicons:learning-objectives",
-    "overridePathauto": false,
+    "overridePathauto": true,
     "hideInMenu": false,
     "linkTarget": "_self",
     "readtime": 2

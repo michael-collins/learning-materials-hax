@@ -11,7 +11,7 @@
 <metadata>
 <pageType>oer:tutorial</pageType>
 <oerPlan>DART 413:L06</oerPlan>
-<published>true</published>
+<published>false</published>
 <oerFields>
 <courses>
 <item>
@@ -33,10 +33,11 @@
 </images>
 <videos>
 </videos>
-<updated>1791518084</updated>
+<updated>1794617004</updated>
 <locked>false</locked>
 <status></status>
 <icon></icon>
+<overridePathauto>true</overridePathauto>
 </metadata>
 <content><![CDATA[<p>A slot-width test comb per material thickness; how to read it; how to parameterize slots. Draft via R006.</p>]]></content>
 </item>

@@ -7,7 +7,7 @@
 <order>39</order>
 <parent>item-3e45e431-c085-4dba-9569-eb5b160ec3ee</parent>
 <title>Abstracting Craft: The Practiced Digital Hand — ch. 1, Hands</title>
-<description></description>
+<description>Argues that digital work can be craft; pairs with Pye for the Project 1 crit week.</description>
 <metadata>
 <pageType>oer:resource</pageType>
 <oerPlan>DART 413:B04</oerPlan>
@@ -23,13 +23,20 @@
 </authors>
 <date>1996</date>
 <publisher>MIT Press</publisher>
+<courses>
+<item>
+<page>item-e09826f0-d716-4612-807a-2bbfcff22b36</page>
+<version></version>
+</item>
+</courses>
 </oerFields>
 <created>1791383988</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791383988</updated>
+<updated>1794617057</updated>
+<overridePathauto>true</overridePathauto>
 </metadata>
 <content><![CDATA[<p>McCullough, M. (1996). Abstracting craft: The practiced digital hand. MIT Press. ISBN 0-262-13326-1 (hc); 0-262-63189-X (pbk, 1998). Ch. 1, 'Hands,' pp. 1–30.</p>
 <p>Pages: 1–30 (30 pp)</p>

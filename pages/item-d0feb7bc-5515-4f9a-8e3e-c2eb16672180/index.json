@@ -10,7 +10,7 @@
   "metadata": {
     "pageType": "oer:exercise",
     "oerPlan": "DART 413:A13",
-    "published": true,
+    "published": false,
     "oerFields": {
       "courses": [
         {
@@ -30,10 +30,11 @@
     "created": 1791383988,
     "images": [],
     "videos": [],
-    "updated": 1791518067,
+    "updated": 1794617159,
     "locked": false,
     "status": "",
-    "icon": ""
+    "icon": "",
+    "overridePathauto": true
   },
   "content": "<p>Prepared, specific, and generous participation in the four crits, following the protocol.</p><h2>What to hand in</h2><ul><li>Presence and contribution at each crit</li></ul><h2>What you'll practise</h2><ul><li>Critique on technical and conceptual terms</li></ul><p>Time: recurring</p>"
 }

@@ -9,7 +9,7 @@ description: Self-check questions on 3D printing.
 metadata:
   pageType: oer:quiz
   oerPlan: DART 413:quiz:M06
-  published: true
+  published: false
   oerFields:
     license: CC BY 4.0
     authors:
@@ -32,10 +32,11 @@ metadata:
   created: 1791383988
   images: []
   videos: []
-  updated: 1791518061
+  updated: 1794617129
   locked: false
   status: ''
   icon: ''
+  overridePathauto: true
 content: >-
   <p>Check your understanding of 3D printing. Your answers aren't
   recorded.</p><multiple-choice question="A printed bracket snaps cleanly along

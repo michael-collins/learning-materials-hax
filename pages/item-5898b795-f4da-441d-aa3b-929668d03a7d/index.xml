@@ -7,7 +7,7 @@
 <order>46</order>
 <parent>item-3e45e431-c085-4dba-9569-eb5b160ec3ee</parent>
 <title>Digital Handmade: Craftsmanship and the New Industrial Revolution</title>
-<description></description>
+<description>Recommended precedent source: makers and studios combining digital fabrication with craft; good for finding Project 2 examples.</description>
 <metadata>
 <pageType>oer:resource</pageType>
 <oerPlan>DART 413:B11</oerPlan>
@@ -23,13 +23,20 @@
 <date>2015</date>
 <container>Thames &amp; Hudson</container>
 <publisher>Craftsmanship in the New Industrial Revolution</publisher>
+<courses>
+<item>
+<page>item-e09826f0-d716-4612-807a-2bbfcff22b36</page>
+<version></version>
+</item>
+</courses>
 </oerFields>
 <created>1791383988</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791383988</updated>
+<updated>1794617079</updated>
+<overridePathauto>true</overridePathauto>
 </metadata>
 <content><![CDATA[<p>Johnston, L. (2015). Digital handmade: Craftsmanship and the new industrial revolution. Thames &amp; Hudson. ISBN 978-0-500-51785-7 (hc, 288 pp.); pbk 2017 retitled Digital Handmade: Craftsmanship in the New Industrial Revolution, ISBN 978-0-500-29313-3.</p>
 <p>Pages: 288 (precedent browsing)</p>

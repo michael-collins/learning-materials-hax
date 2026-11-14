@@ -7,7 +7,7 @@
 <order>54</order>
 <parent>item-3e45e431-c085-4dba-9569-eb5b160ec3ee</parent>
 <title>Nervous System — studio project pages</title>
-<description></description>
+<description>Reference precedent for generative multiples across printing, cutting, and casting. Also cited on slide 9 (Kinematics Dress, 2014) as the course&apos;s first additive example — students meet the studio on day one and return to it in.</description>
 <metadata>
 <pageType>oer:resource</pageType>
 <oerPlan>DART 413:B20</oerPlan>
@@ -25,13 +25,20 @@
 <url></url>
 </item>
 </authors>
+<courses>
+<item>
+<page>item-e09826f0-d716-4612-807a-2bbfcff22b36</page>
+<version></version>
+</item>
+</courses>
 </oerFields>
 <created>1791383988</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791383988</updated>
+<updated>1794617104</updated>
+<overridePathauto>true</overridePathauto>
 </metadata>
 <content><![CDATA[<p>Rosenkrantz, J., &amp; Louis-Rosenberg, J. Nervous System — studio project pages. https://n-e-r-v-o-u-s.com/</p>
 ]]></content>

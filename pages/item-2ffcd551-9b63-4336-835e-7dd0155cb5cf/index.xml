@@ -7,7 +7,7 @@
 <order>40</order>
 <parent>item-3e45e431-c085-4dba-9569-eb5b160ec3ee</parent>
 <title>The Craftsman — Prologue: Man as His Own Maker</title>
-<description></description>
+<description>Recommended: craft as the desire to do a job well for its own sake; useful vocabulary for crit.</description>
 <metadata>
 <pageType>oer:resource</pageType>
 <oerPlan>DART 413:B05</oerPlan>
@@ -23,13 +23,20 @@
 </authors>
 <date>2008</date>
 <publisher>Yale University Press</publisher>
+<courses>
+<item>
+<page>item-e09826f0-d716-4612-807a-2bbfcff22b36</page>
+<version></version>
+</item>
+</courses>
 </oerFields>
 <created>1791383988</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791383988</updated>
+<updated>1794617060</updated>
+<overridePathauto>true</overridePathauto>
 </metadata>
 <content><![CDATA[<p>Sennett, R. (2008). The craftsman. Yale University Press. ISBN 978-0-300-11909-1 (hc); 978-0-300-15119-0 (pbk, 2009). Prologue, 'Man as his own maker.'</p>
 <p>Pages: Prologue (≈15 pp)</p>

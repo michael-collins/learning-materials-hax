@@ -9,7 +9,7 @@ description: Self-check questions on laser cutting.
 metadata:
   pageType: oer:quiz
   oerPlan: DART 413:quiz:M02
-  published: true
+  published: false
   oerFields:
     license: CC BY 4.0
     authors:
@@ -30,10 +30,11 @@ metadata:
   created: 1791383988
   images: []
   videos: []
-  updated: 1791518079
+  updated: 1794617125
   locked: false
   status: ''
   icon: ''
+  overridePathauto: true
 content: >-
   <p>Check your understanding of laser cutting. Your answers aren't
   recorded.</p><multiple-choice question="What is kerf?" single-option=""

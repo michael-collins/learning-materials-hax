@@ -7,7 +7,7 @@
 <order>50</order>
 <parent>item-3e45e431-c085-4dba-9569-eb5b160ec3ee</parent>
 <title>Materials against materiality</title>
-<description></description>
+<description>Recommended: attention to materials as processes rather than properties; useful for the finishing and hybrid-process week.</description>
 <metadata>
 <pageType>oer:resource</pageType>
 <oerPlan>DART 413:B15</oerPlan>
@@ -23,13 +23,20 @@
 </authors>
 <date>2007</date>
 <container>Archaeological Dialogues</container>
+<courses>
+<item>
+<page>item-e09826f0-d716-4612-807a-2bbfcff22b36</page>
+<version></version>
+</item>
+</courses>
 </oerFields>
 <created>1791383988</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791383988</updated>
+<updated>1794617091</updated>
+<overridePathauto>true</overridePathauto>
 </metadata>
 <content><![CDATA[<p>Ingold, T. (2007). Materials against materiality. Archaeological Dialogues, 14(1), 1–16. https://doi.org/10.1017/S1380203807002127</p>
 <p>Pages: 1–16 (16 pp)</p>

@@ -12,7 +12,7 @@ description: >-
 metadata:
   pageType: oer:project
   oerPlan: DART 413:A10
-  published: true
+  published: false
   oerFields:
     courses:
       - page: item-e09826f0-d716-4612-807a-2bbfcff22b36
@@ -25,10 +25,11 @@ metadata:
   created: 1791383988
   images: []
   videos: []
-  updated: 1791518076
+  updated: 1794617122
   locked: false
   status: ''
   icon: ''
+  overridePathauto: true
 content: >-
   <p>A self-directed project answering one of the selected themes, using at
   least two fabrication processes, developed through the proposal, a

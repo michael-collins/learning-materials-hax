@@ -10,7 +10,7 @@
   "metadata": {
     "pageType": "oer:exercise",
     "oerPlan": "DART 413:A08",
-    "published": true,
+    "published": false,
     "oerFields": {
       "courses": [
         {
@@ -30,10 +30,11 @@
     "created": 1791383988,
     "images": [],
     "videos": [],
-    "updated": 1791518065,
+    "updated": 1794617150,
     "locked": false,
     "status": "",
-    "icon": ""
+    "icon": "",
+    "overridePathauto": true
   },
   "content": "<p>Design a 2.5D relief tile from a heightmap or modeled surface, set up the CAM job, and have it cut. Fallback if CNC time is unavailable: laser-cut stacked contours of the same surface.</p><h2>What to hand in</h2><ul><li>The tile</li><li>CAM setup screenshots with bit/feeds/speeds justified</li></ul><h2>What you'll practise</h2><ul><li>Set up a CAM job</li><li>Think in 2.5D</li></ul><p>Time: 2 weeks (tech-run)</p>"
 }

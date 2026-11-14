@@ -13,7 +13,10 @@
     "published": false,
     "oerFields": {
       "courses": [
-        "DART 413"
+        {
+          "page": "item-e09826f0-d716-4612-807a-2bbfcff22b36",
+          "version": ""
+        }
       ],
       "license": "CC BY 4.0",
       "authors": [
@@ -27,7 +30,8 @@
     "created": 1791383988,
     "images": [],
     "videos": [],
-    "updated": 1791383988
+    "updated": 1794616942,
+    "overridePathauto": true
   },
   "content": "<p></p>"
 }

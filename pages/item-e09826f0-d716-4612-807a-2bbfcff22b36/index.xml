@@ -10,7 +10,7 @@
 <description>Digital Fabrication Studio, 4 credits.</description>
 <metadata>
 <pageType>oer:course</pageType>
-<published>true</published>
+<published>false</published>
 <oerCourse>DART 413</oerCourse>
 <oerFields>
 <code>DART 413</code>
@@ -38,14 +38,22 @@
 </coursePrerequisites>
 <institution>Penn State University</institution>
 <institutionUrl>https://www.psu.edu/</institutionUrl>
+<campus>University Park</campus>
+<programs>
+<item>
+<page>item-0b67e000-9bd9-4c0d-8e04-b9a7b2235e26</page>
+<version></version>
+</item>
+</programs>
+<program></program>
 </oerFields>
 <created>1791385274</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791517414</updated>
-<overridePathauto>false</overridePathauto>
+<updated>1794617020</updated>
+<overridePathauto>true</overridePathauto>
 <hideInMenu>false</hideInMenu>
 <icon>courseicons:learning-objectives</icon>
 <linkTarget>_self</linkTarget>

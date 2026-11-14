@@ -9,7 +9,7 @@ description: 2.5D vs.
 metadata:
   pageType: oer:lesson
   oerPlan: DART 413:M09
-  published: true
+  published: false
   oerFields:
     courses:
       - page: item-e09826f0-d716-4612-807a-2bbfcff22b36
@@ -37,10 +37,11 @@ metadata:
   created: 1791383988
   images: []
   videos: []
-  updated: 1791518094
+  updated: 1794616883
   locked: false
   status: ''
   icon: ''
+  overridePathauto: true
 content: >-
   <p>2.5D vs. 3D milling; toolpaths; bits; feeds and speeds; fixturing, tabs,
   and zeroing; materials; CAM workflow; the CNC job with the lab
