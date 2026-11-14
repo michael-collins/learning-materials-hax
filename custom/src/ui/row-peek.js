@@ -95,21 +95,27 @@ export function rowPeek(root) {
     if (dl.children.length) card.append(dl);
   }
 
-  function place(tr) {
+  // under (or over) the row, lined up with the cell being pointed at or
+  // focused, kept on screen
+  function place(tr, cell) {
     const r = tr.getBoundingClientRect();
-    const anchor = (tr.querySelector("td.col-title") || tr).getBoundingClientRect();
+    const anchor = (cell && tr.contains(cell) ? cell : tr.querySelector("td.col-title") || tr).getBoundingClientRect();
     const vw = document.documentElement.clientWidth;
     const vh = document.documentElement.clientHeight;
     const w = Math.min(card.offsetWidth || 352, vw - 16);
     const h = card.offsetHeight;
-    const left = Math.max(8, Math.min(anchor.left, vw - w - 8));
+    // inside the table's edges where it fits, else the window's
+    const box = tr.closest(".table-wrap")?.getBoundingClientRect();
+    const min = Math.max(8, box && box.width >= w ? box.left : 8);
+    const max = Math.min(vw - 8, box && box.width >= w ? box.right : vw - 8) - w;
+    const left = Math.max(min, Math.min(anchor.left, max));
     const below = r.bottom + 4;
     const top = below + h <= vh - 8 || r.top - h - 4 < 8 ? below : r.top - h - 4;
     card.style.left = `${left}px`;
     card.style.top = `${top}px`;
   }
 
-  function open(tr) {
+  function open(tr, cell) {
     clear();
     if (!tr?.isConnected || !isClipped(tr)) return close();
     row = tr;
@@ -117,7 +123,7 @@ export function rowPeek(root) {
     fill(tr);
     if (popover && !card.matches(":popover-open")) card.showPopover();
     card.classList.add("open");
-    place(tr);
+    place(tr, cell);
     addEventListener("scroll", onScroll, true);
     // Esc wherever focus is (hovering leaves it outside the table)
     document.addEventListener("keydown", onKey, true);
@@ -154,7 +160,8 @@ export function rowPeek(root) {
     clearTimeout(openTimer);
     pending = tr;
     // moving between rows while one is open: switch at once
-    openTimer = setTimeout(() => open(tr), row ? 0 : OPEN_DELAY);
+    const cell = e.composedPath().find((n) => n.tagName === "TD");
+    openTimer = setTimeout(() => open(tr, cell), row ? 0 : OPEN_DELAY);
   };
   const onOut = (e) => {
     if (e.pointerType === "touch") return;
@@ -167,7 +174,7 @@ export function rowPeek(root) {
   };
   const onFocusIn = (e) => {
     const tr = rowOf(e);
-    if (tr && tr !== row && e.target.matches?.(":focus-visible")) open(tr);
+    if (tr && tr !== row && e.target.matches?.(":focus-visible")) open(tr, e.target.closest?.("td"));
   };
   const onFocusOut = (e) => {
     if (row && !(e.relatedTarget && row.contains(e.relatedTarget))) close();
