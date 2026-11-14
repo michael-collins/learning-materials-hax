@@ -15,7 +15,7 @@ import { bookPrint } from "../books/oer-book-print.js";
 import { exportHtmlZip, exportCommonCartridge } from "../books/book-export.js";
 import { resolveLinks, isImage, fileLabel } from "./relations.js";
 import { filePreview, previewKind } from "../ui/oer-file-preview.js";
-import { inDevelopmentBadge, pathwayChipStyles } from "../pathways/pathway-model.js";
+import { inDevelopmentBadge, wipBadge, isWip, pathwayChipStyles } from "../pathways/pathway-model.js";
 import { projectParts, activityContext, PROJECT_TYPE } from "../projects/project-model.js";
 import { seriesParts, partContext, partVideo, duration, TUTORIAL_TYPE } from "../tutorials/series-model.js";
 import { outlineViewer, canView } from "../ui/oer-outline-viewer.js";
@@ -992,6 +992,7 @@ class OerPageHeader extends LitElement {
       <div class="meta">
         ${type ? html`<span class="type">${type.icon ? html`<simple-icon-lite icon="${type.icon}"></simple-icon-lite>` : ""}${type.label}</span>` : ""}
         ${values.placeholder ? inDevelopmentBadge("md") : ""}
+        ${isWip(own) ? wipBadge("md") : ""}
         ${step
           ? html`<span class="pill">Step <b>${step.step} of ${step.total}</b></span>
               ${step.stage ? html`<span class="pill">Stage <b>${step.stage}</b></span>` : ""}

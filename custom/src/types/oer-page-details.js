@@ -95,6 +95,7 @@ class OerPageDetails extends LitElement {
       _desc: { state: true },
       _tags: { state: true },
       _tagDraft: { state: true },
+      _status: { state: true },
       _values: { state: true },
       _saving: { state: true },
       _tried: { state: true },
@@ -155,6 +156,7 @@ class OerPageDetails extends LitElement {
     this._desc = item.description || "";
     this._tags = tagsOf(item);
     this._tagDraft = "";
+    this._status = item.metadata?.published === false ? "draft" : item.metadata?.oerWip ? "wip" : "published";
     // tags used across the site, most used first (suggestions)
     const count = new Map();
     for (const i of items) for (const t of tagsOf(i)) count.set(t, (count.get(t) || 0) + 1);
@@ -324,7 +326,7 @@ class OerPageDetails extends LitElement {
       this._close();
       return;
     }
-    await savePageDetails(this._item.id, { pageType: this._type, description: this._desc.trim(), fields, tags, title: this._title.trim(), slug, icon: this._icon });
+    await savePageDetails(this._item.id, { pageType: this._type, description: this._desc.trim(), fields, tags, title: this._title.trim(), slug, icon: this._icon, status: this._status });
     this._onSaved?.({ pageType: this._type, description: this._desc.trim(), fields, tags });
     this._saving = false;
     this.__saved = true;
@@ -866,6 +868,29 @@ class OerPageDetails extends LitElement {
       .tag-x:hover {
         background: var(--accent, var(--muted));
         color: var(--foreground);
+      }
+      .status-choices {
+        display: grid;
+        gap: 0.5rem;
+        margin-top: 0.25rem;
+      }
+      .status-choice {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.625rem;
+        font-weight: 400;
+        cursor: pointer;
+      }
+      .status-choice input {
+        margin-top: 0.1875rem;
+      }
+      .status-choice b {
+        display: block;
+        font-weight: 500;
+      }
+      .status-choice .hint {
+        display: block;
+        margin: 0;
       }
       .choices {
         display: flex;
@@ -1617,8 +1642,31 @@ class OerPageDetails extends LitElement {
         <textarea id="pdesc" .value="${this._desc}" @input="${(e) => (this._desc = e.target.value)}"></textarea>
         <p class="hint">Shown under the title and in search results.</p>
       </div>
+      ${this._renderStatus()}
       ${this._renderTags()}
     `;
+  }
+
+  // Draft, Work in progress or Published (the page menu's Publish and
+  // Unpublish set the same thing; work in progress is only set here)
+  _renderStatus() {
+    const options = [
+      ["draft", "Draft", "Only signed-in authors see it."],
+      ["wip", "Work in progress", "Readers see it, marked “Work in progress” beside its title, in lists and in the navigation."],
+      ["published", "Published", "Readers see it."],
+    ];
+    return html`<div>
+      <span class="label" id="pstatus-l">Status</span>
+      <div class="status-choices" role="radiogroup" aria-labelledby="pstatus-l">
+        ${options.map(
+          ([value, label, hint]) => html`<label class="status-choice"
+            ><input type="radio" name="pstatus" .checked="${this._status === value}" @change="${() => (this._status = value)}" aria-describedby="pstatus-${value}" /><span
+              ><b>${label}</b><span class="hint" id="pstatus-${value}">${hint}</span></span
+            ></label
+          >`,
+        )}
+      </div>
+    </div>`;
   }
 
   /* ---------- Media ---------- */

@@ -192,6 +192,11 @@ class OerSiteNav extends LitElement {
         color: var(--foreground);
         font-weight: 500;
       }
+      a.wip .title::after {
+        content: " · Work in progress";
+        font-weight: 400;
+        color: var(--muted-foreground);
+      }
       a.draft .title::after {
         content: " · Draft";
         font-weight: 400;
@@ -417,7 +422,7 @@ class OerSiteNav extends LitElement {
           <div class="row">
             <a
               href="${this._href(item)}"
-              class="${item.metadata?.published === false ? "draft" : ""}"
+              class="${item.metadata?.published === false ? "draft" : item.metadata?.oerWip ? "wip" : ""}"
               aria-current="${item.id === this._activeId || item.id === this.__pinnedActive ? "page" : item.id === this.__location ? "location" : "false"}"
             >
               ${depth === 0 && navIconsOn(this.__site || this._all)

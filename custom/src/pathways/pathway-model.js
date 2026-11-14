@@ -51,6 +51,14 @@ export function levelChip(level, cls = "") {
 
 export const inDevelopmentBadge = (cls = "") => html`<span class="dev ${cls}">${lucide("oer:circle-dashed", "xs")}In development</span>`;
 
+/**
+ * Work in progress: a published page readers see, marked as not finished
+ * (`metadata.oerWip`, set under Page details → General → Status). A draft
+ * stays a draft whatever the flag says.
+ */
+export const isWip = (item) => item?.metadata?.published !== false && !!item?.metadata?.oerWip;
+export const wipBadge = (cls = "") => html`<span class="dev wip ${cls}">${lucide("oer:circle-dashed", "xs")}Work in progress</span>`;
+
 /** Styles for levelChip and inDevelopmentBadge, shared by every view. */
 export const pathwayChipStyles = css`
   .level {

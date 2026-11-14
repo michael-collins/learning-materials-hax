@@ -117,7 +117,7 @@ class OerBrowse extends LitElement {
             const about = plainText(item.description);
             return html`<li>
               <a class="item" href="${item.slug}" @click="${this._close}">
-                <span class="item-title">${item.title}${item.metadata?.published === false ? html`<span class="draft">Draft</span>` : ""}${type ? html`<span class="type">${type}</span>` : ""}</span>
+                <span class="item-title">${item.title}${item.metadata?.published === false ? html`<span class="draft">Draft</span>` : item.metadata?.oerWip ? html`<span class="draft">Work in progress</span>` : ""}${type ? html`<span class="type">${type}</span>` : ""}</span>
                 ${about && about !== item.title ? html`<span class="item-about">${about}</span>` : ""}
               </a>
             </li>`;

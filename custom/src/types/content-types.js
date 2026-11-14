@@ -239,7 +239,7 @@ export const tagsOf = (item) =>
     .map((t) => t.trim())
     .filter(Boolean);
 
-export async function savePageDetails(id, { pageType, description, fields, tags, title, slug, icon }) {
+export async function savePageDetails(id, { pageType, description, fields, tags, title, slug, icon, status }) {
   const list = items();
   const current = list.find((i) => i.id === id);
   const out = list.map((item) => {
@@ -254,6 +254,11 @@ export async function savePageDetails(id, { pageType, description, fields, tags,
     metadata.pageType = pageType || "";
     if (Array.isArray(tags)) metadata.tags = tags.join(",");
     if (typeof icon === "string") metadata.icon = icon;
+    // Status: draft, work in progress (published, marked as unfinished) or published
+    if (status) {
+      metadata.published = status !== "draft";
+      metadata.oerWip = status === "wip";
+    }
     // an address set by hand stays when the title changes (HAX's pathauto)
     if (slug) metadata.overridePathauto = true;
     return { ...item, ...(title ? { title } : {}), ...(slug ? { slug } : {}), metadata, modified: true };

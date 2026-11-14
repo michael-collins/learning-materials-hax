@@ -25,10 +25,11 @@ import { html, css, LitElement } from "../lit.js";
 import { store, autorun, toJS } from "@haxtheweb/haxcms-elements/lib/core/HAXCMSLitElementTheme.js";
 import { LUCIDE_ICONS } from "../editor/lucide-icons.generated.js";
 import { registerBlocks } from "./register.js";
+import { rowPeek, rowPeekStyles } from "../ui/row-peek.js";
 import { contentTypes, isSystemItem, coursesOf } from "../types/content-types.js";
 import { childrenMap } from "../outline/outline-model.js";
 import { resolveLinks, linkingFields } from "../types/relations.js";
-import { sortLevels, levelChip, inDevelopmentBadge, pathwayChipStyles, PATHWAY_TYPE } from "../pathways/pathway-model.js";
+import { sortLevels, levelChip, inDevelopmentBadge, wipBadge, isWip, pathwayChipStyles, PATHWAY_TYPE } from "../pathways/pathway-model.js";
 import { outlineViewer, canView } from "../ui/oer-outline-viewer.js";
 import { saveOutline } from "../outline/outline-model.js";
 import { unwrapDrafts } from "./oer-draft.js";
@@ -38,6 +39,9 @@ import { HOME_TITLES } from "../types/type-homes.js";
 const COURSE_TYPE = "oer:course";
 // grouping by type follows how a course runs
 const TYPE_ORDER = ["oer:course", "oer:pathway", "oer:unit", "oer:lesson", "oer:lecture", "oer:tutorial", "oer:article", "oer:resource", "oer:exercise", "oer:reflection", "oer:project", "oer:activity", "oer:quiz", "oer:book"];
+
+// after a page's title: Draft (authors only see those), or Work in progress
+const statusBadge = (item) => (item.metadata?.published === false ? html`<span class="draft peek-badge">Draft</span>` : isWip(item) ? wipBadge("after peek-badge") : "");
 
 const lucide = (name, cls = "") =>
   html`<span class="lucide ${cls}" aria-hidden="true" style="--src:url(&quot;${LUCIDE_ICONS[name] || ""}&quot;)"></span>`;
@@ -113,6 +117,7 @@ class OerCollection extends LitElement {
 
   connectedCallback() {
     super.connectedCallback();
+    if (this.shadowRoot && this.hasUpdated && !this.__peek) this.__peek = rowPeek(this.shadowRoot);
     // a click outside an open menu closes it
     this.__outside = (e) => {
       if (this.__pop && !e.composedPath().some((n) => n.dataset?.popWrap === this.__pop)) this._closePop(false);
@@ -158,8 +163,16 @@ class OerCollection extends LitElement {
     });
   }
 
+  // the table rows' preview card (HAX can move a block, so this comes back
+  // on reconnect too)
+  firstUpdated() {
+    if (!this.__peek) this.__peek = rowPeek(this.shadowRoot);
+  }
+
   disconnectedCallback() {
     this.__dispose?.();
+    this.__peek?.dispose();
+    this.__peek = null;
     globalThis.document?.removeEventListener("pointerdown", this.__outside, true);
     this.__resize?.disconnect();
     super.disconnectedCallback();
@@ -665,7 +678,7 @@ class OerCollection extends LitElement {
   /* ---------- render ---------- */
 
   static get styles() {
-    return [formControls, pathwayChipStyles, css`
+    return [formControls, pathwayChipStyles, rowPeekStyles, css`
       :host {
         display: block;
         /* the page body may be justified; lists and tables read ragged-right */
@@ -1289,8 +1302,44 @@ class OerCollection extends LitElement {
       .col-title {
         min-width: 14rem;
       }
+      /* the title takes the room the other columns leave (at least 14rem) */
+      td.col-title {
+        width: 100%;
+        max-width: 0;
+      }
       td.col-title .title {
+        display: flex;
+        align-items: center;
+        gap: 0.375rem;
         min-width: 13rem;
+      }
+      /* every cell keeps to one line: long values end in an ellipsis and
+         the row's preview card shows them whole */
+      td.col-title .title a {
+        min-width: 0;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+      td.col-title .title > :not(a) {
+        flex: none;
+      }
+      td.col-title .title .draft,
+      td.col-title .title .dev.after,
+      td.col-title .title .preview.inline {
+        margin-left: 0;
+      }
+      td .desc {
+        display: block;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+      td .clip {
+        max-width: 14rem;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
       }
       tr:last-child td {
         border-bottom: 0;
@@ -1419,6 +1468,10 @@ class OerCollection extends LitElement {
       .btn[aria-disabled="true"] {
         opacity: 0.5;
         cursor: default;
+      }
+      .dev.after {
+        margin-left: 0.375rem;
+        vertical-align: middle;
       }
       .draft {
         margin-left: 0.375rem;
@@ -1886,9 +1939,9 @@ class OerCollection extends LitElement {
       }
       case "title":
         return html`<div class="title">
-            <a href="${item.slug}">${item.title}</a>${item.metadata?.published === false ? html`<span class="draft">Draft</span>` : ""}${this._preview(item, "inline")}
+            <a class="peek-title" href="${item.slug}">${item.title}</a>${statusBadge(item)}${this._preview(item, "inline")}
           </div>
-          ${item.description ? html`<div class="desc">${item.description}</div>` : ""}`;
+          ${item.description ? html`<div class="desc peek-desc">${item.description}</div>` : ""}`;
       case "type": {
         const t = this._type(item);
         return t ? html`<span class="eyebrow">${this._typeIcon(item)}${t.label}</span>` : "";
@@ -1982,7 +2035,13 @@ class OerCollection extends LitElement {
                 ${pick
                   ? html`<td class="col-pick"><input type="checkbox" class="pick" data-id="${i.id}" aria-label="Select ${i.title}" .checked="${this._selected.has(i.id)}" @change="${(e) => this._selectMany([i.id], e.target.checked)}" /></td>`
                   : ""}
-                ${cols.map((c) => html`<td class="col-${c.key}">${this._cell(c, i)}</td>`)}
+                ${cols.map((c) =>
+                  // one line per cell, cut short with an ellipsis; the row's
+                  // preview card (ui/row-peek.js) shows the whole of it
+                  c.key === "title" || c.key === "image"
+                    ? html`<td class="col-${c.key}">${this._cell(c, i)}</td>`
+                    : html`<td class="col-${c.key}" data-label="${c.label}"><div class="clip">${this._cell(c, i)}</div></td>`,
+                )}
               </tr>`,
           )}
         </tbody>
@@ -2033,7 +2092,7 @@ class OerCollection extends LitElement {
           <div class="media ${src ? "" : "ph"}">${src ? html`<img src="${src}" alt="" loading="lazy" />` : this._typeIcon(i)}</div>
           <div class="card-body">
             ${t && !oneType ? html`<span class="eyebrow">${this._typeIcon(i)}${t.label}</span>` : ""}
-            <span class="card-title">${i.title}${i.metadata?.published === false ? html`<span class="draft">Draft</span>` : ""}</span>
+            <span class="card-title">${i.title}${statusBadge(i)}</span>
             ${i.description ? html`<span class="desc">${i.description}</span>` : ""}
             <span class="card-meta">
               ${cover
@@ -2067,7 +2126,7 @@ class OerCollection extends LitElement {
       const courses = coursesOf(v.courses, this._all || []).map((c) => c.code);
       const preview = this._preview(i);
       return html`<div class="card-wrap ${preview ? "has-preview" : ""}">${preview}<a class="pw-card" href="${i.slug}">
-        <span class="pw-title"><strong>${i.title}</strong>${v.placeholder ? inDevelopmentBadge() : ""}${i.metadata?.published === false ? html`<span class="draft">Draft</span>` : ""}</span>
+        <span class="pw-title"><strong>${i.title}</strong>${v.placeholder ? inDevelopmentBadge() : ""}${statusBadge(i)}</span>
         ${i.description ? html`<p class="pw-desc">${i.description}</p>` : ""}
         <span class="pw-meta">
           ${courses.length ? html`<span>${courses.join(" or ")}</span>` : ""}
