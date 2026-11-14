@@ -25,7 +25,7 @@ import { html, css, LitElement } from "../lit.js";
 import { store, autorun, toJS } from "@haxtheweb/haxcms-elements/lib/core/HAXCMSLitElementTheme.js";
 import { LUCIDE_ICONS } from "../editor/lucide-icons.generated.js";
 import { registerBlocks } from "./register.js";
-import { rowPeek, rowPeekStyles } from "../ui/row-peek.js";
+import { cellTip, cellTipStyles } from "../ui/cell-tip.js";
 import { contentTypes, isSystemItem, coursesOf } from "../types/content-types.js";
 import { childrenMap } from "../outline/outline-model.js";
 import { resolveLinks, linkingFields } from "../types/relations.js";
@@ -41,7 +41,7 @@ const COURSE_TYPE = "oer:course";
 const TYPE_ORDER = ["oer:course", "oer:pathway", "oer:unit", "oer:lesson", "oer:lecture", "oer:tutorial", "oer:article", "oer:resource", "oer:exercise", "oer:reflection", "oer:project", "oer:activity", "oer:quiz", "oer:book"];
 
 // after a page's title: Draft (authors only see those), or Work in progress
-const statusBadge = (item) => (item.metadata?.published === false ? html`<span class="draft peek-badge">Draft</span>` : isWip(item) ? wipBadge("after peek-badge") : "");
+const statusBadge = (item) => (item.metadata?.published === false ? html`<span class="draft">Draft</span>` : isWip(item) ? wipBadge("after") : "");
 
 const lucide = (name, cls = "") =>
   html`<span class="lucide ${cls}" aria-hidden="true" style="--src:url(&quot;${LUCIDE_ICONS[name] || ""}&quot;)"></span>`;
@@ -117,7 +117,7 @@ class OerCollection extends LitElement {
 
   connectedCallback() {
     super.connectedCallback();
-    if (this.shadowRoot && this.hasUpdated && !this.__peek) this.__peek = rowPeek(this.shadowRoot);
+    if (this.shadowRoot && this.hasUpdated && !this.__tip) this.__tip = cellTip(this.shadowRoot);
     // a click outside an open menu closes it
     this.__outside = (e) => {
       if (this.__pop && !e.composedPath().some((n) => n.dataset?.popWrap === this.__pop)) this._closePop(false);
@@ -163,16 +163,16 @@ class OerCollection extends LitElement {
     });
   }
 
-  // the table rows' preview card (HAX can move a block, so this comes back
+  // tooltips for table text cut short (HAX can move a block, so this comes back
   // on reconnect too)
   firstUpdated() {
-    if (!this.__peek) this.__peek = rowPeek(this.shadowRoot);
+    if (!this.__tip) this.__tip = cellTip(this.shadowRoot);
   }
 
   disconnectedCallback() {
     this.__dispose?.();
-    this.__peek?.dispose();
-    this.__peek = null;
+    this.__tip?.dispose();
+    this.__tip = null;
     globalThis.document?.removeEventListener("pointerdown", this.__outside, true);
     this.__resize?.disconnect();
     super.disconnectedCallback();
@@ -678,7 +678,7 @@ class OerCollection extends LitElement {
   /* ---------- render ---------- */
 
   static get styles() {
-    return [formControls, pathwayChipStyles, rowPeekStyles, css`
+    return [formControls, pathwayChipStyles, cellTipStyles, css`
       :host {
         display: block;
         /* the page body may be justified; lists and tables read ragged-right */
@@ -1314,7 +1314,7 @@ class OerCollection extends LitElement {
         min-width: 13rem;
       }
       /* every cell keeps to one line: long values end in an ellipsis and
-         the row's preview card shows them whole */
+         a tooltip shows them whole */
       td.col-title .title a {
         min-width: 0;
         overflow: hidden;
@@ -1939,9 +1939,9 @@ class OerCollection extends LitElement {
       }
       case "title":
         return html`<div class="title">
-            <a class="peek-title" href="${item.slug}">${item.title}</a>${statusBadge(item)}${this._preview(item, "inline")}
+            <a class="trunc" href="${item.slug}">${item.title}</a>${statusBadge(item)}${this._preview(item, "inline")}
           </div>
-          ${item.description ? html`<div class="desc peek-desc">${item.description}</div>` : ""}`;
+          ${item.description ? html`<div class="desc trunc">${item.description}</div>` : ""}`;
       case "type": {
         const t = this._type(item);
         return t ? html`<span class="eyebrow">${this._typeIcon(item)}${t.label}</span>` : "";
@@ -2037,10 +2037,10 @@ class OerCollection extends LitElement {
                   : ""}
                 ${cols.map((c) =>
                   // one line per cell, cut short with an ellipsis; the row's
-                  // preview card (ui/row-peek.js) shows the whole of it
+                  // tooltip (ui/cell-tip.js) shows text that is cut short
                   c.key === "title" || c.key === "image"
                     ? html`<td class="col-${c.key}">${this._cell(c, i)}</td>`
-                    : html`<td class="col-${c.key}" data-label="${c.label}"><div class="clip">${this._cell(c, i)}</div></td>`,
+                    : html`<td class="col-${c.key}" data-label="${c.label}"><div class="clip trunc">${this._cell(c, i)}</div></td>`,
                 )}
               </tr>`,
           )}
