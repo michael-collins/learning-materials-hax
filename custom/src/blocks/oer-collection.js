@@ -1325,8 +1325,7 @@ class OerCollection extends LitElement {
         flex: none;
       }
       td.col-title .title .draft,
-      td.col-title .title .dev.after,
-      td.col-title .title .preview.inline {
+      td.col-title .title .dev.after {
         margin-left: 0;
       }
       td .desc {
@@ -1588,11 +1587,6 @@ class OerCollection extends LitElement {
       }
       .preview:hover {
         background: var(--accent, var(--muted, #f4f4f5));
-      }
-      .preview.inline {
-        position: static;
-        margin-left: 0.5rem;
-        vertical-align: middle;
       }
       .has-preview .pw-title {
         padding-right: 6rem;
@@ -1939,7 +1933,7 @@ class OerCollection extends LitElement {
       }
       case "title":
         return html`<div class="title">
-            <a class="trunc" href="${item.slug}">${item.title}</a>${statusBadge(item)}${this._preview(item, "inline")}
+            <a class="trunc" href="${item.slug}">${item.title}</a>${statusBadge(item)}
           </div>
           ${item.description ? html`<div class="desc trunc">${item.description}</div>` : ""}`;
       case "type": {

@@ -26112,8 +26112,7 @@ ${d}
         flex: none;
       }
       td.col-title .title .draft,
-      td.col-title .title .dev.after,
-      td.col-title .title .preview.inline {
+      td.col-title .title .dev.after {
         margin-left: 0;
       }
       td .desc {
@@ -26375,11 +26374,6 @@ ${d}
       }
       .preview:hover {
         background: var(--accent, var(--muted, #f4f4f5));
-      }
-      .preview.inline {
-        position: static;
-        margin-left: 0.5rem;
-        vertical-align: middle;
       }
       .has-preview .pw-title {
         padding-right: 6rem;
@@ -26692,7 +26686,7 @@ ${d}
         color: var(--primary, #0071b6);
       }
     `]}_typeIcon(e){const t=this._type(e);return t?.icon?l`<simple-icon-lite icon="${t.icon}"></simple-icon-lite>`:l`<span class="noicon"></span>`}_pills(e,t=3){const r=[];for(const o of this._fields){if(!o.header||!["select","text","number"].includes(o.kind))continue;const s=this._value(e,o.name);if(!(s===void 0||s===""||s===null)){for(const a of o.kind==="select"?gt(s):[s])r.push(o.kind==="select"&&this._filterFields.includes(o)?l`<button class="pill" title="Filter by ${o.label}" @click="${n=>(n.preventDefault(),this._setFilter(o.name,a))}">${this._label(o,a)}</button>`:l`<span class="pill muted">${o.kind==="text"&&/duration|time/i.test(o.name)?Ne("device:access-time","xs"):""}${this._label(o,a)}</span>`);if(r.length>=t)break}}return r}_cell(e,t){switch(e.key){case"image":{const r=this._image(t);return r?l`<img class="thumb" src="${r}" alt="" loading="lazy" />`:l`<span class="thumb"></span>`}case"title":return l`<div class="title">
-            <a class="trunc" href="${t.slug}">${t.title}</a>${$c(t)}${this._preview(t,"inline")}
+            <a class="trunc" href="${t.slug}">${t.title}</a>${$c(t)}
           </div>
           ${t.description?l`<div class="desc trunc">${t.description}</div>`:""}`;case"type":{const r=this._type(t);return r?l`<span class="eyebrow">${this._typeIcon(t)}${r.label}</span>`:""}case"tags":return gt(t.metadata?.tags).map(r=>l`<button class="pill muted" title="Filter by tag" @click="${()=>this._toggleTag(r)}">${r}</button>`);default:{const r=this._value(t,e.key);if(r===void 0||r===""||Array.isArray(r)&&!r.length)return"";const o=e.field?.kind;if(o==="relation")return Yr(t.metadata?.oerFields?.[e.key],this._all||[]).filter(s=>!s.missing).map((s,a)=>l`${a?", ":""}<a class="cell-link" href="${s.href}">${s.item.title}</a>${s.version?` v${s.version}`:""}`);if(o==="url"){let s=String(r);try{s=new URL(r).hostname.replace(/^www\./,"")}catch{}return l`<a class="cell-link" href="${r}" title="${r}">${s}</a>`}return o==="files"?ND(r).map((s,a)=>l`${a?", ":""}${s.url?l`<a class="cell-link" href="${s.url}" download>${s.title||UD(s.url)}</a>`:s.title}`):o==="select"&&this._filterFields.includes(e.field)?gt(r).map(s=>l`<button class="pill" title="Filter by ${e.label}" @click="${()=>this._setFilter(e.key,s)}">${this._label(e.field,s)}</button>`):o==="boolean"?r?"Yes":"No":this._plain(r,e.field)}}}_renderTable(e){const t=d=>d.fixed?!0:d.key==="type"?new Set(e.map(c=>c.metadata?.pageType)).size>1:d.key==="image"?e.some(c=>this._image(c)):d.key==="tags"?e.some(c=>gt(c.metadata?.tags).length):e.some(c=>{const h=this._value(c,d.key);return h!=null&&h!==""&&!(Array.isArray(h)&&!h.length)}),r=this._columns.filter(d=>d.fixed||this._columnOn(d)&&t(d)),o=this._state.sortKey||this.sort,s=this._canSelect,a=e.map(d=>d.id),n=a.filter(d=>this._selected.has(d)).length;return l`<div class="table-wrap">
       <table>
