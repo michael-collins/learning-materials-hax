@@ -5760,4 +5760,10 @@
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://michaelcollins.xyz/learning-materials-hax/exercises/sculpting-a-rock</loc>
+    <lastmod>2026-12-02T18:36:49.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
 </urlset>
