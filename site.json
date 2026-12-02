@@ -15,7 +15,7 @@
             "name": "learning-materials",
             "domain": "https://michaelcollins.xyz/learning-materials-hax/",
             "created": 1790801562,
-            "updated": 1796236546,
+            "updated": 1796236548,
             "version": "26.8.0"
         },
         "theme": {
@@ -12748,6 +12748,54 @@
                 "images": [],
                 "videos": [],
                 "updated": 1792026115
+            }
+        },
+        {
+            "id": "item-90f858af-fae3-4699-8ee0-60f1df617597",
+            "indent": 2,
+            "location": "pages/item-90f858af-fae3-4699-8ee0-60f1df617597/index.html",
+            "slug": "tutorials/rock-sculpting/sculpting-the-primary-shapes",
+            "order": 1,
+            "parent": "item-57deeca7-25e9-430f-88fc-d5aead3e1c1b",
+            "title": "Sculpting the primary shapes",
+            "description": "",
+            "metadata": {
+                "pageType": "oer:tutorial",
+                "published": false,
+                "oerFields": {
+                    "authors": [
+                        {
+                            "name": "Austin Caskie",
+                            "url": "https://www.youtube.com/channel/UC7wn9dB2_0SD3EKNGBtXMbQ"
+                        }
+                    ],
+                    "difficulty": "Beginner"
+                },
+                "oerVideoSource": {
+                    "source": "https://www.youtube.com/watch?v=qfT5TwoNvuI",
+                    "batch": "video-mx6gv30t",
+                    "captions": "speech",
+                    "duration": 3317,
+                    "written": true
+                },
+                "created": 1796236548,
+                "images": [],
+                "videos": [],
+                "updated": 1796236548,
+                "files": [
+                    "37fce32f-2a0b-e24f-2db9-bfdde8082512",
+                    "55621914-bebd-cef5-525c-dfec864d690b",
+                    "b134c873-07da-cd4e-3b49-594798c02a7e",
+                    "b1e401c1-4e38-7718-f775-82dffb6f4adb",
+                    "479c2c46-c46a-b798-9d4c-07b3cfb038e4",
+                    "4dd275e5-611d-526c-ebab-b278a15603d6",
+                    "c63ebe0e-2e80-d4f4-43d8-93e374a03190",
+                    "439a0e60-d4ab-eb19-25c0-26f9f7ddf1af",
+                    "87c7bf1b-8f7c-0652-d8ec-98cbc5ee9db9",
+                    "f2c79ff1-b9d3-3e83-4e63-43365872fd9f",
+                    "988b3413-b222-60ae-0855-06ef18d8b243",
+                    "0e86ea5f-eb35-3cd8-8bff-5900265432f5"
+                ]
             }
         },
         {
