@@ -15,7 +15,7 @@
             "name": "learning-materials",
             "domain": "https://michaelcollins.xyz/learning-materials-hax/",
             "created": 1790801562,
-            "updated": 1796236609,
+            "updated": 1796236610,
             "version": "26.8.0"
         },
         "theme": {
@@ -41277,7 +41277,7 @@
             "order": 70,
             "parent": "item-91e1ea23-4437-4dac-90cd-c8de6495e5a6",
             "title": "Sculpting a rock",
-            "description": "",
+            "description": "Set up a sculpting workspace in Blender and sculpt the primary shapes of a real rock, working from your own reference photos in PureRef.",
             "metadata": {
                 "pageType": "oer:exercise",
                 "published": false,
