@@ -1,11 +1,8 @@
 {
   "name": "learning-materials",
-  "version": "26.8.0",
+  "version": "0.0.0",
   "description": "",
   "main": "index.html",
-  "author": {
-    "name": "btopro"
-  },
   "license": "Apache-2.0",
   "private": false,
   "publishConfig": {

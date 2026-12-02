@@ -1,0 +1,29 @@
+{
+    "id": "item-3b359d54-eb59-4e01-bf71-86fc85ea208d",
+    "indent": 0,
+    "location": "pages/item-3b359d54-eb59-4e01-bf71-86fc85ea208d/index.json",
+    "slug": "wc/dart-203",
+    "order": 28,
+    "parent": null,
+    "title": "DART 203: 3D Digital Art & Design Fundamentals",
+    "description": "",
+    "metadata": {
+        "pageType": "oer:course-site",
+        "published": true,
+        "hideInMenu": true,
+        "overridePathauto": true,
+        "oerFields": {
+            "course": [
+                {
+                    "page": "item-d5f3b90b-f60c-4168-8e81-5dd4b7e7ed87",
+                    "version": ""
+                }
+            ]
+        },
+        "created": 1796230551,
+        "images": [],
+        "videos": [],
+        "updated": 1796230551
+    },
+    "content": "<oer-cs-hero><p></p></oer-cs-hero>\n<oer-cs-facts></oer-cs-facts>\n<oer-cs-learn><oer-cs-outcome><h3></h3><p></p></oer-cs-outcome></oer-cs-learn>\n<oer-cs-semester></oer-cs-semester>\n<oer-cs-make></oer-cs-make>\n<oer-cs-books></oer-cs-books>\n<oer-cs-people><p></p></oer-cs-people>\n<oer-cs-tools><oer-cs-tool><p></p></oer-cs-tool></oer-cs-tools>\n<oer-cs-faq><oer-cs-question><h3></h3><p></p></oer-cs-question></oer-cs-faq>\n<oer-cs-closing></oer-cs-closing>"
+}
