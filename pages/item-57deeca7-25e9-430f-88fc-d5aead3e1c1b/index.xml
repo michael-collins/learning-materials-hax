@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+<id>item-57deeca7-25e9-430f-88fc-d5aead3e1c1b</id>
+<indent>1</indent>
+<location>pages/item-57deeca7-25e9-430f-88fc-d5aead3e1c1b/index.xml</location>
+<slug>tutorials/rock-sculpting</slug>
+<order>22</order>
+<parent>item-751b71a8-2b0f-46b5-b9ef-58c1feec38ea</parent>
+<title>Rock sculpting</title>
+<description></description>
+<metadata>
+<pageType>oer:tutorial</pageType>
+<published>false</published>
+<oerFields>
+<authors>
+<item>
+<name>Austin Caskie</name>
+<url>https://www.youtube.com/channel/UC7wn9dB2_0SD3EKNGBtXMbQ</url>
+</item>
+</authors>
+<difficulty>Beginner</difficulty>
+</oerFields>
+<oerVideoSource>
+<source>https://www.youtube.com/playlist?list=PLwJcY4yOWBtxtuWYlzasWIPvEktoRFpcE</source>
+<batch>video-mx6guyrm</batch>
+<captions>none</captions>
+<kind>playlist</kind>
+</oerVideoSource>
+<created>1796236542</created>
+<images>
+</images>
+<videos>
+</videos>
+<updated>1796236542</updated>
+</metadata>
+<content><![CDATA[
+<p>A two-part series by Austin Caskie on sculpting in Blender, using a rock as the subject. Rocks are an approachable form with plenty of complexity: you can always sculpt a better one. The first part sets up a sculpting workspace; the second blocks in the rock's primary shapes from a real rock and reference photos of it.</p>
+<oer-tutorial-series></oer-tutorial-series>]]></content>
+</item>

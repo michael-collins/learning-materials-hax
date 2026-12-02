@@ -15,7 +15,7 @@
             "name": "learning-materials",
             "domain": "https://michaelcollins.xyz/learning-materials-hax/",
             "created": 1790801562,
-            "updated": 1796230571,
+            "updated": 1796236542,
             "version": "26.8.0"
         },
         "theme": {
@@ -27660,6 +27660,40 @@
                 "images": [],
                 "videos": [],
                 "updated": 1791902893
+            }
+        },
+        {
+            "id": "item-57deeca7-25e9-430f-88fc-d5aead3e1c1b",
+            "indent": 1,
+            "location": "pages/item-57deeca7-25e9-430f-88fc-d5aead3e1c1b/index.html",
+            "slug": "tutorials/rock-sculpting",
+            "order": 22,
+            "parent": "item-751b71a8-2b0f-46b5-b9ef-58c1feec38ea",
+            "title": "Rock sculpting",
+            "description": "",
+            "metadata": {
+                "pageType": "oer:tutorial",
+                "published": false,
+                "oerFields": {
+                    "authors": [
+                        {
+                            "name": "Austin Caskie",
+                            "url": "https://www.youtube.com/channel/UC7wn9dB2_0SD3EKNGBtXMbQ"
+                        }
+                    ],
+                    "difficulty": "Beginner"
+                },
+                "oerVideoSource": {
+                    "source": "https://www.youtube.com/playlist?list=PLwJcY4yOWBtxtuWYlzasWIPvEktoRFpcE",
+                    "batch": "video-mx6guyrm",
+                    "captions": "none",
+                    "kind": "playlist"
+                },
+                "created": 1796236542,
+                "images": [],
+                "videos": [],
+                "updated": 1796236542,
+                "files": []
             }
         },
         {

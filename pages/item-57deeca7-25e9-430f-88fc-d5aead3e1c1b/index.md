@@ -1,0 +1,1 @@
+A two-part series by Austin Caskie on sculpting in Blender, using a rock as the subject. Rocks are an approachable form with plenty of complexity: you can always sculpt a better one. The first part sets up a sculpting workspace; the second blocks in the rock's primary shapes from a real rock and reference photos of it.
