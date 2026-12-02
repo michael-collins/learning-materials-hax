@@ -15,7 +15,7 @@
             "name": "learning-materials",
             "domain": "https://michaelcollins.xyz/learning-materials-hax/",
             "created": 1790801562,
-            "updated": 1796230552,
+            "updated": 1796230571,
             "version": "26.8.0"
         },
         "theme": {
@@ -36356,7 +36356,7 @@
             "title": "DART 413: Digital Fabrication Studio",
             "description": "Digital Fabrication Studio, 4 credits.",
             "metadata": {
-                "published": false,
+                "published": true,
                 "hideInMenu": true,
                 "overridePathauto": true,
                 "oerFields": {
@@ -36369,19 +36369,19 @@
                 },
                 "pageType": "oer:course-site",
                 "created": 1791560758,
-                "updated": 1794617119,
+                "updated": 1796230570,
                 "images": [],
                 "videos": [],
                 "locked": false,
                 "status": "",
-                "icon": "courseicons:learning-objectives",
                 "oerSiteStyle": {
                     "scheme": "graphite",
                     "accent": "",
                     "fonts": "space"
                 },
                 "linkTarget": "_self",
-                "readtime": 1
+                "readtime": 1,
+                "files": []
             }
         },
         {
