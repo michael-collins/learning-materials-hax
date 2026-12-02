@@ -15,7 +15,7 @@
             "name": "learning-materials",
             "domain": "https://michaelcollins.xyz/learning-materials-hax/",
             "created": 1790801562,
-            "updated": 1796236543,
+            "updated": 1796236545,
             "version": "26.8.0"
         },
         "theme": {
@@ -8883,6 +8883,56 @@
                 "images": [],
                 "videos": [],
                 "updated": 1792026113
+            }
+        },
+        {
+            "id": "item-5e9972c5-3dab-47da-ae25-afba3951b3e9",
+            "indent": 2,
+            "location": "pages/item-5e9972c5-3dab-47da-ae25-afba3951b3e9/index.html",
+            "slug": "tutorials/rock-sculpting/setting-up-a-sculpting-workspace-in-blender",
+            "order": 0,
+            "parent": "item-57deeca7-25e9-430f-88fc-d5aead3e1c1b",
+            "title": "Setting up a sculpting workspace in Blender",
+            "description": "",
+            "metadata": {
+                "pageType": "oer:tutorial",
+                "published": false,
+                "oerFields": {
+                    "authors": [
+                        {
+                            "name": "Austin Caskie",
+                            "url": "https://www.youtube.com/channel/UC7wn9dB2_0SD3EKNGBtXMbQ"
+                        }
+                    ],
+                    "difficulty": "Beginner"
+                },
+                "oerVideoSource": {
+                    "source": "https://www.youtube.com/watch?v=7d92Td6tjyY",
+                    "batch": "video-mx6gv11e",
+                    "captions": "speech",
+                    "duration": 5061,
+                    "written": true
+                },
+                "created": 1796236545,
+                "images": [],
+                "videos": [],
+                "updated": 1796236545,
+                "files": [
+                    "5fcbb413-5008-e5c1-a2c5-eb5e5b6fc838",
+                    "c5137be0-6528-cfa7-60cc-88da2b2c9951",
+                    "5ca90c25-5bf5-37ec-0c97-e05abb051e33",
+                    "cdfe669c-ea04-19e4-f3a3-b55325006cf6",
+                    "34aca722-5f6c-b3bb-6131-ba8d48b764c7",
+                    "a4e8b317-c851-f56c-42a3-7d84721c08e2",
+                    "f1459efe-ddb0-328c-b5d8-e9b57211f443",
+                    "ed91f47f-5cb4-1c12-e23a-b2e9b47e43c9",
+                    "73ca5bec-2b0c-a393-1528-e526675cb118",
+                    "5ad27dcd-bf0d-23ce-5cfe-71288287f278",
+                    "2375cbc7-1f97-b442-47ba-b2ad7bda208d",
+                    "48e32fbd-1cb7-b780-82d6-6af8ff64dc52",
+                    "dea75f2f-8973-d563-7572-c27f06cc298a",
+                    "705f867e-3433-2d1e-e51a-6155f3a16897"
+                ]
             }
         },
         {
