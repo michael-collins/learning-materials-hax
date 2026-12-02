@@ -15,7 +15,7 @@
             "name": "learning-materials",
             "domain": "https://michaelcollins.xyz/learning-materials-hax/",
             "created": 1790801562,
-            "updated": 1796236545,
+            "updated": 1796236546,
             "version": "26.8.0"
         },
         "theme": {
@@ -8893,7 +8893,7 @@
             "order": 0,
             "parent": "item-57deeca7-25e9-430f-88fc-d5aead3e1c1b",
             "title": "Setting up a sculpting workspace in Blender",
-            "description": "",
+            "description": "Set up your tablet, reference and Blender for sculpting a rock: pen buttons, a PureRef board you study by drawing on it, a pie menu, Quick Favorites and a Scrape/Fill shortcut. Then learn the main brush groups and settings, MatCaps, and how Remesh adds detail.",
             "metadata": {
                 "pageType": "oer:tutorial",
                 "published": false,
