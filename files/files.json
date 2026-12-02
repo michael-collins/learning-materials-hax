@@ -1,7 +1,7 @@
 {
     "schema": "HAXCMS-FILE-SCHEMA-V1",
     "site": "learning-materials",
-    "generated": 1796236545,
+    "generated": 1796236546,
     "data": {
         "path": "files",
         "files": [
@@ -170,6 +170,18 @@
                 "dateCreated": 1796236545,
                 "fullUrl": "/files/setting-up-a-sculpting-workspace-in-blender-t4990.4.jpg?t=1796236545",
                 "url": "files/setting-up-a-sculpting-workspace-in-blender-t4990.4.jpg",
+                "width": 1600,
+                "height": 900
+            },
+            {
+                "uuid": "37fce32f-2a0b-e24f-2db9-bfdde8082512",
+                "path": "files/sculpting-the-primary-shapes-t0050.4.jpg",
+                "name": "sculpting-the-primary-shapes-t0050.4.jpg",
+                "mimetype": "image/jpeg",
+                "size": 124315,
+                "dateCreated": 1796236546,
+                "fullUrl": "/files/sculpting-the-primary-shapes-t0050.4.jpg?t=1796236546",
+                "url": "files/sculpting-the-primary-shapes-t0050.4.jpg",
                 "width": 1600,
                 "height": 900
             }
