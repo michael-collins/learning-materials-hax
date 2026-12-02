@@ -15,7 +15,7 @@
             "name": "learning-materials",
             "domain": "https://michaelcollins.xyz/learning-materials-hax/",
             "created": 1790801562,
-            "updated": 1796236549,
+            "updated": 1796236609,
             "version": "26.8.0"
         },
         "theme": {
@@ -41267,6 +41267,52 @@
                 "oerRubrics": [
                     "exercise@1.0.0"
                 ]
+            }
+        },
+        {
+            "id": "item-124e0798-a6f7-4581-a997-33b2ee1029ed",
+            "indent": 1,
+            "location": "pages/item-124e0798-a6f7-4581-a997-33b2ee1029ed/index.html",
+            "slug": "exercises/sculpting-a-rock",
+            "order": 70,
+            "parent": "item-91e1ea23-4437-4dac-90cd-c8de6495e5a6",
+            "title": "Sculpting a rock",
+            "description": "",
+            "metadata": {
+                "pageType": "oer:exercise",
+                "published": false,
+                "tags": [
+                    "Blender",
+                    "PureRef"
+                ],
+                "oerFields": {
+                    "difficulty": "Beginner",
+                    "image": "files/sculpting-a-rock-sculpt-and-references.jpg",
+                    "imageAlt": "A rough, clay-colored sculpt of a rock in Blender's viewport, beside a PureRef board of four photos of the real rock with its plane edges traced in green.",
+                    "license": "CC BY 4.0",
+                    "aiLicense": [
+                        "AIUL-WA",
+                        "AIUL-NA-3D"
+                    ],
+                    "authors": [
+                        {
+                            "name": "Michael Collins",
+                            "url": "https://michaelcollins.xyz"
+                        }
+                    ],
+                    "allowEmbed": true
+                },
+                "oerRubrics": [
+                    "exercise"
+                ],
+                "oerTutorialSeries": [
+                    "item-57deeca7-25e9-430f-88fc-d5aead3e1c1b"
+                ],
+                "created": 1796236609,
+                "images": [],
+                "videos": [],
+                "updated": 1796236609,
+                "files": []
             }
         },
         {

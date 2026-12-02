@@ -1,0 +1,35 @@
+id: item-124e0798-a6f7-4581-a997-33b2ee1029ed
+indent: 1
+location: pages/item-124e0798-a6f7-4581-a997-33b2ee1029ed/index.yaml
+slug: exercises/sculpting-a-rock
+order: 70
+parent: item-91e1ea23-4437-4dac-90cd-c8de6495e5a6
+title: Sculpting a rock
+description: ""
+metadata:
+  pageType: "oer:exercise"
+  published: false
+  tags:
+    - Blender
+    - PureRef
+  oerFields:
+    difficulty: Beginner
+    image: files/sculpting-a-rock-sculpt-and-references.jpg
+    imageAlt: "A rough, clay-colored sculpt of a rock in Blender's viewport, beside a PureRef board of four photos of the real rock with its plane edges traced in green."
+    license: CC BY 4.0
+    aiLicense:
+      - AIUL-WA
+      - AIUL-NA-3D
+    authors:
+      - name: Michael Collins
+        url: "https://michaelcollins.xyz"
+    allowEmbed: true
+  oerRubrics:
+    - exercise
+  oerTutorialSeries:
+    - item-57deeca7-25e9-430f-88fc-d5aead3e1c1b
+  created: 1796236609
+  images: []
+  videos: []
+  updated: 1796236609
+content: "<p>In this exercise, you will practice setting up a sculpting workspace in Blender and sculpting the primary shapes of a rock, working from a real rock and a PureRef board of your own reference photos.</p>\n<oer-tutorial-series series=\"item-57deeca7-25e9-430f-88fc-d5aead3e1c1b\" playlist=\"https://youtube.com/embed/videoseries?list=PLwJcY4yOWBtxtuWYlzasWIPvEktoRFpcE\" playlist-title=\"Sculpting a rock Tutorial\"></oer-tutorial-series>\n<h2>Learning Objectives</h2>\n<ol>\n<li>Become familiarized with Blender's sculpting workspace, brushes, and terminology.</li>\n<li>Practice collecting and studying reference images in PureRef.</li>\n<li>Use masking, remeshing, and sculpting brushes to block in the primary shapes of a form.</li>\n</ol>\n<h2>Instructions</h2>\n<p><strong>Note:</strong> You should have a basic understanding of Blender's interface to complete this exercise. A pen tablet is recommended for sculpting; the first tutorial shows how to set one up.</p>\n<ol>\n<li>Work through the Rock sculpting tutorials above to get to know the sculpting tools.\n<ul>\n<li><strong>NOTE:</strong> The tutorials stop once the primary shapes of the rock are in place. Cracks, bumps, and other surface detail are not part of this exercise.</li>\n</ul>\n</li>\n<li>Create a folder on your computer. <strong>This will be your project folder.</strong> Save all files to this folder.</li>\n<li>Find a real rock that you can hold and turn in your hand.</li>\n<li>Photograph the rock.\n<ul>\n<li>Set it on a plain white background, such as a large sheet of paper, and point a lamp at it.</li>\n<li>Take at least four photos, turning the rock between shots.</li>\n<li>Save the photos to a folder called <strong>references</strong> in your project folder.</li>\n</ul>\n</li>\n<li>Create a reference board in <a href=\"https://www.pureref.com/\">PureRef</a>.\n<ul>\n<li>Add your photos to the board and choose <strong>Mode</strong> ⟶ <strong>Always on top</strong> so the board stays in view while you work in Blender.</li>\n<li>Use <strong>Draw</strong> to trace the outline of the rock on one photo and its major planes on another.</li>\n<li>Save the board as <code>LASTNAME-rock.pur</code> in the project folder.</li>\n</ul>\n</li>\n<li>Set up Blender for sculpting.\n<ul>\n<li>Start a new scene with a <strong>UV Sphere</strong> and switch to the <strong>Sculpting</strong> workspace.</li>\n<li>Add <strong>Invert Mask</strong> and <strong>Pivot to Unmasked</strong> to <strong>Quick Favorites</strong> (<strong>Q</strong>).</li>\n<li>Assign the <strong>Scrape/Fill</strong> brush to the <strong>W</strong> key.</li>\n<li>Choose a clay <strong>MatCap</strong> and leave symmetry turned off.</li>\n</ul>\n</li>\n<li>Sculpt the primary shapes of your rock.\n<ul>\n<li>Match the silhouette to one photo at a time with the <strong>Grab</strong> brush (<strong>G</strong>). Turn the real rock in your hand to find each photo's view.</li>\n<li>Remesh after every big change to the silhouette (<strong>R</strong> to set the voxel size, <strong>CTRL</strong>+<strong>R</strong> to remesh). Keep the mesh as coarse as you can.</li>\n<li>Once the silhouette matches from every side, carve the major planes with the crease brush (<strong>SHIFT</strong>+<strong>C</strong>) and the <strong>Scrape/Fill</strong> brush (<strong>W</strong>).</li>\n<li>Use the <strong>Smooth</strong> brush sparingly. It erases the planes you have made.</li>\n</ul>\n</li>\n<li>Save the 3D scene file as <code>LASTNAME-rock.blend</code> in the project folder.</li>\n<li>Compress the project folder once you’ve completed the tutorial and rename it <code>LASTNAME-rock.zip</code>.</li>\n<li>Upload the .zip file to the assignment dropbox.</li>\n<li>Double check that you’ve included all files and that your .zip file can be downloaded and opened.</li>\n</ol>\n<h2>Grading Rubric</h2>\n<oer-rubric rubric-id=\"exercise\"></oer-rubric>"
