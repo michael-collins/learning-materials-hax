@@ -15,7 +15,7 @@
             "name": "learning-materials",
             "domain": "https://michaelcollins.xyz/learning-materials-hax/",
             "created": 1790801562,
-            "updated": 1796236542,
+            "updated": 1796236543,
             "version": "26.8.0"
         },
         "theme": {
@@ -27670,7 +27670,7 @@
             "order": 22,
             "parent": "item-751b71a8-2b0f-46b5-b9ef-58c1feec38ea",
             "title": "Rock sculpting",
-            "description": "",
+            "description": "Set up Blender for sculpting and block in the primary shapes of a rock, working from a real rock and your own reference photos.",
             "metadata": {
                 "pageType": "oer:tutorial",
                 "published": false,
