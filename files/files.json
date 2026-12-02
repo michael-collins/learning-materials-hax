@@ -304,6 +304,18 @@
                 "url": "files/sculpting-the-primary-shapes-t2760.4.jpg",
                 "width": 1600,
                 "height": 900
+            },
+            {
+                "uuid": "0e86ea5f-eb35-3cd8-8bff-5900265432f5",
+                "path": "files/sculpting-the-primary-shapes-t3310.0.jpg",
+                "name": "sculpting-the-primary-shapes-t3310.0.jpg",
+                "mimetype": "image/jpeg",
+                "size": 119907,
+                "dateCreated": 1796236548,
+                "fullUrl": "/files/sculpting-the-primary-shapes-t3310.0.jpg?t=1796236548",
+                "url": "files/sculpting-the-primary-shapes-t3310.0.jpg",
+                "width": 1600,
+                "height": 900
             }
         ]
     }
