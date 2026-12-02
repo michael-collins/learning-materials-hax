@@ -1,7 +1,7 @@
 {
     "schema": "HAXCMS-FILE-SCHEMA-V1",
     "site": "learning-materials",
-    "generated": 1796236548,
+    "generated": 1796236609,
     "data": {
         "path": "files",
         "files": [
@@ -316,6 +316,18 @@
                 "url": "files/sculpting-the-primary-shapes-t3310.0.jpg",
                 "width": 1600,
                 "height": 900
+            },
+            {
+                "uuid": "77d08b37-ff57-2075-ac4d-4a769dd31e46",
+                "path": "files/sculpting-a-rock-sculpt-and-references.jpg",
+                "name": "sculpting-a-rock-sculpt-and-references.jpg",
+                "mimetype": "image/jpeg",
+                "size": 86220,
+                "dateCreated": 1796236609,
+                "fullUrl": "/files/sculpting-a-rock-sculpt-and-references.jpg?t=1796236609",
+                "url": "files/sculpting-a-rock-sculpt-and-references.jpg",
+                "width": 1200,
+                "height": 674
             }
         ]
     }
