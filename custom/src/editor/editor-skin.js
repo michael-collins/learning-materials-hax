@@ -1101,9 +1101,12 @@ export const editorSkin = {
 
   /* page-break's edit-mode strip ("Select to edit Page details") */
   "page-break": css`
-    /* view-mode pencil menu; its actions live in the theme's page menu */
+    /* view-mode pencil menu, and the page-operations button newer HAX adds
+       when a theme registers none (haxcms-page-operations.outline-actions):
+       their actions live in the theme's page menu */
     #pageactionsbtn,
-    #menu {
+    #menu,
+    haxcms-page-operations.outline-actions {
       display: none !important;
     }
     /* edit mode: no full-width bar, just a compact "Page details" button;
