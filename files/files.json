@@ -1,7 +1,7 @@
 {
     "schema": "HAXCMS-FILE-SCHEMA-V1",
     "site": "learning-materials",
-    "generated": 1796236547,
+    "generated": 1796236548,
     "data": {
         "path": "files",
         "files": [
@@ -278,6 +278,18 @@
                 "dateCreated": 1796236547,
                 "fullUrl": "/files/sculpting-the-primary-shapes-t1715.0.jpg?t=1796236547",
                 "url": "files/sculpting-the-primary-shapes-t1715.0.jpg",
+                "width": 1600,
+                "height": 900
+            },
+            {
+                "uuid": "f2c79ff1-b9d3-3e83-4e63-43365872fd9f",
+                "path": "files/sculpting-the-primary-shapes-t2575.8.jpg",
+                "name": "sculpting-the-primary-shapes-t2575.8.jpg",
+                "mimetype": "image/jpeg",
+                "size": 106066,
+                "dateCreated": 1796236548,
+                "fullUrl": "/files/sculpting-the-primary-shapes-t2575.8.jpg?t=1796236548",
+                "url": "files/sculpting-the-primary-shapes-t2575.8.jpg",
                 "width": 1600,
                 "height": 900
             }
