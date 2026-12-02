@@ -1,7 +1,7 @@
 {
     "schema": "HAXCMS-FILE-SCHEMA-V1",
     "site": "learning-materials",
-    "generated": 1796236544,
+    "generated": 1796236545,
     "data": {
         "path": "files",
         "files": [
@@ -86,6 +86,18 @@
                 "dateCreated": 1796236544,
                 "fullUrl": "/files/setting-up-a-sculpting-workspace-in-blender-t2226.0.jpg?t=1796236544",
                 "url": "files/setting-up-a-sculpting-workspace-in-blender-t2226.0.jpg",
+                "width": 1600,
+                "height": 900
+            },
+            {
+                "uuid": "ed91f47f-5cb4-1c12-e23a-b2e9b47e43c9",
+                "path": "files/setting-up-a-sculpting-workspace-in-blender-t2440.4.jpg",
+                "name": "setting-up-a-sculpting-workspace-in-blender-t2440.4.jpg",
+                "mimetype": "image/jpeg",
+                "size": 109125,
+                "dateCreated": 1796236544,
+                "fullUrl": "/files/setting-up-a-sculpting-workspace-in-blender-t2440.4.jpg?t=1796236544",
+                "url": "files/setting-up-a-sculpting-workspace-in-blender-t2440.4.jpg",
                 "width": 1600,
                 "height": 900
             }
