@@ -15,7 +15,7 @@
             "name": "learning-materials",
             "domain": "https://michaelcollins.xyz/learning-materials-hax/",
             "created": 1790801562,
-            "updated": 1796236548,
+            "updated": 1796236549,
             "version": "26.8.0"
         },
         "theme": {
@@ -12758,7 +12758,7 @@
             "order": 1,
             "parent": "item-57deeca7-25e9-430f-88fc-d5aead3e1c1b",
             "title": "Sculpting the primary shapes",
-            "description": "",
+            "description": "Block in the big forms of a real rock in Blender from your own reference photos: match its silhouette with the Grab brush, check it with plumb lines, and carve its major planes with the Crease and Scrape/Fill brushes.",
             "metadata": {
                 "pageType": "oer:tutorial",
                 "published": false,
