@@ -15,7 +15,7 @@
             "name": "learning-materials",
             "domain": "https://michaelcollins.xyz/learning-materials-hax/",
             "created": 1790801562,
-            "updated": 1796314498,
+            "updated": 1796322084,
             "version": "26.8.0"
         },
         "theme": {
@@ -8905,7 +8905,7 @@
                         }
                     ],
                     "difficulty": "Beginner",
-                    "license": "All Rights Reserved"
+                    "license": "CC BY 4.0"
                 },
                 "oerVideoSource": {
                     "source": "https://www.youtube.com/watch?v=7d92Td6tjyY",
@@ -8917,7 +8917,7 @@
                 "created": 1796236545,
                 "images": [],
                 "videos": [],
-                "updated": 1796314497,
+                "updated": 1796322083,
                 "files": [
                     "5fcbb413-5008-e5c1-a2c5-eb5e5b6fc838",
                     "c5137be0-6528-cfa7-60cc-88da2b2c9951",
@@ -12771,7 +12771,7 @@
                         }
                     ],
                     "difficulty": "Beginner",
-                    "license": "All Rights Reserved"
+                    "license": "CC BY 4.0"
                 },
                 "oerVideoSource": {
                     "source": "https://www.youtube.com/watch?v=qfT5TwoNvuI",
@@ -12783,7 +12783,7 @@
                 "created": 1796236548,
                 "images": [],
                 "videos": [],
-                "updated": 1796314497,
+                "updated": 1796322083,
                 "files": [
                     "37fce32f-2a0b-e24f-2db9-bfdde8082512",
                     "55621914-bebd-cef5-525c-dfec864d690b",
@@ -27782,7 +27782,7 @@
                         }
                     ],
                     "difficulty": "Beginner",
-                    "license": "All Rights Reserved"
+                    "license": "CC BY 4.0"
                 },
                 "oerVideoSource": {
                     "source": "https://www.youtube.com/playlist?list=PLwJcY4yOWBtxtuWYlzasWIPvEktoRFpcE",
@@ -27793,7 +27793,7 @@
                 "created": 1796236542,
                 "images": [],
                 "videos": [],
-                "updated": 1796314497,
+                "updated": 1796322083,
                 "files": []
             }
         },
