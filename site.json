@@ -15,7 +15,7 @@
             "name": "learning-materials",
             "domain": "https://michaelcollins.xyz/learning-materials-hax/",
             "created": 1790801562,
-            "updated": 1796236610,
+            "updated": 1796313242,
             "version": "26.8.0"
         },
         "theme": {
@@ -8896,7 +8896,7 @@
             "description": "Set up your tablet, reference and Blender for sculpting a rock: pen buttons, a PureRef board you study by drawing on it, a pie menu, Quick Favorites and a Scrape/Fill shortcut. Then learn the main brush groups and settings, MatCaps, and how Remesh adds detail.",
             "metadata": {
                 "pageType": "oer:tutorial",
-                "published": false,
+                "published": true,
                 "oerFields": {
                     "authors": [
                         {
@@ -8916,7 +8916,7 @@
                 "created": 1796236545,
                 "images": [],
                 "videos": [],
-                "updated": 1796236545,
+                "updated": 1796313241,
                 "files": [
                     "5fcbb413-5008-e5c1-a2c5-eb5e5b6fc838",
                     "c5137be0-6528-cfa7-60cc-88da2b2c9951",
@@ -12761,7 +12761,7 @@
             "description": "Block in the big forms of a real rock in Blender from your own reference photos: match its silhouette with the Grab brush, check it with plumb lines, and carve its major planes with the Crease and Scrape/Fill brushes.",
             "metadata": {
                 "pageType": "oer:tutorial",
-                "published": false,
+                "published": true,
                 "oerFields": {
                     "authors": [
                         {
@@ -12781,7 +12781,7 @@
                 "created": 1796236548,
                 "images": [],
                 "videos": [],
-                "updated": 1796236548,
+                "updated": 1796313241,
                 "files": [
                     "37fce32f-2a0b-e24f-2db9-bfdde8082512",
                     "55621914-bebd-cef5-525c-dfec864d690b",
@@ -27771,7 +27771,7 @@
             "description": "Set up Blender for sculpting and block in the primary shapes of a rock, working from a real rock and your own reference photos.",
             "metadata": {
                 "pageType": "oer:tutorial",
-                "published": false,
+                "published": true,
                 "oerFields": {
                     "authors": [
                         {
@@ -27790,7 +27790,7 @@
                 "created": 1796236542,
                 "images": [],
                 "videos": [],
-                "updated": 1796236542,
+                "updated": 1796313241,
                 "files": []
             }
         },
@@ -41280,7 +41280,7 @@
             "description": "Set up a sculpting workspace in Blender and sculpt the primary shapes of a real rock, working from your own reference photos in PureRef.",
             "metadata": {
                 "pageType": "oer:exercise",
-                "published": false,
+                "published": true,
                 "tags": [
                     "Blender",
                     "PureRef"
@@ -41311,7 +41311,7 @@
                 "created": 1796236609,
                 "images": [],
                 "videos": [],
-                "updated": 1796236609,
+                "updated": 1796313241,
                 "files": []
             }
         },
