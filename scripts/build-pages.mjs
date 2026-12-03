@@ -18,12 +18,15 @@
 //    which serves whatever HAX releases next. --hax-build points at that
 //    folder (the publish workflow downloads 26.8.1's).
 // 4. Each published page gets <slug>/index.html with its title,
-//    description, canonical link and citation tags in real HTML (crawlers
+//    description, canonical link, citation tags and its own licence link
+//    (in place of the site-wide one HAX writes) in real HTML (crawlers
 //    that don't run JavaScript, such as Google Scholar, read them); the app
 //    still loads and routes to the page. --domain makes the links absolute.
 import { readFileSync, writeFileSync, mkdirSync, cpSync, existsSync, rmSync, lstatSync, readdirSync, statSync } from "node:fs";
 import path from "node:path";
 import { createRequire } from "node:module";
+// the licence list and deed addresses the theme uses (a file with no imports)
+import { ccLicense } from "../custom/src/types/licenses.js";
 
 const SITE_DIR = path.resolve(new URL("..", import.meta.url).pathname);
 const args = process.argv.slice(2);
@@ -220,12 +223,9 @@ const typeOf = (id) => types.find((t) => t.id === id) || { fields: [] };
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const pad = (n) => String(n).padStart(2, "0");
 const ymd = (d, sep = "/") => `${d.getFullYear()}${sep}${pad(d.getMonth() + 1)}${sep}${pad(d.getDate())}`;
-const CC = (code) => {
-  const c = String(code || "").trim();
-  if (/^cc0/i.test(c)) return "https://creativecommons.org/publicdomain/zero/1.0/";
-  const m = c.match(/^CC\s+([A-Z-]+)\s+(\d\.\d)$/i);
-  return m ? `https://creativecommons.org/licenses/${m[1].toLowerCase()}/${m[2]}/` : c;
-};
+// a licence's deed address, as the footer links it ("" when it has none:
+// All Rights Reserved, a licence in words only)
+const deed = (code) => ccLicense(code)?.url || "";
 
 // a page's fields, with its type's defaults (as the footer reads them)
 function fieldsOf(item) {
@@ -283,14 +283,28 @@ function headFor(item) {
     ["DC.identifier", c.permalink],
     ["DC.language", "en"],
     ["DC.type", "Text"],
-    ...(c.license ? [["DC.rights", CC(c.license)]] : []),
+    ...(c.license ? [["DC.rights", deed(c.license) || String(c.license)]] : []),
     ...(c.description ? [["DC.description", c.description]] : []),
   ];
   return [
     ...meta.filter(([, v]) => v).map(([n, v]) => `  <meta name="${esc(n)}" content="${esc(v)}" data-oer-cite />`),
     ...(DOMAIN !== "/" ? [`  <link rel="canonical" href="${esc(abs(item.slug))}" />`] : []),
+    ...licenseLink(item),
   ].join("\n");
 }
+
+// The page's licence for machines. HAX writes the site's licence setting
+// into index.html as <link rel="license">, the same on every page, whatever
+// the page says: that one comes out of the template (LICENSE_LINK) and each
+// page file links the deed of the licence its footer shows, or has no such
+// link when there's no deed (All Rights Reserved, a licence in words only)
+// or no licence line (untyped pages). The running site does the same on
+// every page change (custom/src/types/page-license.js).
+function licenseLink(item) {
+  const cc = item?.metadata?.pageType ? ccLicense(citeInfo(item).license) : null;
+  return cc?.url ? [`  <link rel="license" href="${esc(cc.url)}" title="${esc(cc.name)}" />`] : [];
+}
+const LICENSE_LINK = /[ \t]*<link\b(?=[^>]*\srel=["'][^"']*\blicense\b)[^>]*>[ \t]*\r?\n?/gi;
 
 // HAX's index.html sets its <base> from a script, after the browser has
 // already fetched the preloaded files relative to the page's own address
@@ -301,8 +315,10 @@ const BASE = DOMAIN !== "/" ? new URL(DOMAIN).pathname.replace(/\/?$/, "/") : "/
 // editing server there's no way in before it)
 const SCHEME = `<script>try{var c=localStorage.getItem("oer-theme");document.documentElement.dataset.oerScheme=(c?c==="dark":matchMedia("(prefers-color-scheme: dark)").matches||JSON.parse(localStorage.getItem("app-hax-darkMode"))===true)?"dark":"light"}catch(e){}</script>`;
 const withBase = (html) => html.replace(/<head>/, `<head>\n  <base href="${esc(BASE)}" />\n  ${SCHEME}`);
-const template = withBase(readFileSync(path.join(SITE_DIR, "index.html"), "utf8"));
-writeFileSync(path.join(OUT, "index.html"), template);
+const template = withBase(readFileSync(path.join(SITE_DIR, "index.html"), "utf8")).replace(LICENSE_LINK, "");
+// the site's address opens its first page (HAX's home): that page's licence
+const home = licenseLink(items.find((i) => i.id !== undefined));
+writeFileSync(path.join(OUT, "index.html"), home.length ? template.replace(/<\/head>/, `${home.join("\n")}\n</head>`) : template);
 let pages = 0;
 for (const item of items) {
   if (!item.slug || item.metadata?.published === false) continue;

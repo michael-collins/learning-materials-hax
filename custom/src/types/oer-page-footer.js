@@ -13,7 +13,8 @@
  *      Includes it…), the first few shown with the rest a click away
  *
  * The page's OER Schema JSON-LD is always written to the document head for
- * search engines and harvesters.
+ * search engines and harvesters. The head's licence link follows the same
+ * licence (page-license.js).
  *
  * Values come from the page's type fields (license, aiLicense, authors /
  * author) and the site; ?hideAILicense=true leaves the AI block out (embed
@@ -27,6 +28,7 @@ import { contentTypes, SYSTEM_TYPE, peopleOf, coursesOf } from "./content-types.
 import { usedIn } from "./relations.js";
 import { versionsDialog } from "../versions/oer-versions-dialog.js";
 import { ccLicense, ccIcon } from "./licenses.js";
+import { shownItem, shownFields } from "./page-license.js";
 import { loadAiul, aiulInfo, AIUL_GUIDE } from "./aiul.js";
 import { deliveryFromCourse } from "../lms/offering-schedule.js";
 import { RUBRIC_TYPE, rubricOf, rubricJsonLd } from "../rubrics/rubric-model.js";
@@ -104,10 +106,8 @@ class OerPageFooter extends LitElement {
         this._dark = dark;
         this._items = items;
         this._site = manifest;
-        const fresh = active && items.find((i) => i.id === active.id);
         // linked chapters credit their source
-        const ref = fresh?.metadata?.oerRef?.page && items.find((i) => i.id === fresh.metadata.oerRef.page);
-        this._item = ref ? { ...fresh, metadata: { ...fresh.metadata, oerFields: ref.metadata?.oerFields || {} } } : fresh || active;
+        this._item = shownItem(active, items);
         this._cite = false;
         this._schemaOpen = false;
         this._usedAll = false;
@@ -171,13 +171,10 @@ class OerPageFooter extends LitElement {
     super.disconnectedCallback();
   }
 
-  // the page's values, falling back to its type's field defaults
+  // the page's values, falling back to its type's field defaults (shared
+  // with the head's licence link, page-license.js)
   get _fields() {
-    const values = { ...(this._item?.metadata?.oerFields || {}) };
-    for (const f of this._type?.fields || []) {
-      if ((values[f.name] === undefined || values[f.name] === "") && f.default) values[f.name] = f.default;
-    }
-    return values;
+    return shownFields(this._item, this._items);
   }
 
   // [{ name, url }]: the page's Authors (a People field), an older single

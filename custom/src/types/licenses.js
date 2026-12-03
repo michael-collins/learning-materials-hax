@@ -1,6 +1,9 @@
 /**
  * Licences as the Decap site lists them, and how to show one: name, deed
  * link and the Creative Commons badge icons.
+ *
+ * No imports here: scripts/build-pages.mjs reads this file in Node too, so
+ * the published page files name the same deed as the running site.
  */
 export const LICENSES = ["CC BY 4.0", "CC BY-SA 4.0", "CC BY-NC 4.0", "CC BY-NC-SA 4.0", "CC BY-ND 4.0", "CC BY-NC-ND 4.0", "CC0 1.0", "Public domain", "All Rights Reserved"];
 

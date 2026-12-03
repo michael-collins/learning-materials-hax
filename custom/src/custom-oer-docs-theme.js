@@ -58,6 +58,7 @@ import { isSystemItem, contentTypes, isHeading } from "./types/content-types.js"
 import { flatten } from "./outline/outline-model.js";
 import "./types/oer-page-header.js";
 import "./types/oer-page-footer.js";
+import { installLicenseLink } from "./types/page-license.js";
 import { isEmbedded, startEmbedReporting } from "./embed/embed-mode.js";
 import { embedDialog } from "./embed/oer-embed-dialog.js";
 import { isSnapshot, versionsOf } from "./versions/versioning.js";
@@ -490,6 +491,7 @@ class CustomOerDocsTheme extends HAXCMSLitElementTheme {
     installEditorChrome();
     installLayoutBreakpoints();
     installFootnotes();
+    installLicenseLink();
     if (!themeSkinRegistered) {
       themeSkinRegistered = true;
       registerShadowStyles(themeSkin);
