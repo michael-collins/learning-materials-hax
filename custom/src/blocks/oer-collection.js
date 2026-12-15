@@ -91,7 +91,7 @@ class OerCollection extends LitElement {
       // only pages for this course code (their Courses field); empty on a
       // Course page means that page's course
       course: { type: String, reflect: true },
-      group: { type: String, reflect: true }, // grouping to start with: "" | "type"
+      group: { type: String, reflect: true }, // grouping to start with: "" | "type" | a filter field ("courses")
       // the table's columns at first, comma-separated keys (image, title,
       // type, tags or a field's name); the rest are under Columns. Empty:
       // every column with something to show, except on a Course page
@@ -621,10 +621,11 @@ class OerCollection extends LitElement {
     const by = this._groupBy;
     if (!by) return [{ key: "", items: list }];
     const map = new Map();
+    const field = this._fields.find((f) => f.name === by);
+    const OTHER = "Other";
     for (const i of list) {
-      const field = this._fields.find((f) => f.name === by);
       const keys = by === "type" ? [this._type(i)?.label || "No type"] : toList(this._value(i, by)).map((v) => (field ? this._label(field, v) : v));
-      for (const k of keys.length ? keys : ["—"]) {
+      for (const k of keys.length ? keys : [OTHER]) {
         if (!map.has(k)) map.set(k, []);
         map.get(k).push(i);
       }
@@ -639,7 +640,10 @@ class OerCollection extends LitElement {
       };
       groups.sort((a, b) => rank(a.key) - rank(b.key));
     }
-    return groups;
+    // by a linked page (a course): by name, DART 113 before DART 413
+    if (field?.kind === "relation") groups.sort((a, b) => a.key.localeCompare(b.key, undefined, { numeric: true }));
+    // pages with nothing in that field last
+    return [...groups.filter((g) => g.key !== OTHER), ...groups.filter((g) => g.key === OTHER)];
   }
 
   /* ---------- actions ---------- */
@@ -2588,7 +2592,7 @@ class OerCollection extends LitElement {
           },
           { property: "scope", title: "From", inputMethod: "select", options: SCOPES },
           { property: "course", title: "Course", description: "Only pages for this course code (e.g. DART 413). On a Course page, leave empty for that course.", inputMethod: "textfield" },
-          { property: "group", title: "Group by", inputMethod: "select", options: { "": "None", type: "Content type" } },
+          { property: "group", title: "Group by", inputMethod: "select", options: { "": "None", type: "Content type", courses: "Course" } },
           { property: "columns", title: "Table columns", description: "Shown at first, separated by commas: image, title, type, tags or a field's name (difficulty, courses…). Readers can show the rest from Columns. Empty: every column with something in it (on a Course page: image, title, tags, difficulty).", inputMethod: "textfield" },
           { property: "view", title: "View", inputMethod: "select", options: VIEWS },
           { property: "sort", title: "Sort by", inputMethod: "select", options: SORTS },
