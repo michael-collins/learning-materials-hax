@@ -1,0 +1,115 @@
+# Release the site for oer.dmd.psu.edu: the same read-only copy as GitHub
+# Pages (scripts/build-pages.mjs: published pages only, HAX's code included,
+# no editing), built for that address and attached to a GitHub release as
+# oer-site.tar.gz. The server installs it with scripts/deploy-release.sh,
+# so it needs only curl and tar, not Node or git.
+#
+# It runs only when started: Actions → "Release for oer.dmd.psu.edu" → Run
+# workflow. It builds what's pushed to main: push HAX's local commits first.
+# The release notes list the pages added and taken off since the last
+# release. The 10 newest releases are kept, so the server can go back.
+name: Release for oer.dmd.psu.edu
+
+on:
+  workflow_dispatch:
+    inputs:
+      domain:
+        description: The site's address
+        default: https://oer.dmd.psu.edu/
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+env:
+  HAX_VERSION: 26.8.1
+  KEEP: 10
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      DOMAIN: ${{ inputs.domain }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Get HAX's code
+        run: |
+          npm pack "@haxtheweb/haxcms-nodejs@${HAX_VERSION}" --silent
+          tar -xzf "haxtheweb-haxcms-nodejs-${HAX_VERSION}.tgz" package/dist/public
+
+      - name: Build the published copy
+        run: node scripts/build-pages.mjs "$RUNNER_TEMP/site" --hax-build package/dist/public --domain "$DOMAIN"
+
+      # .oer-deploy marks the folder as this site's, so deploy-release.sh
+      # never empties a folder holding something else; the .htaccess turns
+      # off folder listings (deploy-release.sh removes it if Apache refuses it)
+      - name: Apache settings and the deploy marker
+        run: |
+          TAG="site-$(date -u +%Y-%m-%d-%H%M)"
+          echo "TAG=$TAG" >> "$GITHUB_ENV"
+          cd "$RUNNER_TEMP/site"
+          rm -f .nojekyll
+          printf '%s\n%s\n' "$DOMAIN" "$TAG" > .oer-deploy
+          cat > .htaccess <<'EOF'
+          # written by .github/workflows/release.yml
+          Options -Indexes
+          DirectoryIndex index.html
+          AddType text/javascript .mjs
+          AddType application/manifest+json .webmanifest
+          EOF
+
+      - name: Package
+        run: |
+          cd "$RUNNER_TEMP"
+          tar -czf oer-site.tar.gz -C site .
+          sha256sum oer-site.tar.gz > oer-site.tar.gz.sha256
+          cp site/site.json site.json
+          ls -lh oer-site.tar.gz
+
+      - name: Release notes (pages added and taken off since the last release)
+        run: |
+          cd "$RUNNER_TEMP"
+          gh release download -R "$GITHUB_REPOSITORY" --pattern site.json -D prev 2>/dev/null || true
+          node - <<'EOF'
+          const fs = require("fs");
+          const items = (f) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")).items : null);
+          const now = items("site.json"), prev = items("prev/site.json");
+          const { DOMAIN, TAG } = process.env;
+          const lines = [`${now.length} pages, built from ${process.env.GITHUB_SHA.slice(0, 7)} for ${DOMAIN}`, ""];
+          const list = (label, xs) => {
+            lines.push(`**${label}: ${xs.length}**`, "");
+            for (const i of xs.slice(0, 100)) lines.push(`- ${i.title} (\`${i.slug}\`)`);
+            if (xs.length > 100) lines.push(`- … and ${xs.length - 100} more`);
+            lines.push("");
+          };
+          if (!prev) lines.push("The first release: nothing to compare with.", "");
+          else {
+            const p = new Set(prev.map((i) => i.id)), n = new Set(now.map((i) => i.id));
+            list("Pages added", now.filter((i) => !p.has(i.id)));
+            list("Pages taken off", prev.filter((i) => !n.has(i.id)));
+          }
+          lines.push("Install on the server:", "", "```", `~/deploy-release.sh /path/to/OER ${TAG}`, "```");
+          fs.writeFileSync("notes.md", lines.join("\n"));
+          EOF
+          cat notes.md
+
+      - name: Publish the release
+        run: |
+          cd "$RUNNER_TEMP"
+          gh release create "$TAG" -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "$TAG" --notes-file notes.md \
+            oer-site.tar.gz oer-site.tar.gz.sha256 site.json
+
+      - name: Keep the newest releases
+        run: |
+          gh release list -R "$GITHUB_REPOSITORY" --limit 200 --json tagName,createdAt \
+            --jq '[.[] | select(.tagName | startswith("site-"))] | sort_by(.createdAt) | reverse | .[(env.KEEP | tonumber):] | .[].tagName' |
+            xargs -r -n1 gh release delete -R "$GITHUB_REPOSITORY" --cleanup-tag -y
