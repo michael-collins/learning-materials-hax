@@ -15,7 +15,7 @@
             "name": "learning-materials",
             "domain": "https://michaelcollins.xyz/learning-materials-hax/",
             "created": 1790801562,
-            "updated": 1797397093,
+            "updated": 1797401019,
             "version": "26.8.0"
         },
         "theme": {
@@ -8265,7 +8265,7 @@
             "id": "item-e717a7a9-126f-4d6b-aa92-d9d3b97a120d",
             "indent": 1,
             "location": "pages/item-e717a7a9-126f-4d6b-aa92-d9d3b97a120d/index.html",
-            "slug": "what-design-and-truth-say-about-each-other",
+            "slug": "reflections/what-design-and-truth-say-about-each-other",
             "order": 0,
             "parent": "item-51cc91b4-48cc-4ce0-b50e-47c1887aed29",
             "title": "What Design and Truth Say about Each Other",
@@ -8299,11 +8299,15 @@
                 "created": 1791231123,
                 "images": [],
                 "videos": [],
-                "updated": 1791551508,
+                "updated": 1797401019,
                 "overridePathauto": true,
                 "hideInMenu": false,
                 "locked": false,
-                "readtime": 1
+                "readtime": 1,
+                "oerFormerSlugs": [
+                    "what-design-and-truth-say-about-each-other"
+                ],
+                "files": []
             }
         },
         {
@@ -12128,7 +12132,7 @@
             "id": "item-456e9ddb-5b15-4e62-88e0-c51ffa2e8b24",
             "indent": 1,
             "location": "pages/item-456e9ddb-5b15-4e62-88e0-c51ffa2e8b24/index.html",
-            "slug": "design-as-tragedy-the-rise-and-fall-of-the-twin-towers",
+            "slug": "reflections/design-as-tragedy-the-rise-and-fall-of-the-twin-towers",
             "order": 1,
             "parent": "item-51cc91b4-48cc-4ce0-b50e-47c1887aed29",
             "title": "Design as Tragedy: The Rise and Fall of the Twin Towers",
@@ -12162,11 +12166,15 @@
                 "created": 1791231123,
                 "images": [],
                 "videos": [],
-                "updated": 1791551508,
+                "updated": 1797401019,
                 "overridePathauto": true,
                 "hideInMenu": false,
                 "locked": false,
-                "readtime": 1
+                "readtime": 1,
+                "oerFormerSlugs": [
+                    "design-as-tragedy-the-rise-and-fall-of-the-twin-towers"
+                ],
+                "files": []
             }
         },
         {
@@ -18541,7 +18549,7 @@
             "id": "item-eeaa188c-39a4-4fe8-9e80-da2de0186aeb",
             "indent": 1,
             "location": "pages/item-eeaa188c-39a4-4fe8-9e80-da2de0186aeb/index.html",
-            "slug": "edsel-s-law-how-bad-design-happens",
+            "slug": "reflections/edsel-s-law-how-bad-design-happens",
             "order": 2,
             "parent": "item-51cc91b4-48cc-4ce0-b50e-47c1887aed29",
             "title": "Edsel's Law: How Bad Design Happens",
@@ -18575,11 +18583,15 @@
                 "created": 1791231123,
                 "images": [],
                 "videos": [],
-                "updated": 1791551508,
+                "updated": 1797401019,
                 "overridePathauto": true,
                 "hideInMenu": false,
                 "locked": false,
-                "readtime": 1
+                "readtime": 1,
+                "oerFormerSlugs": [
+                    "edsel-s-law-how-bad-design-happens"
+                ],
+                "files": []
             }
         },
         {
@@ -20779,7 +20791,7 @@
             "id": "item-025f599c-65f1-41d7-9bdd-10778199ea2f",
             "indent": 1,
             "location": "pages/item-025f599c-65f1-41d7-9bdd-10778199ea2f/index.html",
-            "slug": "designs-of-darkness",
+            "slug": "reflections/designs-of-darkness",
             "order": 3,
             "parent": "item-51cc91b4-48cc-4ce0-b50e-47c1887aed29",
             "title": "Designs of Darkness",
@@ -20813,11 +20825,15 @@
                 "created": 1791231123,
                 "images": [],
                 "videos": [],
-                "updated": 1791551508,
+                "updated": 1797401019,
                 "overridePathauto": true,
                 "hideInMenu": false,
                 "locked": false,
-                "readtime": 1
+                "readtime": 1,
+                "oerFormerSlugs": [
+                    "designs-of-darkness"
+                ],
+                "files": []
             }
         },
         {
@@ -26523,7 +26539,7 @@
             "id": "item-8791fde3-3e35-4a01-bd33-2064ed777616",
             "indent": 1,
             "location": "pages/item-8791fde3-3e35-4a01-bd33-2064ed777616/index.html",
-            "slug": "face-to-face-with-design",
+            "slug": "reflections/face-to-face-with-design",
             "order": 4,
             "parent": "item-51cc91b4-48cc-4ce0-b50e-47c1887aed29",
             "title": "Face to Face with Design",
@@ -26557,11 +26573,15 @@
                 "created": 1791231123,
                 "images": [],
                 "videos": [],
-                "updated": 1791551508,
+                "updated": 1797401019,
                 "overridePathauto": true,
                 "hideInMenu": false,
                 "locked": false,
-                "readtime": 1
+                "readtime": 1,
+                "oerFormerSlugs": [
+                    "face-to-face-with-design"
+                ],
+                "files": []
             }
         },
         {
@@ -28715,7 +28735,7 @@
             "id": "item-81ff20b4-9904-4613-99c8-f3c754d398c0",
             "indent": 1,
             "location": "pages/item-81ff20b4-9904-4613-99c8-f3c754d398c0/index.html",
-            "slug": "in-jefferson-s-footsteps-modes-of-self-design",
+            "slug": "reflections/in-jefferson-s-footsteps-modes-of-self-design",
             "order": 5,
             "parent": "item-51cc91b4-48cc-4ce0-b50e-47c1887aed29",
             "title": "In Jefferson's Footsteps: Modes of Self-Design",
@@ -28749,11 +28769,15 @@
                 "created": 1791231123,
                 "images": [],
                 "videos": [],
-                "updated": 1791551508,
+                "updated": 1797401019,
                 "overridePathauto": true,
                 "hideInMenu": false,
                 "locked": false,
-                "readtime": 1
+                "readtime": 1,
+                "oerFormerSlugs": [
+                    "in-jefferson-s-footsteps-modes-of-self-design"
+                ],
+                "files": []
             }
         },
         {
@@ -31752,7 +31776,7 @@
             "id": "item-57e9feb2-c91c-4c7c-bf7f-2ff5f49413e7",
             "indent": 1,
             "location": "pages/item-57e9feb2-c91c-4c7c-bf7f-2ff5f49413e7/index.html",
-            "slug": "license-examples",
+            "slug": "articles/license-examples",
             "order": 94,
             "parent": "item-9c0d46bc-d931-4e43-94e4-a96f09bc3165",
             "title": "License Examples",
@@ -31783,11 +31807,15 @@
                 "created": 1791231123,
                 "images": [],
                 "videos": [],
-                "updated": 1791551508,
+                "updated": 1797401019,
                 "overridePathauto": true,
                 "hideInMenu": false,
                 "locked": false,
-                "readtime": 1
+                "readtime": 1,
+                "oerFormerSlugs": [
+                    "license-examples"
+                ],
+                "files": []
             }
         },
         {
@@ -32216,7 +32244,7 @@
             "id": "item-4fe6a5c8-3c76-445e-93ed-0328f671609e",
             "indent": 1,
             "location": "pages/item-4fe6a5c8-3c76-445e-93ed-0328f671609e/index.html",
-            "slug": "giorgio-vasari-and-the-permutations-of-design",
+            "slug": "reflections/giorgio-vasari-and-the-permutations-of-design",
             "order": 6,
             "parent": "item-51cc91b4-48cc-4ce0-b50e-47c1887aed29",
             "title": "Giorgio Vasari and the Permutations of Design",
@@ -32250,11 +32278,15 @@
                 "created": 1791231123,
                 "images": [],
                 "videos": [],
-                "updated": 1791551508,
+                "updated": 1797401019,
                 "overridePathauto": true,
                 "hideInMenu": false,
                 "locked": false,
-                "readtime": 1
+                "readtime": 1,
+                "oerFormerSlugs": [
+                    "giorgio-vasari-and-the-permutations-of-design"
+                ],
+                "files": []
             }
         },
         {
@@ -32834,7 +32866,7 @@
             "id": "item-81d4a9f7-a28c-4dcc-a0e8-1abf4680b09d",
             "indent": 1,
             "location": "pages/item-81d4a9f7-a28c-4dcc-a0e8-1abf4680b09d/index.html",
-            "slug": "the-lady-in-the-picture-design-and-revelation-in-renaissance-art",
+            "slug": "reflections/the-lady-in-the-picture-design-and-revelation-in-renaissance-art",
             "order": 7,
             "parent": "item-51cc91b4-48cc-4ce0-b50e-47c1887aed29",
             "title": "The Lady in the Picture: Design and Revelation in Renaissance Art",
@@ -32868,11 +32900,15 @@
                 "created": 1791231123,
                 "images": [],
                 "videos": [],
-                "updated": 1791551508,
+                "updated": 1797401019,
                 "overridePathauto": true,
                 "hideInMenu": false,
                 "locked": false,
-                "readtime": 1
+                "readtime": 1,
+                "oerFormerSlugs": [
+                    "the-lady-in-the-picture-design-and-revelation-in-renaissance-art"
+                ],
+                "files": []
             }
         },
         {
@@ -34629,7 +34665,7 @@
             "id": "item-0e39f06d-969d-4ee4-ba00-aa33514304ba",
             "indent": 1,
             "location": "pages/item-0e39f06d-969d-4ee4-ba00-aa33514304ba/index.html",
-            "slug": "jefferson-s-gravestone-metaphorical-extensions-of-design",
+            "slug": "reflections/jefferson-s-gravestone-metaphorical-extensions-of-design",
             "order": 8,
             "parent": "item-51cc91b4-48cc-4ce0-b50e-47c1887aed29",
             "title": "Jefferson's Gravestone: Metaphorical Extensions of Design",
@@ -34663,11 +34699,15 @@
                 "created": 1791231123,
                 "images": [],
                 "videos": [],
-                "updated": 1791551508,
+                "updated": 1797401019,
                 "overridePathauto": true,
                 "hideInMenu": false,
                 "locked": false,
-                "readtime": 1
+                "readtime": 1,
+                "oerFormerSlugs": [
+                    "jefferson-s-gravestone-metaphorical-extensions-of-design"
+                ],
+                "files": []
             }
         },
         {
@@ -34925,7 +34965,7 @@
             "id": "item-73f7f84a-b21c-4a11-b741-3e06a1dac59e",
             "indent": 1,
             "location": "pages/item-73f7f84a-b21c-4a11-b741-3e06a1dac59e/index.html",
-            "slug": "liberty-as-knowledge-design",
+            "slug": "reflections/liberty-as-knowledge-design",
             "order": 9,
             "parent": "item-51cc91b4-48cc-4ce0-b50e-47c1887aed29",
             "title": "Liberty as Knowledge Design",
@@ -34959,11 +34999,15 @@
                 "created": 1791231123,
                 "images": [],
                 "videos": [],
-                "updated": 1791551508,
+                "updated": 1797401019,
                 "overridePathauto": true,
                 "hideInMenu": false,
                 "locked": false,
-                "readtime": 1
+                "readtime": 1,
+                "oerFormerSlugs": [
+                    "liberty-as-knowledge-design"
+                ],
+                "files": []
             }
         },
         {
@@ -34985,6 +35029,91 @@
                 "locked": false,
                 "status": "",
                 "icon": ""
+            }
+        },
+        {
+            "id": "item-fd515f21-e862-45fe-bfa6-a4fde7c9d532",
+            "indent": 0,
+            "location": "pages/item-fd515f21-e862-45fe-bfa6-a4fde7c9d532/index.html",
+            "slug": "rubrics/exercise-low-poly/v1-0-0",
+            "order": 13,
+            "parent": "item-8660850b-ca78-4dc6-ad8d-c1c5a676167a",
+            "title": "v1.0.0",
+            "description": "Demonstration: Low Poly Animal\nThis week I want you to make a low poly animal. Ideally, you will have more than one reference image.\n\nBelow is a demonstration of how I would approach resolving a low poly model with only a profile image. \n\nFor your assignment I encourage you to work from multiple reference images instead. However, some of the techniques I use to calculate volume and resolve topological flow may be of help.\n\nThere is an additional video in the playlist that demonstrates the use of particles as a means of generating feathers on my Ostrich.",
+            "metadata": {
+                "pageType": "oer:rubric",
+                "oerFields": {},
+                "oerRubric": {
+                    "version": 1,
+                    "key": "exercise-low-poly",
+                    "levels": [
+                        {
+                            "id": "exemplary",
+                            "name": "Exemplary",
+                            "share": 1
+                        },
+                        {
+                            "id": "proficient",
+                            "name": "Proficient",
+                            "share": 0.85
+                        },
+                        {
+                            "id": "developing",
+                            "name": "Developing",
+                            "share": 0.7
+                        },
+                        {
+                            "id": "beginning",
+                            "name": "Beginning",
+                            "share": 0.5
+                        },
+                        {
+                            "id": "missing",
+                            "name": "Missing",
+                            "share": 0
+                        }
+                    ],
+                    "criteria": [
+                        {
+                            "id": "recDvB7XFqiTA9AX6",
+                            "name": "Steps completed",
+                            "description": "This criteria assess whether you completed all parts of a given set of instructions.",
+                            "weight": 1,
+                            "descriptors": {}
+                        },
+                        {
+                            "id": "recCfnMbyUIiHI3PT",
+                            "name": "Attention to detail",
+                            "description": "This criteria measures ability to use proper naming conventions and formats, meet submission deadlines, check to see that others are able to access submitted materials, and fulfills other specified requirements.",
+                            "weight": 1,
+                            "descriptors": {}
+                        },
+                        {
+                            "id": "recgzIu9wDNGWpJhv",
+                            "name": "On time",
+                            "description": "This criterion checks to see if the assigned task was submitted on time. This indirectly assesses time management.",
+                            "weight": 1,
+                            "descriptors": {}
+                        }
+                    ]
+                },
+                "oerSnapshotOf": "item-e925a1e5-1a8f-4a37-a75e-606911de7a70",
+                "oerSnapshotTitle": "Exercise Low Poly",
+                "version": "1.0.0",
+                "versionStatus": "archived",
+                "hideInMenu": true,
+                "locked": true,
+                "published": true,
+                "created": 1791473386,
+                "images": [],
+                "videos": [],
+                "updated": 1797401019,
+                "status": "",
+                "overridePathauto": true,
+                "oerFormerSlugs": [
+                    "v1-0-0"
+                ],
+                "files": []
             }
         },
         {
@@ -35253,7 +35382,7 @@
             "id": "item-f264e5ef-3a93-4457-91f9-cd035ee31eee",
             "indent": 1,
             "location": "pages/item-f264e5ef-3a93-4457-91f9-cd035ee31eee/index.html",
-            "slug": "corporate-redesign-and-the-business-of-knowledge",
+            "slug": "reflections/corporate-redesign-and-the-business-of-knowledge",
             "order": 10,
             "parent": "item-51cc91b4-48cc-4ce0-b50e-47c1887aed29",
             "title": "Corporate Redesign and the Business of Knowledge",
@@ -35287,20 +35416,24 @@
                 "created": 1791231123,
                 "images": [],
                 "videos": [],
-                "updated": 1791551508,
+                "updated": 1797401019,
                 "overridePathauto": true,
                 "hideInMenu": false,
                 "locked": false,
-                "readtime": 1
+                "readtime": 1,
+                "oerFormerSlugs": [
+                    "corporate-redesign-and-the-business-of-knowledge"
+                ],
+                "files": []
             }
         },
         {
             "id": "item-516620a0-e7c9-4eb5-be9c-76df19420ef9",
             "indent": 0,
             "location": "pages/item-516620a0-e7c9-4eb5-be9c-76df19420ef9/index.html",
-            "slug": "v0-9-0",
+            "slug": "pathways/fundamentals/v0-9-0",
             "order": 10,
-            "parent": null,
+            "parent": "item-eedb63ad-5692-4b6b-842e-a09ce82b07ee",
             "title": "v0.9.0",
             "description": "",
             "metadata": {
@@ -35325,9 +35458,13 @@
                 "created": 1791232004,
                 "images": [],
                 "videos": [],
-                "updated": 1791555600,
+                "updated": 1797401019,
                 "status": "",
-                "icon": ""
+                "overridePathauto": true,
+                "oerFormerSlugs": [
+                    "v0-9-0"
+                ],
+                "files": []
             }
         },
         {
@@ -35720,7 +35857,7 @@
             "id": "item-41d9b567-104d-4f03-a5b9-0194e4857e67",
             "indent": 1,
             "location": "pages/item-41d9b567-104d-4f03-a5b9-0194e4857e67/index.html",
-            "slug": "designing-time",
+            "slug": "reflections/designing-time",
             "order": 11,
             "parent": "item-51cc91b4-48cc-4ce0-b50e-47c1887aed29",
             "title": "Designing Time",
@@ -35754,11 +35891,15 @@
                 "created": 1791231123,
                 "images": [],
                 "videos": [],
-                "updated": 1791551508,
+                "updated": 1797401019,
                 "overridePathauto": true,
                 "hideInMenu": false,
                 "locked": false,
-                "readtime": 1
+                "readtime": 1,
+                "oerFormerSlugs": [
+                    "designing-time"
+                ],
+                "files": []
             }
         },
         {
@@ -35977,7 +36118,7 @@
             "id": "item-f1689bd3-280e-4e1e-8c8d-75e2620e9c94",
             "indent": 1,
             "location": "pages/item-f1689bd3-280e-4e1e-8c8d-75e2620e9c94/index.html",
-            "slug": "the-design-of-private-knowledge",
+            "slug": "reflections/the-design-of-private-knowledge",
             "order": 12,
             "parent": "item-51cc91b4-48cc-4ce0-b50e-47c1887aed29",
             "title": "The Design of Private Knowledge",
@@ -36011,11 +36152,15 @@
                 "created": 1791231123,
                 "images": [],
                 "videos": [],
-                "updated": 1791551508,
+                "updated": 1797401019,
                 "overridePathauto": true,
                 "hideInMenu": false,
                 "locked": false,
-                "readtime": 1
+                "readtime": 1,
+                "oerFormerSlugs": [
+                    "the-design-of-private-knowledge"
+                ],
+                "files": []
             }
         },
         {
@@ -36178,87 +36323,6 @@
                 "images": [],
                 "videos": [],
                 "updated": 1791404485
-            }
-        },
-        {
-            "id": "item-fd515f21-e862-45fe-bfa6-a4fde7c9d532",
-            "indent": 0,
-            "location": "pages/item-fd515f21-e862-45fe-bfa6-a4fde7c9d532/index.html",
-            "slug": "v1-0-0",
-            "order": 13,
-            "parent": null,
-            "title": "v1.0.0",
-            "description": "Demonstration: Low Poly Animal\nThis week I want you to make a low poly animal. Ideally, you will have more than one reference image.\n\nBelow is a demonstration of how I would approach resolving a low poly model with only a profile image. \n\nFor your assignment I encourage you to work from multiple reference images instead. However, some of the techniques I use to calculate volume and resolve topological flow may be of help.\n\nThere is an additional video in the playlist that demonstrates the use of particles as a means of generating feathers on my Ostrich.",
-            "metadata": {
-                "pageType": "oer:rubric",
-                "oerFields": {},
-                "oerRubric": {
-                    "version": 1,
-                    "key": "exercise-low-poly",
-                    "levels": [
-                        {
-                            "id": "exemplary",
-                            "name": "Exemplary",
-                            "share": 1
-                        },
-                        {
-                            "id": "proficient",
-                            "name": "Proficient",
-                            "share": 0.85
-                        },
-                        {
-                            "id": "developing",
-                            "name": "Developing",
-                            "share": 0.7
-                        },
-                        {
-                            "id": "beginning",
-                            "name": "Beginning",
-                            "share": 0.5
-                        },
-                        {
-                            "id": "missing",
-                            "name": "Missing",
-                            "share": 0
-                        }
-                    ],
-                    "criteria": [
-                        {
-                            "id": "recDvB7XFqiTA9AX6",
-                            "name": "Steps completed",
-                            "description": "This criteria assess whether you completed all parts of a given set of instructions.",
-                            "weight": 1,
-                            "descriptors": {}
-                        },
-                        {
-                            "id": "recCfnMbyUIiHI3PT",
-                            "name": "Attention to detail",
-                            "description": "This criteria measures ability to use proper naming conventions and formats, meet submission deadlines, check to see that others are able to access submitted materials, and fulfills other specified requirements.",
-                            "weight": 1,
-                            "descriptors": {}
-                        },
-                        {
-                            "id": "recgzIu9wDNGWpJhv",
-                            "name": "On time",
-                            "description": "This criterion checks to see if the assigned task was submitted on time. This indirectly assesses time management.",
-                            "weight": 1,
-                            "descriptors": {}
-                        }
-                    ]
-                },
-                "oerSnapshotOf": "item-e925a1e5-1a8f-4a37-a75e-606911de7a70",
-                "oerSnapshotTitle": "Exercise Low Poly",
-                "version": "1.0.0",
-                "versionStatus": "archived",
-                "hideInMenu": true,
-                "locked": true,
-                "published": true,
-                "created": 1791473386,
-                "images": [],
-                "videos": [],
-                "updated": 1791578533,
-                "status": "",
-                "icon": ""
             }
         },
         {
@@ -39912,7 +39976,7 @@
             "id": "item-66c7c3cc-a643-4ded-a261-cf70c8a3b19c",
             "indent": 1,
             "location": "pages/item-66c7c3cc-a643-4ded-a261-cf70c8a3b19c/index.html",
-            "slug": "applying-textures-to-3-unique-chess-sets",
+            "slug": "exercises/applying-textures-to-3-unique-chess-sets",
             "order": 59,
             "parent": "item-91e1ea23-4437-4dac-90cd-c8de6495e5a6",
             "title": "Applying Textures to 3 Unique Chess Sets",
@@ -39957,7 +40021,7 @@
                 "created": 1791231123,
                 "images": [],
                 "videos": [],
-                "updated": 1791554066,
+                "updated": 1797401019,
                 "version": "1.0.0",
                 "oerVersions": [
                     {
@@ -39977,14 +40041,18 @@
                 "readtime": 1,
                 "oerRubrics": [
                     "exercise"
-                ]
+                ],
+                "oerFormerSlugs": [
+                    "applying-textures-to-3-unique-chess-sets"
+                ],
+                "files": []
             }
         },
         {
             "id": "item-656e93f2-644f-47ec-b6f0-160ddaf215fd",
             "indent": 2,
             "location": "pages/item-656e93f2-644f-47ec-b6f0-160ddaf215fd/index.html",
-            "slug": "applying-textures-to-3-unique-chess-sets/v0-9-0",
+            "slug": "exercises/applying-textures-to-3-unique-chess-sets/v0-9-0",
             "order": 1000,
             "parent": "item-66c7c3cc-a643-4ded-a261-cf70c8a3b19c",
             "title": "v0.9.0",
@@ -40025,17 +40093,22 @@
                 "created": 1791232004,
                 "images": [],
                 "videos": [],
-                "updated": 1791473411,
+                "updated": 1797401019,
                 "oerRubrics": [
                     "exercise@1.0.0"
-                ]
+                ],
+                "overridePathauto": true,
+                "oerFormerSlugs": [
+                    "applying-textures-to-3-unique-chess-sets/v0-9-0"
+                ],
+                "files": []
             }
         },
         {
             "id": "item-ca98e9d2-a6bf-43da-af53-0ff978b5f684",
             "indent": 1,
             "location": "pages/item-ca98e9d2-a6bf-43da-af53-0ff978b5f684/index.html",
-            "slug": "model-a-gem",
+            "slug": "exercises/model-a-gem",
             "order": 60,
             "parent": "item-91e1ea23-4437-4dac-90cd-c8de6495e5a6",
             "title": "Model a Gem",
@@ -40072,7 +40145,7 @@
                 "created": 1791231123,
                 "images": [],
                 "videos": [],
-                "updated": 1791554066,
+                "updated": 1797401019,
                 "version": "1.0.0",
                 "oerVersions": [
                     {
@@ -40092,14 +40165,18 @@
                 "readtime": 1,
                 "oerRubrics": [
                     "exercise"
-                ]
+                ],
+                "oerFormerSlugs": [
+                    "model-a-gem"
+                ],
+                "files": []
             }
         },
         {
             "id": "item-5db6e417-7003-4e7c-9e5a-5da24e30f5bf",
             "indent": 2,
             "location": "pages/item-5db6e417-7003-4e7c-9e5a-5da24e30f5bf/index.html",
-            "slug": "model-a-gem/v0-9-0",
+            "slug": "exercises/model-a-gem/v0-9-0",
             "order": 1000,
             "parent": "item-ca98e9d2-a6bf-43da-af53-0ff978b5f684",
             "title": "v0.9.0",
@@ -40132,17 +40209,22 @@
                 "created": 1791232004,
                 "images": [],
                 "videos": [],
-                "updated": 1791473412,
+                "updated": 1797401019,
                 "oerRubrics": [
                     "exercise@1.0.0"
-                ]
+                ],
+                "overridePathauto": true,
+                "oerFormerSlugs": [
+                    "model-a-gem/v0-9-0"
+                ],
+                "files": []
             }
         },
         {
             "id": "item-31ae1d4e-0fe0-4bfc-a512-ccef7c71fb49",
             "indent": 1,
             "location": "pages/item-31ae1d4e-0fe0-4bfc-a512-ccef7c71fb49/index.html",
-            "slug": "model-a-snowflake",
+            "slug": "exercises/model-a-snowflake",
             "order": 61,
             "parent": "item-91e1ea23-4437-4dac-90cd-c8de6495e5a6",
             "title": "Model a Snowflake",
@@ -40179,7 +40261,7 @@
                 "created": 1791231123,
                 "images": [],
                 "videos": [],
-                "updated": 1791554066,
+                "updated": 1797401019,
                 "version": "1.0.0",
                 "oerVersions": [
                     {
@@ -40199,14 +40281,18 @@
                 "readtime": 1,
                 "oerRubrics": [
                     "exercise"
-                ]
+                ],
+                "oerFormerSlugs": [
+                    "model-a-snowflake"
+                ],
+                "files": []
             }
         },
         {
             "id": "item-55eded12-5c2e-4693-a94c-dd670dddac77",
             "indent": 2,
             "location": "pages/item-55eded12-5c2e-4693-a94c-dd670dddac77/index.html",
-            "slug": "model-a-snowflake/v0-9-0",
+            "slug": "exercises/model-a-snowflake/v0-9-0",
             "order": 1000,
             "parent": "item-31ae1d4e-0fe0-4bfc-a512-ccef7c71fb49",
             "title": "v0.9.0",
@@ -40239,17 +40325,22 @@
                 "created": 1791232004,
                 "images": [],
                 "videos": [],
-                "updated": 1791473412,
+                "updated": 1797401019,
                 "oerRubrics": [
                     "exercise@1.0.0"
-                ]
+                ],
+                "overridePathauto": true,
+                "oerFormerSlugs": [
+                    "model-a-snowflake/v0-9-0"
+                ],
+                "files": []
             }
         },
         {
             "id": "item-2915a7be-6743-4a69-a63f-820bda80cbb4",
             "indent": 1,
             "location": "pages/item-2915a7be-6743-4a69-a63f-820bda80cbb4/index.html",
-            "slug": "modeling-a-bishop",
+            "slug": "exercises/modeling-a-bishop",
             "order": 62,
             "parent": "item-91e1ea23-4437-4dac-90cd-c8de6495e5a6",
             "title": "Modeling a Bishop",
@@ -40312,7 +40403,7 @@
                 "created": 1791231123,
                 "images": [],
                 "videos": [],
-                "updated": 1791554066,
+                "updated": 1797401019,
                 "version": "1.0.0",
                 "oerVersions": [
                     {
@@ -40332,14 +40423,18 @@
                 "readtime": 1,
                 "oerRubrics": [
                     "exercise"
-                ]
+                ],
+                "oerFormerSlugs": [
+                    "modeling-a-bishop"
+                ],
+                "files": []
             }
         },
         {
             "id": "item-09ddcb7e-2c43-4cce-a5c0-300012463834",
             "indent": 2,
             "location": "pages/item-09ddcb7e-2c43-4cce-a5c0-300012463834/index.html",
-            "slug": "modeling-a-bishop/v0-9-0",
+            "slug": "exercises/modeling-a-bishop/v0-9-0",
             "order": 1000,
             "parent": "item-2915a7be-6743-4a69-a63f-820bda80cbb4",
             "title": "v0.9.0",
@@ -40398,17 +40493,22 @@
                 "created": 1791232004,
                 "images": [],
                 "videos": [],
-                "updated": 1791473413,
+                "updated": 1797401019,
                 "oerRubrics": [
                     "exercise@1.0.0"
-                ]
+                ],
+                "overridePathauto": true,
+                "oerFormerSlugs": [
+                    "modeling-a-bishop/v0-9-0"
+                ],
+                "files": []
             }
         },
         {
             "id": "item-ff2f66fd-37f0-4b4d-bfe1-3aa0be550ad1",
             "indent": 1,
             "location": "pages/item-ff2f66fd-37f0-4b4d-bfe1-3aa0be550ad1/index.html",
-            "slug": "modeling-a-chavet-121-series-no-6-knight",
+            "slug": "exercises/modeling-a-chavet-121-series-no-6-knight",
             "order": 63,
             "parent": "item-91e1ea23-4437-4dac-90cd-c8de6495e5a6",
             "title": "Modeling a Chavet 121 series no 6 Knight",
@@ -40453,7 +40553,7 @@
                 "created": 1791231123,
                 "images": [],
                 "videos": [],
-                "updated": 1791554066,
+                "updated": 1797401019,
                 "version": "1.0.0",
                 "oerVersions": [
                     {
@@ -40473,14 +40573,18 @@
                 "readtime": 1,
                 "oerRubrics": [
                     "exercise"
-                ]
+                ],
+                "oerFormerSlugs": [
+                    "modeling-a-chavet-121-series-no-6-knight"
+                ],
+                "files": []
             }
         },
         {
             "id": "item-c3f1f085-a6ba-46d2-a24d-85ed1099ae8b",
             "indent": 2,
             "location": "pages/item-c3f1f085-a6ba-46d2-a24d-85ed1099ae8b/index.html",
-            "slug": "modeling-a-chavet-121-series-no-6-knight/v0-9-0",
+            "slug": "exercises/modeling-a-chavet-121-series-no-6-knight/v0-9-0",
             "order": 1000,
             "parent": "item-ff2f66fd-37f0-4b4d-bfe1-3aa0be550ad1",
             "title": "v0.9.0",
@@ -40521,17 +40625,22 @@
                 "created": 1791232004,
                 "images": [],
                 "videos": [],
-                "updated": 1791473414,
+                "updated": 1797401019,
                 "oerRubrics": [
                     "exercise@1.0.0"
-                ]
+                ],
+                "overridePathauto": true,
+                "oerFormerSlugs": [
+                    "modeling-a-chavet-121-series-no-6-knight/v0-9-0"
+                ],
+                "files": []
             }
         },
         {
             "id": "item-45493816-b35c-457b-9581-8934b03dbac2",
             "indent": 1,
             "location": "pages/item-45493816-b35c-457b-9581-8934b03dbac2/index.html",
-            "slug": "modeling-a-chessboard",
+            "slug": "exercises/modeling-a-chessboard",
             "order": 64,
             "parent": "item-91e1ea23-4437-4dac-90cd-c8de6495e5a6",
             "title": "Modeling a Chessboard",
@@ -40568,7 +40677,7 @@
                 "created": 1791231123,
                 "images": [],
                 "videos": [],
-                "updated": 1791554066,
+                "updated": 1797401019,
                 "version": "1.0.0",
                 "oerVersions": [
                     {
@@ -40588,14 +40697,18 @@
                 "readtime": 1,
                 "oerRubrics": [
                     "exercise"
-                ]
+                ],
+                "oerFormerSlugs": [
+                    "modeling-a-chessboard"
+                ],
+                "files": []
             }
         },
         {
             "id": "item-dd026cce-5bed-4534-996e-8078f1c13157",
             "indent": 2,
             "location": "pages/item-dd026cce-5bed-4534-996e-8078f1c13157/index.html",
-            "slug": "modeling-a-chessboard/v0-9-0",
+            "slug": "exercises/modeling-a-chessboard/v0-9-0",
             "order": 1000,
             "parent": "item-45493816-b35c-457b-9581-8934b03dbac2",
             "title": "v0.9.0",
@@ -40628,17 +40741,22 @@
                 "created": 1791232004,
                 "images": [],
                 "videos": [],
-                "updated": 1791473415,
+                "updated": 1797401019,
                 "oerRubrics": [
                     "exercise@1.0.0"
-                ]
+                ],
+                "overridePathauto": true,
+                "oerFormerSlugs": [
+                    "modeling-a-chessboard/v0-9-0"
+                ],
+                "files": []
             }
         },
         {
             "id": "item-fba0686e-bf90-41f6-8925-3c1a822b6597",
             "indent": 1,
             "location": "pages/item-fba0686e-bf90-41f6-8925-3c1a822b6597/index.html",
-            "slug": "modeling-a-diamond",
+            "slug": "exercises/modeling-a-diamond",
             "order": 65,
             "parent": "item-91e1ea23-4437-4dac-90cd-c8de6495e5a6",
             "title": "Modeling a Diamond",
@@ -40675,7 +40793,7 @@
                 "created": 1791231123,
                 "images": [],
                 "videos": [],
-                "updated": 1791554066,
+                "updated": 1797401019,
                 "version": "1.0.0",
                 "oerVersions": [
                     {
@@ -40695,14 +40813,18 @@
                 "readtime": 1,
                 "oerRubrics": [
                     "exercise"
-                ]
+                ],
+                "oerFormerSlugs": [
+                    "modeling-a-diamond"
+                ],
+                "files": []
             }
         },
         {
             "id": "item-72ce78b9-ad84-40e8-a53f-010e1c1ef6c5",
             "indent": 2,
             "location": "pages/item-72ce78b9-ad84-40e8-a53f-010e1c1ef6c5/index.html",
-            "slug": "modeling-a-diamond/v0-9-0",
+            "slug": "exercises/modeling-a-diamond/v0-9-0",
             "order": 1000,
             "parent": "item-fba0686e-bf90-41f6-8925-3c1a822b6597",
             "title": "v0.9.0",
@@ -40735,17 +40857,22 @@
                 "created": 1791232004,
                 "images": [],
                 "videos": [],
-                "updated": 1791473415,
+                "updated": 1797401019,
                 "oerRubrics": [
                     "exercise@1.0.0"
-                ]
+                ],
+                "overridePathauto": true,
+                "oerFormerSlugs": [
+                    "modeling-a-diamond/v0-9-0"
+                ],
+                "files": []
             }
         },
         {
             "id": "item-af9bc28d-d330-4bfe-ad53-59c160fef53a",
             "indent": 1,
             "location": "pages/item-af9bc28d-d330-4bfe-ad53-59c160fef53a/index.html",
-            "slug": "modeling-a-pawn",
+            "slug": "exercises/modeling-a-pawn",
             "order": 66,
             "parent": "item-91e1ea23-4437-4dac-90cd-c8de6495e5a6",
             "title": "Modeling a Pawn",
@@ -40796,7 +40923,7 @@
                 "created": 1791231123,
                 "images": [],
                 "videos": [],
-                "updated": 1791554066,
+                "updated": 1797401019,
                 "version": "1.0.0",
                 "oerVersions": [
                     {
@@ -40816,14 +40943,18 @@
                 "readtime": 1,
                 "oerRubrics": [
                     "exercise"
-                ]
+                ],
+                "oerFormerSlugs": [
+                    "modeling-a-pawn"
+                ],
+                "files": []
             }
         },
         {
             "id": "item-754d5f70-bb63-4ee6-b2d8-26092b419ee2",
             "indent": 2,
             "location": "pages/item-754d5f70-bb63-4ee6-b2d8-26092b419ee2/index.html",
-            "slug": "modeling-a-pawn/v0-9-0",
+            "slug": "exercises/modeling-a-pawn/v0-9-0",
             "order": 1000,
             "parent": "item-af9bc28d-d330-4bfe-ad53-59c160fef53a",
             "title": "v0.9.0",
@@ -40870,17 +41001,22 @@
                 "created": 1791232004,
                 "images": [],
                 "videos": [],
-                "updated": 1791473416,
+                "updated": 1797401019,
                 "oerRubrics": [
                     "exercise@1.0.0"
-                ]
+                ],
+                "overridePathauto": true,
+                "oerFormerSlugs": [
+                    "modeling-a-pawn/v0-9-0"
+                ],
+                "files": []
             }
         },
         {
             "id": "item-af4143af-48cc-461a-bb7c-ab562ff1b3a4",
             "indent": 1,
             "location": "pages/item-af4143af-48cc-461a-bb7c-ab562ff1b3a4/index.html",
-            "slug": "modeling-a-queen",
+            "slug": "exercises/modeling-a-queen",
             "order": 67,
             "parent": "item-91e1ea23-4437-4dac-90cd-c8de6495e5a6",
             "title": "Modeling a Queen",
@@ -40931,7 +41067,7 @@
                 "created": 1791231123,
                 "images": [],
                 "videos": [],
-                "updated": 1791554066,
+                "updated": 1797401019,
                 "version": "1.0.0",
                 "oerVersions": [
                     {
@@ -40951,14 +41087,18 @@
                 "readtime": 1,
                 "oerRubrics": [
                     "exercise"
-                ]
+                ],
+                "oerFormerSlugs": [
+                    "modeling-a-queen"
+                ],
+                "files": []
             }
         },
         {
             "id": "item-6311aaff-6ebe-4d66-87ae-4f0a803d435f",
             "indent": 2,
             "location": "pages/item-6311aaff-6ebe-4d66-87ae-4f0a803d435f/index.html",
-            "slug": "modeling-a-queen/v0-9-0",
+            "slug": "exercises/modeling-a-queen/v0-9-0",
             "order": 1000,
             "parent": "item-af4143af-48cc-461a-bb7c-ab562ff1b3a4",
             "title": "v0.9.0",
@@ -41005,17 +41145,22 @@
                 "created": 1791232004,
                 "images": [],
                 "videos": [],
-                "updated": 1791473417,
+                "updated": 1797401019,
                 "oerRubrics": [
                     "exercise@1.0.0"
-                ]
+                ],
+                "overridePathauto": true,
+                "oerFormerSlugs": [
+                    "modeling-a-queen/v0-9-0"
+                ],
+                "files": []
             }
         },
         {
             "id": "item-4ba5032b-78e8-46ac-9711-fb8810465008",
             "indent": 1,
             "location": "pages/item-4ba5032b-78e8-46ac-9711-fb8810465008/index.html",
-            "slug": "modeling-a-rook",
+            "slug": "exercises/modeling-a-rook",
             "order": 68,
             "parent": "item-91e1ea23-4437-4dac-90cd-c8de6495e5a6",
             "title": "Modeling a Rook",
@@ -41072,7 +41217,7 @@
                 "created": 1791231123,
                 "images": [],
                 "videos": [],
-                "updated": 1791554066,
+                "updated": 1797401019,
                 "version": "1.0.0",
                 "oerVersions": [
                     {
@@ -41092,14 +41237,18 @@
                 "readtime": 1,
                 "oerRubrics": [
                     "exercise"
-                ]
+                ],
+                "oerFormerSlugs": [
+                    "modeling-a-rook"
+                ],
+                "files": []
             }
         },
         {
             "id": "item-c63df81e-6ef0-4fba-90c4-5e3749f6944f",
             "indent": 2,
             "location": "pages/item-c63df81e-6ef0-4fba-90c4-5e3749f6944f/index.html",
-            "slug": "modeling-a-rook/v0-9-0",
+            "slug": "exercises/modeling-a-rook/v0-9-0",
             "order": 1000,
             "parent": "item-4ba5032b-78e8-46ac-9711-fb8810465008",
             "title": "v0.9.0",
@@ -41152,17 +41301,22 @@
                 "created": 1791232004,
                 "images": [],
                 "videos": [],
-                "updated": 1791473417,
+                "updated": 1797401019,
                 "oerRubrics": [
                     "exercise@1.0.0"
-                ]
+                ],
+                "overridePathauto": true,
+                "oerFormerSlugs": [
+                    "modeling-a-rook/v0-9-0"
+                ],
+                "files": []
             }
         },
         {
             "id": "item-529bb64b-2e42-4ff5-ae6d-2d875d2dec3d",
             "indent": 1,
             "location": "pages/item-529bb64b-2e42-4ff5-ae6d-2d875d2dec3d/index.html",
-            "slug": "share-one-completed-set",
+            "slug": "exercises/share-one-completed-set",
             "order": 69,
             "parent": "item-91e1ea23-4437-4dac-90cd-c8de6495e5a6",
             "title": "Share One Completed Set",
@@ -41199,7 +41353,7 @@
                 "created": 1791231123,
                 "images": [],
                 "videos": [],
-                "updated": 1791554066,
+                "updated": 1797401019,
                 "version": "1.0.0",
                 "oerVersions": [
                     {
@@ -41219,14 +41373,18 @@
                 "readtime": 1,
                 "oerRubrics": [
                     "exercise"
-                ]
+                ],
+                "oerFormerSlugs": [
+                    "share-one-completed-set"
+                ],
+                "files": []
             }
         },
         {
             "id": "item-13ee5c87-198e-415d-a9cf-4a548562f4f5",
             "indent": 2,
             "location": "pages/item-13ee5c87-198e-415d-a9cf-4a548562f4f5/index.html",
-            "slug": "share-one-completed-set/v0-9-0",
+            "slug": "exercises/share-one-completed-set/v0-9-0",
             "order": 1000,
             "parent": "item-529bb64b-2e42-4ff5-ae6d-2d875d2dec3d",
             "title": "v0.9.0",
@@ -41259,10 +41417,15 @@
                 "created": 1791232004,
                 "images": [],
                 "videos": [],
-                "updated": 1791473418,
+                "updated": 1797401019,
                 "oerRubrics": [
                     "exercise@1.0.0"
-                ]
+                ],
+                "overridePathauto": true,
+                "oerFormerSlugs": [
+                    "share-one-completed-set/v0-9-0"
+                ],
+                "files": []
             }
         },
         {

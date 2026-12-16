@@ -3,9 +3,9 @@
 <id>item-4ba5032b-78e8-46ac-9711-fb8810465008</id>
 <indent>1</indent>
 <location>pages/item-4ba5032b-78e8-46ac-9711-fb8810465008/index.xml</location>
-<slug>modeling-a-rook</slug>
-<order>39</order>
-<parent></parent>
+<slug>exercises/modeling-a-rook</slug>
+<order>68</order>
+<parent>item-91e1ea23-4437-4dac-90cd-c8de6495e5a6</parent>
 <title>Modeling a Rook</title>
 <description>In this exercise, you will practice polygonal modeling fundamentals and using reference images to create a chess piece
 Learning Objectives
@@ -16,7 +16,9 @@ Practice using 3D so</description>
 <published>true</published>
 <pageType>oer:exercise</pageType>
 <oerSource>exercises/modeling-a-rook</oerSource>
-<tags>Blender</tags>
+<tags>
+<item>Blender</item>
+</tags>
 <oerFields>
 <difficulty>Beginner</difficulty>
 <image>files/recI5o36ru0BbxuCH_image_rook_image.png</image>
@@ -52,13 +54,19 @@ Practice using 3D so</description>
 <alt>Reference Image for the Top of a Basic Rook</alt>
 </item>
 </attachments>
+<courses>
+<item>
+<page>item-d5f3b90b-f60c-4168-8e81-5dd4b7e7ed87</page>
+<version></version>
+</item>
+</courses>
 </oerFields>
 <created>1791231123</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791404515</updated>
+<updated>1797401019</updated>
 <version>1.0.0</version>
 <oerVersions>
 <item>
@@ -72,10 +80,16 @@ Practice using 3D so</description>
 <notes></notes>
 </item>
 </oerVersions>
-<overridePathauto>false</overridePathauto>
+<overridePathauto>true</overridePathauto>
 <hideInMenu>false</hideInMenu>
 <locked>false</locked>
 <readtime>1</readtime>
+<oerRubrics>
+<item>exercise</item>
+</oerRubrics>
+<oerFormerSlugs>
+<item>modeling-a-rook</item>
+</oerFormerSlugs>
 </metadata>
 <content><![CDATA[<p>In this exercise, you will practice polygonal modeling fundamentals and using reference images to create a chess piece</p>
 <oer-iframe src="https://youtube.com/embed/videoseries?list=PLcAjW37cz5Ql40pEsctlh1xNHLDS8F0cb" title="Modeling a Rook Tutorial"></oer-iframe>

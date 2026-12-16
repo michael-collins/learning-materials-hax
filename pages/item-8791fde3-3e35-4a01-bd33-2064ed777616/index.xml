@@ -3,17 +3,19 @@
 <id>item-8791fde3-3e35-4a01-bd33-2064ed777616</id>
 <indent>1</indent>
 <location>pages/item-8791fde3-3e35-4a01-bd33-2064ed777616/index.xml</location>
-<slug>face-to-face-with-design</slug>
-<order>32</order>
-<parent></parent>
+<slug>reflections/face-to-face-with-design</slug>
+<order>4</order>
+<parent>item-51cc91b4-48cc-4ce0-b50e-47c1887aed29</parent>
 <title>Face to Face with Design</title>
 <description>Face to Face with Design (p. 62-82) in Design and Truth by Robert GrudinWriting prompt
 In this chapter, Grudin talks about fixing and designing material objects which had some meaning in his life. No</description>
 <metadata>
 <published>true</published>
-<pageType>oer:article</pageType>
+<pageType>oer:reflection</pageType>
 <oerSource>articles/dmd100-lesson-2-readings-chapter-7-face-to-face-with-design</oerSource>
-<tags>reading</tags>
+<tags>
+<item>reading</item>
+</tags>
 <oerFields>
 <authors>
 <item>
@@ -29,17 +31,23 @@ In this chapter, Grudin talks about fixing and designing material objects which 
 </item>
 </courses>
 <license>CC BY 4.0</license>
+<aiLicense>
+<item>AIUL-NA-WR</item>
+</aiLicense>
 </oerFields>
 <created>1791231123</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791404497</updated>
-<overridePathauto>false</overridePathauto>
+<updated>1797401019</updated>
+<overridePathauto>true</overridePathauto>
 <hideInMenu>false</hideInMenu>
 <locked>false</locked>
 <readtime>1</readtime>
+<oerFormerSlugs>
+<item>face-to-face-with-design</item>
+</oerFormerSlugs>
 </metadata>
 <content><![CDATA[<p>Face to Face with Design (p. 62-82) in Design and Truth by Robert Grudin</p>
 <h2>Writing prompt</h2>

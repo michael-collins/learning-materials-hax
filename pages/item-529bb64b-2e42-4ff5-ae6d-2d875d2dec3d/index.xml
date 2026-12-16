@@ -3,9 +3,9 @@
 <id>item-529bb64b-2e42-4ff5-ae6d-2d875d2dec3d</id>
 <indent>1</indent>
 <location>pages/item-529bb64b-2e42-4ff5-ae6d-2d875d2dec3d/index.xml</location>
-<slug>share-one-completed-set</slug>
-<order>48</order>
-<parent></parent>
+<slug>exercises/share-one-completed-set</slug>
+<order>69</order>
+<parent>item-91e1ea23-4437-4dac-90cd-c8de6495e5a6</parent>
 <title>Share One Completed Set</title>
 <description>In this exercise, you will apply Image textures to a Chess board and piecesLearning Objectives
 
@@ -17,7 +17,9 @@ For this assignment, you will submit 3 total im</description>
 <published>true</published>
 <pageType>oer:exercise</pageType>
 <oerSource>exercises/share-one-completed-set</oerSource>
-<tags>Blender</tags>
+<tags>
+<item>Blender</item>
+</tags>
 <oerFields>
 <difficulty>Beginner</difficulty>
 <image>files/rec3owIe1VzR0OffF_image_ian_brill_icon_chess_set_2.jpg</image>
@@ -33,13 +35,19 @@ For this assignment, you will submit 3 total im</description>
 </item>
 </authors>
 <allowEmbed>true</allowEmbed>
+<courses>
+<item>
+<page>item-d5f3b90b-f60c-4168-8e81-5dd4b7e7ed87</page>
+<version></version>
+</item>
+</courses>
 </oerFields>
 <created>1791231123</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791404515</updated>
+<updated>1797401019</updated>
 <version>1.0.0</version>
 <oerVersions>
 <item>
@@ -53,10 +61,16 @@ For this assignment, you will submit 3 total im</description>
 <notes></notes>
 </item>
 </oerVersions>
-<overridePathauto>false</overridePathauto>
+<overridePathauto>true</overridePathauto>
 <hideInMenu>false</hideInMenu>
 <locked>false</locked>
 <readtime>1</readtime>
+<oerRubrics>
+<item>exercise</item>
+</oerRubrics>
+<oerFormerSlugs>
+<item>share-one-completed-set</item>
+</oerFormerSlugs>
 </metadata>
 <content><![CDATA[<p>In this exercise, you will apply Image textures to a Chess board and pieces</p>
 <h2>Learning Objectives</h2>

@@ -3,17 +3,19 @@
 <id>item-e717a7a9-126f-4d6b-aa92-d9d3b97a120d</id>
 <indent>1</indent>
 <location>pages/item-e717a7a9-126f-4d6b-aa92-d9d3b97a120d/index.xml</location>
-<slug>what-design-and-truth-say-about-each-other</slug>
-<order>28</order>
-<parent></parent>
+<slug>reflections/what-design-and-truth-say-about-each-other</slug>
+<order>0</order>
+<parent>item-51cc91b4-48cc-4ce0-b50e-47c1887aed29</parent>
 <title>What Design and Truth Say about Each Other</title>
 <description>What Design and Truth Say about Each Other (p. 27-33) in Design and Truth by Robert Grudin.Prompt
 In this chapter, Grudin talks about the transition of design from close dialogue with natural systems</description>
 <metadata>
 <published>true</published>
-<pageType>oer:article</pageType>
+<pageType>oer:reflection</pageType>
 <oerSource>articles/dmd100-lesson-2-readings-chapter-3-what-design-and-truth-say-about-each-other</oerSource>
-<tags>reading</tags>
+<tags>
+<item>reading</item>
+</tags>
 <oerFields>
 <authors>
 <item>
@@ -29,17 +31,23 @@ In this chapter, Grudin talks about the transition of design from close dialogue
 </item>
 </courses>
 <license>CC BY 4.0</license>
+<aiLicense>
+<item>AIUL-NA-WR</item>
+</aiLicense>
 </oerFields>
 <created>1791231123</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791404494</updated>
-<overridePathauto>false</overridePathauto>
+<updated>1797401019</updated>
+<overridePathauto>true</overridePathauto>
 <hideInMenu>false</hideInMenu>
 <locked>false</locked>
 <readtime>1</readtime>
+<oerFormerSlugs>
+<item>what-design-and-truth-say-about-each-other</item>
+</oerFormerSlugs>
 </metadata>
 <content><![CDATA[<p>What Design and Truth Say about Each Other (p. 27-33) in <em>Design and Truth</em> by Robert Grudin.</p>
 <h2>Prompt</h2>

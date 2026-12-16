@@ -3,9 +3,9 @@
 <id>item-66c7c3cc-a643-4ded-a261-cf70c8a3b19c</id>
 <indent>1</indent>
 <location>pages/item-66c7c3cc-a643-4ded-a261-cf70c8a3b19c/index.xml</location>
-<slug>applying-textures-to-3-unique-chess-sets</slug>
-<order>21</order>
-<parent></parent>
+<slug>exercises/applying-textures-to-3-unique-chess-sets</slug>
+<order>59</order>
+<parent>item-91e1ea23-4437-4dac-90cd-c8de6495e5a6</parent>
 <title>Applying Textures to 3 Unique Chess Sets</title>
 <description>In this exercise, you will apply Image textures to a Chess board and pieces
 Learning Objectives
@@ -17,7 +17,9 @@ Practice appendin</description>
 <published>true</published>
 <pageType>oer:exercise</pageType>
 <oerSource>exercises/applying-textures-to-3-unique-chess-sets</oerSource>
-<tags>Blender</tags>
+<tags>
+<item>Blender</item>
+</tags>
 <oerFields>
 <difficulty>Beginner</difficulty>
 <image>files/rec0apDu2F1wTfIoq_image_ianbrill_chess_set.png</image>
@@ -41,13 +43,19 @@ Practice appendin</description>
 <alt>A Texture Image: Blue And White Water Splash: Pawel Czerwinski</alt>
 </item>
 </attachments>
+<courses>
+<item>
+<page>item-d5f3b90b-f60c-4168-8e81-5dd4b7e7ed87</page>
+<version></version>
+</item>
+</courses>
 </oerFields>
 <created>1791231123</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791404506</updated>
+<updated>1797401019</updated>
 <version>1.0.0</version>
 <oerVersions>
 <item>
@@ -61,10 +69,16 @@ Practice appendin</description>
 <notes></notes>
 </item>
 </oerVersions>
-<overridePathauto>false</overridePathauto>
+<overridePathauto>true</overridePathauto>
 <hideInMenu>false</hideInMenu>
 <locked>false</locked>
 <readtime>1</readtime>
+<oerRubrics>
+<item>exercise</item>
+</oerRubrics>
+<oerFormerSlugs>
+<item>applying-textures-to-3-unique-chess-sets</item>
+</oerFormerSlugs>
 </metadata>
 <content><![CDATA[<p>In this exercise, you will apply Image textures to a Chess board and pieces</p>
 <oer-iframe src="https://youtube.com/embed/videoseries?list=PLcAjW37cz5QlIH4xCkx3q86mJu84QpGOJ" title="Applying Textures to 3 Unique Chess Sets Tutorial"></oer-iframe>

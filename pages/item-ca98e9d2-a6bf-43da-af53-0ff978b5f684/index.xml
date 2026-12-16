@@ -3,9 +3,9 @@
 <id>item-ca98e9d2-a6bf-43da-af53-0ff978b5f684</id>
 <indent>1</indent>
 <location>pages/item-ca98e9d2-a6bf-43da-af53-0ff978b5f684/index.xml</location>
-<slug>model-a-gem</slug>
-<order>27</order>
-<parent></parent>
+<slug>exercises/model-a-gem</slug>
+<order>60</order>
+<parent>item-91e1ea23-4437-4dac-90cd-c8de6495e5a6</parent>
 <title>Model a Gem</title>
 <description>model a Custom Gem
 Learning Objectives
@@ -17,7 +17,9 @@ Familiarize yourself with a cumulat</description>
 <published>true</published>
 <pageType>oer:exercise</pageType>
 <oerSource>exercises/model-a-gem</oerSource>
-<tags>Blender</tags>
+<tags>
+<item>Blender</item>
+</tags>
 <oerFields>
 <difficulty>Beginner</difficulty>
 <image>files/rec14hI66d4Hl61SA_image_gem_image.png</image>
@@ -33,13 +35,19 @@ Familiarize yourself with a cumulat</description>
 </item>
 </authors>
 <allowEmbed>true</allowEmbed>
+<courses>
+<item>
+<page>item-d5f3b90b-f60c-4168-8e81-5dd4b7e7ed87</page>
+<version></version>
+</item>
+</courses>
 </oerFields>
 <created>1791231123</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791404507</updated>
+<updated>1797401019</updated>
 <version>1.0.0</version>
 <oerVersions>
 <item>
@@ -53,10 +61,16 @@ Familiarize yourself with a cumulat</description>
 <notes></notes>
 </item>
 </oerVersions>
-<overridePathauto>false</overridePathauto>
+<overridePathauto>true</overridePathauto>
 <hideInMenu>false</hideInMenu>
 <locked>false</locked>
 <readtime>1</readtime>
+<oerRubrics>
+<item>exercise</item>
+</oerRubrics>
+<oerFormerSlugs>
+<item>model-a-gem</item>
+</oerFormerSlugs>
 </metadata>
 <content><![CDATA[<p>model a Custom Gem</p>
 <oer-iframe src="https://youtube.com/embed/videoseries?list=PLcAjW37cz5Qn9XcneFk2URkb8MW1B4lQB" title="Model a Gem Tutorial"></oer-iframe>

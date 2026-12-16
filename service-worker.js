@@ -18,11 +18,11 @@
 var shellFiles = [
     [
         "index.html",
-        "WERkJmSyIdsqOZ4opGSkJYSariR0KPie7odomd4gCeU"
+        "nXGtDCDXW2QcxMWPO5jir85EPyG3GGPRzlnqA0w40Us"
     ],
     [
         "site.json",
-        "S4ZVKdD1RLMriHcc1nZP5u9pGZICvfoXk8SVmj2vew"
+        "k7p32w1FAneBLfFNyHW5d9YlXe1Myy91uDWL6jU0k2s"
     ],
     [
         "manifest.json",

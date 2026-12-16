@@ -3,9 +3,9 @@
 <id>item-57e9feb2-c91c-4c7c-bf7f-2ff5f49413e7</id>
 <indent>1</indent>
 <location>pages/item-57e9feb2-c91c-4c7c-bf7f-2ff5f49413e7/index.xml</location>
-<slug>license-examples</slug>
-<order>7</order>
-<parent></parent>
+<slug>articles/license-examples</slug>
+<order>94</order>
+<parent>item-9c0d46bc-d931-4e43-94e4-a96f09bc3165</parent>
 <title>License Examples</title>
 <description>This page demonstrates how to use different Creative Commons licenses on your VitePress pages.How to Use
 You can specify the license type and attribution in the front matter of any markdown file:
@@ -14,7 +14,9 @@ You can specify the license type and attribution in the front matter of any mark
 <published>true</published>
 <pageType>oer:article</pageType>
 <oerSource>articles/dmd100-introduction-license-examples</oerSource>
-<tags>introduction</tags>
+<tags>
+<item>introduction</item>
+</tags>
 <oerFields>
 <authors>
 <item>
@@ -36,11 +38,14 @@ You can specify the license type and attribution in the front matter of any mark
 </images>
 <videos>
 </videos>
-<updated>1791404493</updated>
-<overridePathauto>false</overridePathauto>
+<updated>1797401019</updated>
+<overridePathauto>true</overridePathauto>
 <hideInMenu>false</hideInMenu>
 <locked>false</locked>
 <readtime>1</readtime>
+<oerFormerSlugs>
+<item>license-examples</item>
+</oerFormerSlugs>
 </metadata>
 <content><![CDATA[<p>This page demonstrates how to use different Creative Commons licenses on your VitePress pages.</p>
 <h2>How to Use</h2>

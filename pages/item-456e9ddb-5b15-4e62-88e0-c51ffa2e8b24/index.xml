@@ -3,17 +3,19 @@
 <id>item-456e9ddb-5b15-4e62-88e0-c51ffa2e8b24</id>
 <indent>1</indent>
 <location>pages/item-456e9ddb-5b15-4e62-88e0-c51ffa2e8b24/index.xml</location>
-<slug>design-as-tragedy-the-rise-and-fall-of-the-twin-towers</slug>
-<order>29</order>
-<parent></parent>
+<slug>reflections/design-as-tragedy-the-rise-and-fall-of-the-twin-towers</slug>
+<order>1</order>
+<parent>item-51cc91b4-48cc-4ce0-b50e-47c1887aed29</parent>
 <title>Design as Tragedy: The Rise and Fall of the Twin Towers</title>
 <description>Design as Tragedy: The Rise and Fall of the Twin Towers (p. 34-45) in Design and Truth by Robert GrudinPrompt
 In this chapter, Grudin talks about how economic tradeoffs and cultural appropriation may</description>
 <metadata>
 <published>true</published>
-<pageType>oer:article</pageType>
+<pageType>oer:reflection</pageType>
 <oerSource>articles/dmd100-lesson-2-readings-chapter-4-design-as-tragedy-the-rise-and-fall-of-the-twin-towers</oerSource>
-<tags>reading</tags>
+<tags>
+<item>reading</item>
+</tags>
 <oerFields>
 <authors>
 <item>
@@ -29,17 +31,23 @@ In this chapter, Grudin talks about how economic tradeoffs and cultural appropri
 </item>
 </courses>
 <license>CC BY 4.0</license>
+<aiLicense>
+<item>AIUL-NA-WR</item>
+</aiLicense>
 </oerFields>
 <created>1791231123</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791404495</updated>
-<overridePathauto>false</overridePathauto>
+<updated>1797401019</updated>
+<overridePathauto>true</overridePathauto>
 <hideInMenu>false</hideInMenu>
 <locked>false</locked>
 <readtime>1</readtime>
+<oerFormerSlugs>
+<item>design-as-tragedy-the-rise-and-fall-of-the-twin-towers</item>
+</oerFormerSlugs>
 </metadata>
 <content><![CDATA[<p>Design as Tragedy: The Rise and Fall of the Twin Towers (p. 34-45) in <em>Design and Truth</em> by Robert Grudin</p>
 <h2>Prompt</h2>

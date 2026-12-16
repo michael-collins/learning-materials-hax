@@ -3,17 +3,19 @@
 <id>item-f264e5ef-3a93-4457-91f9-cd035ee31eee</id>
 <indent>1</indent>
 <location>pages/item-f264e5ef-3a93-4457-91f9-cd035ee31eee/index.xml</location>
-<slug>corporate-redesign-and-the-business-of-knowledge</slug>
-<order>54</order>
-<parent></parent>
+<slug>reflections/corporate-redesign-and-the-business-of-knowledge</slug>
+<order>10</order>
+<parent>item-51cc91b4-48cc-4ce0-b50e-47c1887aed29</parent>
 <title>Corporate Redesign and the Business of Knowledge</title>
 <description>Corporate Redesign and the Business of Knowledge (p. 150-165) in Design and Truth by Robert Grudin.Writing prompt
 In this chapter, Grudin describes arguments over imbuing corporate free market endeav</description>
 <metadata>
 <published>true</published>
-<pageType>oer:article</pageType>
+<pageType>oer:reflection</pageType>
 <oerSource>articles/dmd100-lesson-4-readings-chapter-13-corporate-redesign-and-the-business-of-knowledge</oerSource>
-<tags>reading</tags>
+<tags>
+<item>reading</item>
+</tags>
 <oerFields>
 <authors>
 <item>
@@ -29,17 +31,23 @@ In this chapter, Grudin describes arguments over imbuing corporate free market e
 </item>
 </courses>
 <license>CC BY 4.0</license>
+<aiLicense>
+<item>AIUL-NA-WR</item>
+</aiLicense>
 </oerFields>
 <created>1791231123</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791404503</updated>
-<overridePathauto>false</overridePathauto>
+<updated>1797401019</updated>
+<overridePathauto>true</overridePathauto>
 <hideInMenu>false</hideInMenu>
 <locked>false</locked>
 <readtime>1</readtime>
+<oerFormerSlugs>
+<item>corporate-redesign-and-the-business-of-knowledge</item>
+</oerFormerSlugs>
 </metadata>
 <content><![CDATA[<p>Corporate Redesign and the Business of Knowledge (p. 150-165) in Design and Truth by Robert Grudin.</p>
 <h2>Writing prompt</h2>

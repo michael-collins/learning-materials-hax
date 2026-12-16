@@ -3,17 +3,19 @@
 <id>item-0e39f06d-969d-4ee4-ba00-aa33514304ba</id>
 <indent>1</indent>
 <location>pages/item-0e39f06d-969d-4ee4-ba00-aa33514304ba/index.xml</location>
-<slug>jefferson-s-gravestone-metaphorical-extensions-of-design</slug>
-<order>52</order>
-<parent></parent>
+<slug>reflections/jefferson-s-gravestone-metaphorical-extensions-of-design</slug>
+<order>8</order>
+<parent>item-51cc91b4-48cc-4ce0-b50e-47c1887aed29</parent>
 <title>Jefferson&apos;s Gravestone: Metaphorical Extensions of Design</title>
 <description>Jefferson&apos;s Gravestone: Metaphorical Extensions of Design (p. 117-133) in Design and Truth by Robert Grudin.Writing prompt
 In this chapter, Grudin takes us on a foray through literary design, social </description>
 <metadata>
 <published>true</published>
-<pageType>oer:article</pageType>
+<pageType>oer:reflection</pageType>
 <oerSource>articles/dmd100-lesson-4-readings-chapter-11-jeffersons-gravestone-metaphorical-extensions-of-d</oerSource>
-<tags>reading</tags>
+<tags>
+<item>reading</item>
+</tags>
 <oerFields>
 <authors>
 <item>
@@ -29,17 +31,23 @@ In this chapter, Grudin takes us on a foray through literary design, social </de
 </item>
 </courses>
 <license>CC BY 4.0</license>
+<aiLicense>
+<item>AIUL-NA-WR</item>
+</aiLicense>
 </oerFields>
 <created>1791231123</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791404501</updated>
-<overridePathauto>false</overridePathauto>
+<updated>1797401019</updated>
+<overridePathauto>true</overridePathauto>
 <hideInMenu>false</hideInMenu>
 <locked>false</locked>
 <readtime>1</readtime>
+<oerFormerSlugs>
+<item>jefferson-s-gravestone-metaphorical-extensions-of-design</item>
+</oerFormerSlugs>
 </metadata>
 <content><![CDATA[<p>Jefferson's Gravestone: Metaphorical Extensions of Design (p. 117-133) in Design and Truth by Robert Grudin.</p>
 <h2>Writing prompt</h2>

@@ -3,9 +3,9 @@
 <id>item-fba0686e-bf90-41f6-8925-3c1a822b6597</id>
 <indent>1</indent>
 <location>pages/item-fba0686e-bf90-41f6-8925-3c1a822b6597/index.xml</location>
-<slug>modeling-a-diamond</slug>
-<order>33</order>
-<parent></parent>
+<slug>exercises/modeling-a-diamond</slug>
+<order>65</order>
+<parent>item-91e1ea23-4437-4dac-90cd-c8de6495e5a6</parent>
 <title>Modeling a Diamond</title>
 <description>Model a Diamond
 Learning Objectives
@@ -17,7 +17,9 @@ Familiarize yourself with a cumulative</description>
 <published>true</published>
 <pageType>oer:exercise</pageType>
 <oerSource>exercises/modeling-a-diamond</oerSource>
-<tags>Blender</tags>
+<tags>
+<item>Blender</item>
+</tags>
 <oerFields>
 <difficulty>Beginner</difficulty>
 <image>files/rec2Od2fcMVgDSQyg_image_diamond_image.png</image>
@@ -33,13 +35,19 @@ Familiarize yourself with a cumulative</description>
 </item>
 </authors>
 <allowEmbed>true</allowEmbed>
+<courses>
+<item>
+<page>item-d5f3b90b-f60c-4168-8e81-5dd4b7e7ed87</page>
+<version></version>
+</item>
+</courses>
 </oerFields>
 <created>1791231123</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791404512</updated>
+<updated>1797401019</updated>
 <version>1.0.0</version>
 <oerVersions>
 <item>
@@ -53,10 +61,16 @@ Familiarize yourself with a cumulative</description>
 <notes></notes>
 </item>
 </oerVersions>
-<overridePathauto>false</overridePathauto>
+<overridePathauto>true</overridePathauto>
 <hideInMenu>false</hideInMenu>
 <locked>false</locked>
 <readtime>1</readtime>
+<oerRubrics>
+<item>exercise</item>
+</oerRubrics>
+<oerFormerSlugs>
+<item>modeling-a-diamond</item>
+</oerFormerSlugs>
 </metadata>
 <content><![CDATA[<p>Model a Diamond</p>
 <oer-iframe src="https://youtube.com/embed/videoseries?list=PLcAjW37cz5Qnq4fsbvQw-IjrZd6EoMX1h" title="Modeling a Diamond Tutorial"></oer-iframe>

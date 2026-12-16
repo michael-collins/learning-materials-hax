@@ -3,9 +3,9 @@
 <id>item-2915a7be-6743-4a69-a63f-820bda80cbb4</id>
 <indent>1</indent>
 <location>pages/item-2915a7be-6743-4a69-a63f-820bda80cbb4/index.xml</location>
-<slug>modeling-a-bishop</slug>
-<order>30</order>
-<parent></parent>
+<slug>exercises/modeling-a-bishop</slug>
+<order>62</order>
+<parent>item-91e1ea23-4437-4dac-90cd-c8de6495e5a6</parent>
 <title>Modeling a Bishop</title>
 <description>In this exercise, you will practice polygonal modeling fundamentals and using reference images to create a chess piece
 Learning Objectives
@@ -15,7 +15,9 @@ Practice using the boolean operator and fixing any irregula</description>
 <published>true</published>
 <pageType>oer:exercise</pageType>
 <oerSource>exercises/modeling-a-bishop</oerSource>
-<tags>Blender</tags>
+<tags>
+<item>Blender</item>
+</tags>
 <oerFields>
 <difficulty>Beginner</difficulty>
 <image>files/rectzJhf833zBC9T3_image_bishop_image.png</image>
@@ -57,13 +59,19 @@ Practice using the boolean operator and fixing any irregula</description>
 <alt>Reference illustration of a Bishop from side view</alt>
 </item>
 </attachments>
+<courses>
+<item>
+<page>item-d5f3b90b-f60c-4168-8e81-5dd4b7e7ed87</page>
+<version></version>
+</item>
+</courses>
 </oerFields>
 <created>1791231123</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791404509</updated>
+<updated>1797401019</updated>
 <version>1.0.0</version>
 <oerVersions>
 <item>
@@ -77,10 +85,16 @@ Practice using the boolean operator and fixing any irregula</description>
 <notes></notes>
 </item>
 </oerVersions>
-<overridePathauto>false</overridePathauto>
+<overridePathauto>true</overridePathauto>
 <hideInMenu>false</hideInMenu>
 <locked>false</locked>
 <readtime>1</readtime>
+<oerRubrics>
+<item>exercise</item>
+</oerRubrics>
+<oerFormerSlugs>
+<item>modeling-a-bishop</item>
+</oerFormerSlugs>
 </metadata>
 <content><![CDATA[<p>In this exercise, you will practice polygonal modeling fundamentals and using reference images to create a chess piece</p>
 <oer-iframe src="https://youtube.com/embed/videoseries?list=PLcAjW37cz5Qn9EwcL-Arvg3QWeQ_h-WVg" title="Modeling a Bishop Tutorial"></oer-iframe>

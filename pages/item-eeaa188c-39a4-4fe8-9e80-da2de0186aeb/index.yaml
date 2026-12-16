@@ -1,99 +1,36 @@
 id: item-eeaa188c-39a4-4fe8-9e80-da2de0186aeb
 indent: 1
 location: pages/item-eeaa188c-39a4-4fe8-9e80-da2de0186aeb/index.yaml
-slug: edsel-s-law-how-bad-design-happens
-order: 30
-parent: null
-title: 'Edsel''s Law: How Bad Design Happens'
-description: >-
-  Edsel's Law: How Bad Design Happens (p. 46-54) in Design and Truth by Robert
-  GrudinPrompt
-
-  In this chapter, Grudin describes the Edsel scale for measuring the quality of
-  a design:
-
-
-  Photograph an objec
+slug: reflections/edsel-s-law-how-bad-design-happens
+order: 2
+parent: item-51cc91b4-48cc-4ce0-b50e-47c1887aed29
+title: "Edsel's Law: How Bad Design Happens"
+description: "Edsel's Law: How Bad Design Happens (p. 46-54) in Design and Truth by Robert GrudinPrompt\nIn this chapter, Grudin describes the Edsel scale for measuring the quality of a design:\n\nPhotograph an objec"
 metadata:
   published: true
-  pageType: oer:article
-  oerSource: >-
-    articles/dmd100-lesson-2-readings-chapter-5-edsels-law-how-bad-design-happens
-  tags: reading
+  pageType: "oer:reflection"
+  oerSource: articles/dmd100-lesson-2-readings-chapter-5-edsels-law-how-bad-design-happens
+  tags:
+    - reading
   oerFields:
     authors:
       - name: Michael Collins
-        url: ''
-    date: '2026-03-01'
+        url: ""
+    date: "2026-03-01"
     courses:
       - page: item-2191170b-b92b-406b-bf5a-84d7524a7de8
-        version: ''
+        version: ""
     license: CC BY 4.0
+    aiLicense:
+      - AIUL-NA-WR
   created: 1791231123
   images: []
   videos: []
-  updated: 1791404496
-  overridePathauto: false
+  updated: 1797401019
+  overridePathauto: true
   hideInMenu: false
   locked: false
   readtime: 1
-content: >
-  <p>Edsel's Law: How Bad Design Happens (p. 46-54) in Design and Truth by
-  Robert Grudin</p>
-
-  <h2>Prompt</h2>
-
-  <p>In this chapter, Grudin describes the Edsel scale for measuring the quality
-  of a design:</p>
-
-  <ol>
-
-  <li>Photograph an object not mentioned in the book that would earn <strong>low
-  negative</strong> points. Write a detailed description of why you've allotted
-  the object's points.</li>
-
-  <li>Photograph an object not mentioned in the book that would earn
-  <strong>high positive</strong> points. Write a description of why this would
-  receive high positive points.</li>
-
-  </ol>
-
-  <p>Please keep in mind, the Edsel scale is not intuitive. Please make sure you
-  fully understand how it works before proceeding. Post these examples and
-  descriptions in this discussion board for conversation.</p>
-
-  <h2>Writing guidelines</h2>
-
-  <ol>
-
-  <li>Length: (150-300 words)</li>
-
-  <li>Reference the chapter content whenever possible</li>
-
-  <li>Cite sources where applicable.</li>
-
-  <li>Check for spelling and grammar.</li>
-
-  <li>Avoid generalizing language. Choose clear and concise wording.</li>
-
-  </ol>
-
-  <h2>AI Policy</h2>
-
-  <p>This assignment is tagged AIUL-NA-WR (Not Allowed for Writing), which means
-  no AI tools are permitted. All work must be entirely your own without
-  assistance from AI tools. This applies specifically to writing.</p>
-
-  <p><a href="https://dmd-program.github.io/aiul/combinations/na-wr.html"
-  title="AIUL AIUL-NA-WR License: Not Allowed for Writing" rel="license">
-
-  <img alt="AIUL-NA-WR - Not Allowed for Writing"
-  src="https://dmd-program.github.io/aiul/assets/images/licenses/aiul-na-wr.png">
-
-  </a>
-
-  <br>
-
-  Please see the <a
-  href="https://dmd-program.github.io/aiul/combinations/na-wr.html"
-  rel="license">AI Usage License AIUL-NA-WR</a> for AI usage information.</p>
+  oerFormerSlugs:
+    - edsel-s-law-how-bad-design-happens
+content: "<p>Edsel's Law: How Bad Design Happens (p. 46-54) in Design and Truth by Robert Grudin</p>\n<h2>Prompt</h2>\n<p>In this chapter, Grudin describes the Edsel scale for measuring the quality of a design:</p>\n<ol>\n<li>Photograph an object not mentioned in the book that would earn <strong>low negative</strong> points. Write a detailed description of why you've allotted the object's points.</li>\n<li>Photograph an object not mentioned in the book that would earn <strong>high positive</strong> points. Write a description of why this would receive high positive points.</li>\n</ol>\n<p>Please keep in mind, the Edsel scale is not intuitive. Please make sure you fully understand how it works before proceeding. Post these examples and descriptions in this discussion board for conversation.</p>\n<h2>Writing guidelines</h2>\n<ol>\n<li>Length: (150-300 words)</li>\n<li>Reference the chapter content whenever possible</li>\n<li>Cite sources where applicable.</li>\n<li>Check for spelling and grammar.</li>\n<li>Avoid generalizing language. Choose clear and concise wording.</li>\n</ol>\n<h2>AI Policy</h2>\n<p>This assignment is tagged AIUL-NA-WR (Not Allowed for Writing), which means no AI tools are permitted. All work must be entirely your own without assistance from AI tools. This applies specifically to writing.</p>\n<p><a href=\"https://dmd-program.github.io/aiul/combinations/na-wr.html\" title=\"AIUL AIUL-NA-WR License: Not Allowed for Writing\" rel=\"license\">\n<img alt=\"AIUL-NA-WR - Not Allowed for Writing\" src=\"https://dmd-program.github.io/aiul/assets/images/licenses/aiul-na-wr.png\">\n</a>\n<br>\nPlease see the <a href=\"https://dmd-program.github.io/aiul/combinations/na-wr.html\" rel=\"license\">AI Usage License AIUL-NA-WR</a> for AI usage information.</p>\n"

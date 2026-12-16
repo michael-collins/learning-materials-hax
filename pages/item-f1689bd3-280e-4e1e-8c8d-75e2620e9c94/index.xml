@@ -3,17 +3,19 @@
 <id>item-f1689bd3-280e-4e1e-8c8d-75e2620e9c94</id>
 <indent>1</indent>
 <location>pages/item-f1689bd3-280e-4e1e-8c8d-75e2620e9c94/index.xml</location>
-<slug>the-design-of-private-knowledge</slug>
-<order>67</order>
-<parent></parent>
+<slug>reflections/the-design-of-private-knowledge</slug>
+<order>12</order>
+<parent>item-51cc91b4-48cc-4ce0-b50e-47c1887aed29</parent>
 <title>The Design of Private Knowledge</title>
 <description>The Design of Private Knowledge (p.178 - 195 ) in Design and Truth by Robert GrudinPrompt
 In this chapter, Grudin talks about something he calls mental design, the ability to wrap a story or experien</description>
 <metadata>
 <published>true</published>
-<pageType>oer:article</pageType>
+<pageType>oer:reflection</pageType>
 <oerSource>articles/dmd100-lesson-5-readings-chapter-15-the-design-of-private-knowledge</oerSource>
-<tags>reading</tags>
+<tags>
+<item>reading</item>
+</tags>
 <oerFields>
 <authors>
 <item>
@@ -29,17 +31,23 @@ In this chapter, Grudin talks about something he calls mental design, the abilit
 </item>
 </courses>
 <license>CC BY 4.0</license>
+<aiLicense>
+<item>AIUL-NA-WR</item>
+</aiLicense>
 </oerFields>
 <created>1791231123</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791404505</updated>
-<overridePathauto>false</overridePathauto>
+<updated>1797401019</updated>
+<overridePathauto>true</overridePathauto>
 <hideInMenu>false</hideInMenu>
 <locked>false</locked>
 <readtime>1</readtime>
+<oerFormerSlugs>
+<item>the-design-of-private-knowledge</item>
+</oerFormerSlugs>
 </metadata>
 <content><![CDATA[<p>The Design of Private Knowledge (p.178 - 195 ) in Design and Truth by Robert Grudin</p>
 <h2>Prompt</h2>

@@ -1,16 +1,17 @@
 id: item-529bb64b-2e42-4ff5-ae6d-2d875d2dec3d
 indent: 1
 location: pages/item-529bb64b-2e42-4ff5-ae6d-2d875d2dec3d/index.yaml
-slug: share-one-completed-set
-order: 48
-parent: null
+slug: exercises/share-one-completed-set
+order: 69
+parent: item-91e1ea23-4437-4dac-90cd-c8de6495e5a6
 title: Share One Completed Set
-description: "In this exercise, you will apply Image textures to a Chess board and piecesLearning Objectives\n\nPractice rendering images for submissions\n\nInstructions\nFor this assignment,\_you will submit 3 total im"
+description: "In this exercise, you will apply Image textures to a Chess board and piecesLearning Objectives\n\nPractice rendering images for submissions\n\nInstructions\nFor this assignment, you will submit 3 total im"
 metadata:
   published: true
-  pageType: oer:exercise
+  pageType: "oer:exercise"
   oerSource: exercises/share-one-completed-set
-  tags: Blender
+  tags:
+    - Blender
   oerFields:
     difficulty: Beginner
     image: files/rec3owIe1VzR0OffF_image_ian_brill_icon_chess_set_2.jpg
@@ -20,63 +21,29 @@ metadata:
       - AIUL-NA-3D
     authors:
       - name: Kenneth Ian Brill
-        url: https://www.ianbrill.com/
+        url: "https://www.ianbrill.com/"
     allowEmbed: true
+    courses:
+      - page: item-d5f3b90b-f60c-4168-8e81-5dd4b7e7ed87
+        version: ""
   created: 1791231123
   images: []
   videos: []
-  updated: 1791404515
-  version: 1.0.0
+  updated: 1797401019
+  version: "1.0.0"
   oerVersions:
-    - version: 1.0.0
+    - version: "1.0.0"
       date: 1768219200
-      notes: ''
-    - version: 0.9.0
+      notes: ""
+    - version: "0.9.0"
       date: null
-      notes: ''
-  overridePathauto: false
+      notes: ""
+  overridePathauto: true
   hideInMenu: false
   locked: false
   readtime: 1
-content: >
-  <p>In this exercise, you will apply Image textures to a Chess board and
-  pieces</p>
-
-  <h2>Learning Objectives</h2>
-
-  <ol>
-
-  <li>Practice rendering images for submissions</li>
-
-  </ol>
-
-  <h2>Instructions</h2>
-
-  <p><strong>For this assignment,&nbsp;you will submit 3 total images.</strong>
-
-  <br><br>
-
-  Develop and refine a single chess set based on observation over time, peer and
-  instructor feedback.
-
-  <br><br>
-
-  <strong>Submit three renders of <em>this individual</em> set to both
-  <em>Canvas</em> <em>and the corresponding discussion thread for
-  review</em>.</strong>&nbsp;
-
-  <br>  Make sure that your assignment is titled in the following format:
-
-  <strong>Last name, First name,</strong>&nbsp;the
-  word&nbsp;<strong>"Lesson"</strong>&nbsp;followed by the&nbsp;<strong>Lesson
-  number,</strong>&nbsp;and the&nbsp;<strong>word
-  "Assignment"</strong>&nbsp;followed by the&nbsp;<strong>Assignment
-  number.</strong>
-
-  <br><br>
-
-  <strong>Example:</strong>&nbsp;Brill Ian Lesson x Assignment x</p>
-
-  <h2>Grading Rubric</h2>
-
-  <oer-rubric rubric-id="exercise"></oer-rubric>
+  oerRubrics:
+    - exercise
+  oerFormerSlugs:
+    - share-one-completed-set
+content: "<p>In this exercise, you will apply Image textures to a Chess board and pieces</p>\n<h2>Learning Objectives</h2>\n<ol>\n<li>Practice rendering images for submissions</li>\n</ol>\n<h2>Instructions</h2>\n<p><strong>For this assignment,&nbsp;you will submit 3 total images.</strong>\n<br><br>\nDevelop and refine a single chess set based on observation over time, peer and instructor feedback.\n<br><br>\n<strong>Submit three renders of <em>this individual</em> set to both <em>Canvas</em> <em>and the corresponding discussion thread for review</em>.</strong>&nbsp;\n<br>  Make sure that your assignment is titled in the following format:\n<strong>Last name, First name,</strong>&nbsp;the word&nbsp;<strong>\"Lesson\"</strong>&nbsp;followed by the&nbsp;<strong>Lesson number,</strong>&nbsp;and the&nbsp;<strong>word \"Assignment\"</strong>&nbsp;followed by the&nbsp;<strong>Assignment number.</strong>\n<br><br>\n<strong>Example:</strong>&nbsp;Brill Ian Lesson x Assignment x</p>\n<h2>Grading Rubric</h2>\n<oer-rubric rubric-id=\"exercise\"></oer-rubric>\n"

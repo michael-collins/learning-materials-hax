@@ -3,9 +3,9 @@
 <id>item-45493816-b35c-457b-9581-8934b03dbac2</id>
 <indent>1</indent>
 <location>pages/item-45493816-b35c-457b-9581-8934b03dbac2/index.xml</location>
-<slug>modeling-a-chessboard</slug>
-<order>32</order>
-<parent></parent>
+<slug>exercises/modeling-a-chessboard</slug>
+<order>64</order>
+<parent>item-91e1ea23-4437-4dac-90cd-c8de6495e5a6</parent>
 <title>Modeling a Chessboard</title>
 <description>How to Make a Chess Board
 Learning Objectives
@@ -17,7 +17,9 @@ Familiarize yourself with a </description>
 <published>true</published>
 <pageType>oer:exercise</pageType>
 <oerSource>exercises/modeling-a-chessboard</oerSource>
-<tags>Blender</tags>
+<tags>
+<item>Blender</item>
+</tags>
 <oerFields>
 <difficulty>Beginner</difficulty>
 <image>files/recqqIknm5ebQaFmz_image_Chess_Board_Image.png</image>
@@ -33,13 +35,19 @@ Familiarize yourself with a </description>
 </item>
 </authors>
 <allowEmbed>true</allowEmbed>
+<courses>
+<item>
+<page>item-d5f3b90b-f60c-4168-8e81-5dd4b7e7ed87</page>
+<version></version>
+</item>
+</courses>
 </oerFields>
 <created>1791231123</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791404511</updated>
+<updated>1797401019</updated>
 <version>1.0.0</version>
 <oerVersions>
 <item>
@@ -53,10 +61,16 @@ Familiarize yourself with a </description>
 <notes></notes>
 </item>
 </oerVersions>
-<overridePathauto>false</overridePathauto>
+<overridePathauto>true</overridePathauto>
 <hideInMenu>false</hideInMenu>
 <locked>false</locked>
 <readtime>1</readtime>
+<oerRubrics>
+<item>exercise</item>
+</oerRubrics>
+<oerFormerSlugs>
+<item>modeling-a-chessboard</item>
+</oerFormerSlugs>
 </metadata>
 <content><![CDATA[<p>How to Make a Chess Board</p>
 <oer-iframe src="https://youtube.com/embed/videoseries?list=PLcAjW37cz5QksJy4ZnxgWrbVFklAoOFvU" title="Modeling a Chessboard Tutorial"></oer-iframe>

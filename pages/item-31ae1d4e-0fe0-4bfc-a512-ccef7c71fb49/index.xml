@@ -3,9 +3,9 @@
 <id>item-31ae1d4e-0fe0-4bfc-a512-ccef7c71fb49</id>
 <indent>1</indent>
 <location>pages/item-31ae1d4e-0fe0-4bfc-a512-ccef7c71fb49/index.xml</location>
-<slug>model-a-snowflake</slug>
-<order>28</order>
-<parent></parent>
+<slug>exercises/model-a-snowflake</slug>
+<order>61</order>
+<parent>item-91e1ea23-4437-4dac-90cd-c8de6495e5a6</parent>
 <title>Model a Snowflake</title>
 <description>In this exercise, you will learn how to model 3 snowflakes
 Learning Objectives
@@ -16,7 +16,9 @@ Use modeling workflows to create high quality topology and edge f</description>
 <published>true</published>
 <pageType>oer:exercise</pageType>
 <oerSource>exercises/model-a-snowflake</oerSource>
-<tags>Blender</tags>
+<tags>
+<item>Blender</item>
+</tags>
 <oerFields>
 <difficulty>Beginner</difficulty>
 <image>files/recorR58sjS22oVbk_image_snowflake_image.png</image>
@@ -32,13 +34,19 @@ Use modeling workflows to create high quality topology and edge f</description>
 </item>
 </authors>
 <allowEmbed>true</allowEmbed>
+<courses>
+<item>
+<page>item-d5f3b90b-f60c-4168-8e81-5dd4b7e7ed87</page>
+<version></version>
+</item>
+</courses>
 </oerFields>
 <created>1791231123</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791404508</updated>
+<updated>1797401019</updated>
 <version>1.0.0</version>
 <oerVersions>
 <item>
@@ -52,10 +60,16 @@ Use modeling workflows to create high quality topology and edge f</description>
 <notes></notes>
 </item>
 </oerVersions>
-<overridePathauto>false</overridePathauto>
+<overridePathauto>true</overridePathauto>
 <hideInMenu>false</hideInMenu>
 <locked>false</locked>
 <readtime>1</readtime>
+<oerRubrics>
+<item>exercise</item>
+</oerRubrics>
+<oerFormerSlugs>
+<item>model-a-snowflake</item>
+</oerFormerSlugs>
 </metadata>
 <content><![CDATA[<p>In this exercise, you will learn how to model 3 snowflakes</p>
 <oer-iframe src="https://youtube.com/embed/videoseries?list=PLcAjW37cz5QlA1AFMxpkvj6JQwOxNygMy" title="Model a Snowflake Tutorial"></oer-iframe>

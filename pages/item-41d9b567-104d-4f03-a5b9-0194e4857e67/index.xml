@@ -3,17 +3,19 @@
 <id>item-41d9b567-104d-4f03-a5b9-0194e4857e67</id>
 <indent>1</indent>
 <location>pages/item-41d9b567-104d-4f03-a5b9-0194e4857e67/index.xml</location>
-<slug>designing-time</slug>
-<order>55</order>
-<parent></parent>
+<slug>reflections/designing-time</slug>
+<order>11</order>
+<parent>item-51cc91b4-48cc-4ce0-b50e-47c1887aed29</parent>
 <title>Designing Time</title>
 <description>Designing Time (p.166 - 177 ) in Design and Truth by Robert GrudinWriting prompt
 In these chapters, Grudin discusses the dimensionality of temporal design from examples of storytelling, music, sports</description>
 <metadata>
 <published>true</published>
-<pageType>oer:article</pageType>
+<pageType>oer:reflection</pageType>
 <oerSource>articles/dmd100-lesson-4-readings-chapter-14-designing-time</oerSource>
-<tags>reading</tags>
+<tags>
+<item>reading</item>
+</tags>
 <oerFields>
 <authors>
 <item>
@@ -29,17 +31,23 @@ In these chapters, Grudin discusses the dimensionality of temporal design from e
 </item>
 </courses>
 <license>CC BY 4.0</license>
+<aiLicense>
+<item>AIUL-NA-WR</item>
+</aiLicense>
 </oerFields>
 <created>1791231123</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791404504</updated>
-<overridePathauto>false</overridePathauto>
+<updated>1797401019</updated>
+<overridePathauto>true</overridePathauto>
 <hideInMenu>false</hideInMenu>
 <locked>false</locked>
 <readtime>1</readtime>
+<oerFormerSlugs>
+<item>designing-time</item>
+</oerFormerSlugs>
 </metadata>
 <content><![CDATA[<p>Designing Time (p.166 - 177 ) in Design and Truth by Robert Grudin</p>
 <h2>Writing prompt</h2>

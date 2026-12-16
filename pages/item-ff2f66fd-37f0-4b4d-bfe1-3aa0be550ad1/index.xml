@@ -3,9 +3,9 @@
 <id>item-ff2f66fd-37f0-4b4d-bfe1-3aa0be550ad1</id>
 <indent>1</indent>
 <location>pages/item-ff2f66fd-37f0-4b4d-bfe1-3aa0be550ad1/index.xml</location>
-<slug>modeling-a-chavet-121-series-no-6-knight</slug>
-<order>31</order>
-<parent></parent>
+<slug>exercises/modeling-a-chavet-121-series-no-6-knight</slug>
+<order>63</order>
+<parent>item-91e1ea23-4437-4dac-90cd-c8de6495e5a6</parent>
 <title>Modeling a Chavet 121 series no 6 Knight</title>
 <description>In this exercise, you will practice polygonal modeling fundamentals and using reference images to create a chess piece
 Learning Objectives
@@ -16,7 +16,9 @@ Practice using 3D so</description>
 <published>true</published>
 <pageType>oer:exercise</pageType>
 <oerSource>exercises/modeling-a-chavet-121-series-no-6-knight</oerSource>
-<tags>Blender</tags>
+<tags>
+<item>Blender</item>
+</tags>
 <oerFields>
 <difficulty>Beginner</difficulty>
 <image>files/recOJrvzE8GWdElPz_image_The_One_Called_Michael_Chavet_121_series_no_6_HORSE.png</image>
@@ -40,13 +42,19 @@ Practice using 3D so</description>
 <alt>Chavet 121 series no 6: Knight Reference Image</alt>
 </item>
 </attachments>
+<courses>
+<item>
+<page>item-d5f3b90b-f60c-4168-8e81-5dd4b7e7ed87</page>
+<version></version>
+</item>
+</courses>
 </oerFields>
 <created>1791231123</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791404510</updated>
+<updated>1797401019</updated>
 <version>1.0.0</version>
 <oerVersions>
 <item>
@@ -60,10 +68,16 @@ Practice using 3D so</description>
 <notes></notes>
 </item>
 </oerVersions>
-<overridePathauto>false</overridePathauto>
+<overridePathauto>true</overridePathauto>
 <hideInMenu>false</hideInMenu>
 <locked>false</locked>
 <readtime>1</readtime>
+<oerRubrics>
+<item>exercise</item>
+</oerRubrics>
+<oerFormerSlugs>
+<item>modeling-a-chavet-121-series-no-6-knight</item>
+</oerFormerSlugs>
 </metadata>
 <content><![CDATA[<p>In this exercise, you will practice polygonal modeling fundamentals and using reference images to create a chess piece</p>
 <oer-iframe src="https://youtube.com/embed/videoseries?list=PLcAjW37cz5QlafOnfBirWwtx83ZQ-6K4t" title="Modeling a Chavet 121 series no 6 Knight Tutorial"></oer-iframe>

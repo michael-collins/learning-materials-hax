@@ -3,9 +3,9 @@
 <id>item-eeaa188c-39a4-4fe8-9e80-da2de0186aeb</id>
 <indent>1</indent>
 <location>pages/item-eeaa188c-39a4-4fe8-9e80-da2de0186aeb/index.xml</location>
-<slug>edsel-s-law-how-bad-design-happens</slug>
-<order>30</order>
-<parent></parent>
+<slug>reflections/edsel-s-law-how-bad-design-happens</slug>
+<order>2</order>
+<parent>item-51cc91b4-48cc-4ce0-b50e-47c1887aed29</parent>
 <title>Edsel&apos;s Law: How Bad Design Happens</title>
 <description>Edsel&apos;s Law: How Bad Design Happens (p. 46-54) in Design and Truth by Robert GrudinPrompt
 In this chapter, Grudin describes the Edsel scale for measuring the quality of a design:
@@ -13,9 +13,11 @@ In this chapter, Grudin describes the Edsel scale for measuring the quality of a
 Photograph an objec</description>
 <metadata>
 <published>true</published>
-<pageType>oer:article</pageType>
+<pageType>oer:reflection</pageType>
 <oerSource>articles/dmd100-lesson-2-readings-chapter-5-edsels-law-how-bad-design-happens</oerSource>
-<tags>reading</tags>
+<tags>
+<item>reading</item>
+</tags>
 <oerFields>
 <authors>
 <item>
@@ -31,17 +33,23 @@ Photograph an objec</description>
 </item>
 </courses>
 <license>CC BY 4.0</license>
+<aiLicense>
+<item>AIUL-NA-WR</item>
+</aiLicense>
 </oerFields>
 <created>1791231123</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791404496</updated>
-<overridePathauto>false</overridePathauto>
+<updated>1797401019</updated>
+<overridePathauto>true</overridePathauto>
 <hideInMenu>false</hideInMenu>
 <locked>false</locked>
 <readtime>1</readtime>
+<oerFormerSlugs>
+<item>edsel-s-law-how-bad-design-happens</item>
+</oerFormerSlugs>
 </metadata>
 <content><![CDATA[<p>Edsel's Law: How Bad Design Happens (p. 46-54) in Design and Truth by Robert Grudin</p>
 <h2>Prompt</h2>

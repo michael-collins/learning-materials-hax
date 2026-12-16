@@ -3,17 +3,19 @@
 <id>item-025f599c-65f1-41d7-9bdd-10778199ea2f</id>
 <indent>1</indent>
 <location>pages/item-025f599c-65f1-41d7-9bdd-10778199ea2f/index.xml</location>
-<slug>designs-of-darkness</slug>
-<order>31</order>
-<parent></parent>
+<slug>reflections/designs-of-darkness</slug>
+<order>3</order>
+<parent>item-51cc91b4-48cc-4ce0-b50e-47c1887aed29</parent>
 <title>Designs of Darkness</title>
 <description>Designs of Darkness (p. 55-61) in Design and Truth by Robert GrudinPrompt
 In this chapter, Grudin makes a distinction between painting styles of Adolf Hitler and Winston Churchill as well as the soci</description>
 <metadata>
 <published>true</published>
-<pageType>oer:article</pageType>
+<pageType>oer:reflection</pageType>
 <oerSource>articles/dmd100-lesson-2-readings-chapter-6-designs-of-darkness</oerSource>
-<tags>reading</tags>
+<tags>
+<item>reading</item>
+</tags>
 <oerFields>
 <authors>
 <item>
@@ -29,17 +31,23 @@ In this chapter, Grudin makes a distinction between painting styles of Adolf Hit
 </item>
 </courses>
 <license>CC BY 4.0</license>
+<aiLicense>
+<item>AIUL-NA-WR</item>
+</aiLicense>
 </oerFields>
 <created>1791231123</created>
 <images>
 </images>
 <videos>
 </videos>
-<updated>1791404496</updated>
-<overridePathauto>false</overridePathauto>
+<updated>1797401019</updated>
+<overridePathauto>true</overridePathauto>
 <hideInMenu>false</hideInMenu>
 <locked>false</locked>
 <readtime>1</readtime>
+<oerFormerSlugs>
+<item>designs-of-darkness</item>
+</oerFormerSlugs>
 </metadata>
 <content><![CDATA[<p>Designs of Darkness (p. 55-61) in Design and Truth by Robert Grudin</p>
 <h2>Prompt</h2>

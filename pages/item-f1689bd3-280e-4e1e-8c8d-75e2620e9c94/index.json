@@ -1,41 +1,49 @@
 {
-  "id": "item-f1689bd3-280e-4e1e-8c8d-75e2620e9c94",
-  "indent": 1,
-  "location": "pages/item-f1689bd3-280e-4e1e-8c8d-75e2620e9c94/index.json",
-  "slug": "the-design-of-private-knowledge",
-  "order": 67,
-  "parent": null,
-  "title": "The Design of Private Knowledge",
-  "description": "The Design of Private Knowledge (p.178 - 195 ) in Design and Truth by Robert GrudinPrompt\nIn this chapter, Grudin talks about something he calls mental design, the ability to wrap a story or experien",
-  "metadata": {
-    "published": true,
-    "pageType": "oer:article",
-    "oerSource": "articles/dmd100-lesson-5-readings-chapter-15-the-design-of-private-knowledge",
-    "tags": "reading",
-    "oerFields": {
-      "authors": [
-        {
-          "name": "Michael Collins",
-          "url": ""
-        }
-      ],
-      "date": "2026-03-01",
-      "courses": [
-        {
-          "page": "item-2191170b-b92b-406b-bf5a-84d7524a7de8",
-          "version": ""
-        }
-      ],
-      "license": "CC BY 4.0"
+    "id": "item-f1689bd3-280e-4e1e-8c8d-75e2620e9c94",
+    "indent": 1,
+    "location": "pages/item-f1689bd3-280e-4e1e-8c8d-75e2620e9c94/index.json",
+    "slug": "reflections/the-design-of-private-knowledge",
+    "order": 12,
+    "parent": "item-51cc91b4-48cc-4ce0-b50e-47c1887aed29",
+    "title": "The Design of Private Knowledge",
+    "description": "The Design of Private Knowledge (p.178 - 195 ) in Design and Truth by Robert GrudinPrompt\nIn this chapter, Grudin talks about something he calls mental design, the ability to wrap a story or experien",
+    "metadata": {
+        "published": true,
+        "pageType": "oer:reflection",
+        "oerSource": "articles/dmd100-lesson-5-readings-chapter-15-the-design-of-private-knowledge",
+        "tags": [
+            "reading"
+        ],
+        "oerFields": {
+            "authors": [
+                {
+                    "name": "Michael Collins",
+                    "url": ""
+                }
+            ],
+            "date": "2026-03-01",
+            "courses": [
+                {
+                    "page": "item-2191170b-b92b-406b-bf5a-84d7524a7de8",
+                    "version": ""
+                }
+            ],
+            "license": "CC BY 4.0",
+            "aiLicense": [
+                "AIUL-NA-WR"
+            ]
+        },
+        "created": 1791231123,
+        "images": [],
+        "videos": [],
+        "updated": 1797401019,
+        "overridePathauto": true,
+        "hideInMenu": false,
+        "locked": false,
+        "readtime": 1,
+        "oerFormerSlugs": [
+            "the-design-of-private-knowledge"
+        ]
     },
-    "created": 1791231123,
-    "images": [],
-    "videos": [],
-    "updated": 1791404505,
-    "overridePathauto": false,
-    "hideInMenu": false,
-    "locked": false,
-    "readtime": 1
-  },
-  "content": "<p>The Design of Private Knowledge (p.178 - 195 ) in Design and Truth by Robert Grudin</p>\n<h2>Prompt</h2>\n<p>In this chapter, Grudin talks about something he calls mental design, the ability to wrap a story or experience into a narrative for the purpose of understanding the world and healing from a traumatic event. He also posits that subjectivity (bias) is a form of unconscious design. Narratives help us confront bias, assumptions, and preconceptions. Think of a time when you had to confront a bias of your own. Describe the event. Who was involved and what did you learn?</p>\n<h2>Writing guidelines</h2>\n<ol>\n<li>Length: (150-300 words)</li>\n<li>Reference the chapter content whenever possible</li>\n<li>Cite sources where applicable.</li>\n<li>Check for spelling and grammar.</li>\n<li>Avoid generalizing language. Choose clear and concise wording.</li>\n</ol>\n<h2>AI Policy</h2>\n<p>This assignment is tagged AIUL-NA-WR (Not Allowed for Writing), which means no AI tools are permitted. All work must be entirely your own without assistance from AI tools. This applies specifically to writing.</p>\n<p><a href=\"https://dmd-program.github.io/aiul/combinations/na-wr.html\" title=\"AIUL AIUL-NA-WR License: Not Allowed for Writing\" rel=\"license\">\n<img alt=\"AIUL-NA-WR - Not Allowed for Writing\" src=\"https://dmd-program.github.io/aiul/assets/images/licenses/aiul-na-wr.png\">\n</a>\n<br>\nPlease see the <a href=\"https://dmd-program.github.io/aiul/combinations/na-wr.html\" rel=\"license\">AI Usage License AIUL-NA-WR</a> for AI usage information.</p>\n"
+    "content": "<p>The Design of Private Knowledge (p.178 - 195 ) in Design and Truth by Robert Grudin</p>\n<h2>Prompt</h2>\n<p>In this chapter, Grudin talks about something he calls mental design, the ability to wrap a story or experience into a narrative for the purpose of understanding the world and healing from a traumatic event. He also posits that subjectivity (bias) is a form of unconscious design. Narratives help us confront bias, assumptions, and preconceptions. Think of a time when you had to confront a bias of your own. Describe the event. Who was involved and what did you learn?</p>\n<h2>Writing guidelines</h2>\n<ol>\n<li>Length: (150-300 words)</li>\n<li>Reference the chapter content whenever possible</li>\n<li>Cite sources where applicable.</li>\n<li>Check for spelling and grammar.</li>\n<li>Avoid generalizing language. Choose clear and concise wording.</li>\n</ol>\n<h2>AI Policy</h2>\n<p>This assignment is tagged AIUL-NA-WR (Not Allowed for Writing), which means no AI tools are permitted. All work must be entirely your own without assistance from AI tools. This applies specifically to writing.</p>\n<p><a href=\"https://dmd-program.github.io/aiul/combinations/na-wr.html\" title=\"AIUL AIUL-NA-WR License: Not Allowed for Writing\" rel=\"license\">\n<img alt=\"AIUL-NA-WR - Not Allowed for Writing\" src=\"https://dmd-program.github.io/aiul/assets/images/licenses/aiul-na-wr.png\">\n</a>\n<br>\nPlease see the <a href=\"https://dmd-program.github.io/aiul/combinations/na-wr.html\" rel=\"license\">AI Usage License AIUL-NA-WR</a> for AI usage information.</p>\n"
 }
