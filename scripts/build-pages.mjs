@@ -75,7 +75,20 @@ const items = all.filter((i) => !draftIds.has(i.id) || planIds.has(i.id));
 
 /* ---------- 1. the site, copied ---------- */
 
-const SKIP_TOP = new Set([".git", ".github", "node_modules", "scripts", "dist", "build", "config.php", "index.php", "Dockerfile", "netlify.toml", "web-dev-server.haxcms.config.cjs", "create-cli.recipe", "AGENTS.md", "README.md", "CNAME", "ghpages.html"]);
+// what HAX keeps in the site's folder for its own server, its tools or
+// other hosts, none of it for readers: the git and hosting-service ignore
+// files, the npm files, the SCORM package description (imsmanifest.xml and
+// its schemas, for HAX's export)
+const SKIP_TOP = new Set([
+  ".git", ".github", "node_modules", "scripts", "dist", "build",
+  "config.php", "index.php", "Dockerfile", "netlify.toml", "web-dev-server.haxcms.config.cjs", "create-cli.recipe",
+  "AGENTS.md", "README.md", "CNAME", "ghpages.html",
+  ".gitignore", ".dddignore", ".npmignore", ".netlifyignore", ".surgeignore", ".vercelignore",
+  "package.json", "package-lock.json",
+  "imsmanifest.xml", "adlcp_rootv1p2.xsd", "ims_xml.xsd", "imscp_rootv1p1p2.xsd", "imsmd_rootv1p2p1.xsd",
+]);
+// in theme/, HAX's starter template and the editor's style guide stay home
+const SKIP_THEME = new Set(["theme.html", "style-guide.html"]);
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });
 cpSync(SITE_DIR, OUT, {
@@ -88,6 +101,7 @@ cpSync(SITE_DIR, OUT, {
     if (parts.includes("node_modules") || parts.includes(".DS_Store") || /^\.env/.test(parts.at(-1))) return false;
     // the theme: only its build ships
     if (parts[0] === "custom" && parts.length > 1 && parts[1] !== "build") return false;
+    if (parts[0] === "theme" && SKIP_THEME.has(parts[1])) return false;
     return !lstatSync(src).isSymbolicLink();
   },
 });
@@ -333,6 +347,7 @@ const template = withBase(readFileSync(path.join(SITE_DIR, "index.html"), "utf8"
 const home = licenseLink(items.find((i) => i.id !== undefined));
 writeFileSync(path.join(OUT, "index.html"), home.length ? template.replace(/<\/head>/, `${home.join("\n")}\n</head>`) : template);
 let pages = 0;
+const written = new Map(); // slug -> item, for the pages given a file
 for (const item of items) {
   if (!item.slug || item.metadata?.published === false) continue;
   if (["oer:system", "oer:heading"].includes(item.metadata?.pageType)) continue;
@@ -351,7 +366,43 @@ for (const item of items) {
   const dir = path.join(OUT, item.slug);
   mkdirSync(dir, { recursive: true });
   writeFileSync(path.join(dir, "index.html"), html);
+  written.set(item.slug, item);
   pages++;
+}
+
+// a page's old addresses (metadata.oerFormerSlugs, which
+// nu-hax/scripts/tidy-addresses.mjs keeps when it moves pages) send readers
+// on to where it is now: static hosts can't answer with a redirect, so each
+// gets a small page that does it at once, keeping any #part of the link.
+// An old address another page now uses is left to that page.
+let redirects = 0;
+for (const item of written.values()) {
+  for (const from of item.metadata?.oerFormerSlugs || []) {
+    if (!from || written.has(from) || from.split("/").includes("..")) continue;
+    const href = DOMAIN !== "/" ? abs(item.slug) : `${BASE}${item.slug}`;
+    const dir = path.join(OUT, from);
+    if (existsSync(path.join(dir, "index.html"))) continue;
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(
+      path.join(dir, "index.html"),
+      `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>${esc(item.title)} has moved | ${esc(SITE_TITLE)}</title>
+  <link rel="canonical" href="${esc(href)}" />
+  <meta name="robots" content="noindex" />
+  <meta http-equiv="refresh" content="0; url=${esc(href)}" />
+  <script>location.replace(${JSON.stringify(href).replace(/</g, "\\u003c")} + location.search + location.hash)</script>
+</head>
+<body>
+  <p>This page has moved to <a href="${esc(href)}">${esc(item.title)}</a>.</p>
+</body>
+</html>
+`,
+    );
+    redirects++;
+  }
 }
 
 const size = (dir) => readdirSync(dir).reduce((s, f) => {
@@ -359,5 +410,5 @@ const size = (dir) => readdirSync(dir).reduce((s, f) => {
   const st = lstatSync(p);
   return s + (st.isDirectory() ? size(p) : st.size);
 }, 0);
-console.log(`built ${OUT}: ${items.length} items (${drafts.length} drafts left out, draft blocks out of ${cleaned.size}), ${pages} page files, ${(size(OUT) / 1048576).toFixed(0)} MB${DOMAIN !== "/" ? `, links for ${DOMAIN}` : " (relative links: pass --domain for absolute ones)"}`);
+console.log(`built ${OUT}: ${items.length} items (${drafts.length} drafts left out, draft blocks out of ${cleaned.size}), ${pages} page files, ${redirects} old addresses redirected, ${(size(OUT) / 1048576).toFixed(0)} MB${DOMAIN !== "/" ? `, links for ${DOMAIN}` : " (relative links: pass --domain for absolute ones)"}`);
 if (!existsSync(path.join(OUT, "404.html"))) console.log("note: no 404.html in the site");
