@@ -128,9 +128,16 @@ if (existsSync(llms)) writeFileSync(llms, readFileSync(llms, "utf8").split("\n")
 // HAX writes these with the address it was served from (hax serve's
 // localhost): the published address instead, or relative ones
 const LOCAL = /https?:\/\/localhost(?::\d+)?\/learning-materials(?:\/|(?=["<\s]))/g;
+// or with the site's own address (Settings → Domain) when this copy is
+// published somewhere else (oer.dmd.psu.edu)
+const SITE_DOMAIN = (site.metadata?.site?.domain || "").replace(/\/?$/, "/");
+const OWN = SITE_DOMAIN !== "/" && SITE_DOMAIN !== DOMAIN ? new RegExp(SITE_DOMAIN.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/^https?/, "https?"), "g") : null;
 for (const f of ["sitemap.xml", "sitemap-index.xml", "rss.xml", "atom.xml", "llms.txt", "robots.txt"]) {
   const file = path.join(OUT, f);
-  if (existsSync(file)) writeFileSync(file, readFileSync(file, "utf8").replace(LOCAL, DOMAIN !== "/" ? DOMAIN : ""));
+  if (!existsSync(file)) continue;
+  let text = readFileSync(file, "utf8").replace(LOCAL, DOMAIN !== "/" ? DOMAIN : "");
+  if (OWN) text = text.replace(OWN, DOMAIN !== "/" ? DOMAIN : "");
+  writeFileSync(file, text);
 }
 
 // draft blocks: innermost first, so nested ones come out whole

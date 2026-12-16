@@ -2,7 +2,7 @@
  * `oer-welcome` — the welcome for signed-in authors, in place of HAX's
  * (Merlin opening by itself with a list of commands): where to start, as
  * cards that each say where that action lives, and a six-stop tour of how
- * the site fits together, drawn with the overview page's schematics.
+ * the site fits together, drawn with About this CMS's schematics.
  *
  *   welcome().show()                // the start
  *   welcome().show({ stop: 0 })     // the tour, at a stop
@@ -32,7 +32,16 @@ const go = (slug) => {
   globalThis.dispatchEvent(new PopStateEvent("popstate"));
 };
 
-// the tour: one stop per idea, each with the overview page's drawing of it
+// About this CMS: the tour of the editing site's features, for authors (a
+// draft, so the published copy leaves it out); the account menu opens it
+export const CMS_ABOUT_ID = "item-7cab202c-92ec-4555-a7a8-d6a1474198d7";
+export const cmsAbout = () => items().find((i) => i.id === CMS_ABOUT_ID);
+export const openCmsAbout = () => {
+  const page = cmsAbout();
+  if (page) go(page.slug);
+};
+
+// the tour: one stop per idea, each with About this CMS's drawing of it
 const STOPS = [
   {
     title: "Getting around",
@@ -154,7 +163,7 @@ class OerWelcome extends LitElement {
 
   _renderStart() {
     const site = store.manifest?.title || "the site";
-    const overview = topPage("D.Arts OER Overview");
+    const about = cmsAbout();
     return html`
       <header>
         <div>
@@ -192,7 +201,7 @@ class OerWelcome extends LitElement {
       <footer>
         <span class="note">You can open this again from your account menu.</span>
         <span class="spacer"></span>
-        ${overview ? html`<a class="btn outline" href="${overview.slug}" @click="${(e) => (e.preventDefault(), this._then(() => go(overview.slug)))}">Read the overview</a>` : ""}
+        ${about ? html`<a class="btn outline" href="${about.slug}" @click="${(e) => (e.preventDefault(), this._then(() => go(about.slug)))}">About this CMS</a>` : ""}
         <button class="btn primary" @click="${this.close}">Get started</button>
       </footer>
     `;

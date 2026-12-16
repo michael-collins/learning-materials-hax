@@ -10,10 +10,10 @@
     <generator>HAXcms</generator>
     <atom:link href="https://michaelcollins.xyz/learning-materials-hax/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>D.Arts OER Overview</title>
-      <link>https://michaelcollins.xyz/learning-materials-hax/d-arts-oer-overview</link>
-      <description>This site runs on HAXcms with a custom theme that brings the features of the learning-materials-decapcms platform to HAX: content types with fields, pathways, versions, books, embedding and open licensing, plus an editor redesigned in the shadcn/ui style. This page explains what is new and where to find it. Most actions live in three places: the sidebar (Navigation and Site tabs, with the light and dark switch at the bottom), the page menu (the ⌄ beside a page title) and the top bar (search, ...</description>
-      <guid>https://michaelcollins.xyz/learning-materials-hax/d-arts-oer-overview</guid>
+      <title>About</title>
+      <link>https://michaelcollins.xyz/learning-materials-hax/about</link>
+      <description>Open educational resources for the digital arts courses of the Penn State School of Visual Arts: what is here, how to find, use and embed it, versions, licences and how to get in touch.</description>
+      <guid>https://michaelcollins.xyz/learning-materials-hax/about</guid>
       <pubDate>Wed, 30 Sep 2026 20:52:42 GMT</pubDate>
     </item>
     <item>

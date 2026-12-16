@@ -15,7 +15,7 @@
             "name": "learning-materials",
             "domain": "https://michaelcollins.xyz/learning-materials-hax/",
             "created": 1790801562,
-            "updated": 1796322084,
+            "updated": 1797395987,
             "version": "26.8.0"
         },
         "theme": {
@@ -38,18 +38,41 @@
     },
     "items": [
         {
+            "id": "item-5d2c7e1a-0b4f-4c8e-9a61-3f7b2e8d4a10",
+            "indent": 0,
+            "location": "pages/item-5d2c7e1a-0b4f-4c8e-9a61-3f7b2e8d4a10/index.html",
+            "slug": "about",
+            "order": 0,
+            "parent": null,
+            "title": "About",
+            "description": "Open educational resources for the digital arts courses of the Penn State School of Visual Arts: what is here, how to find, use and embed it, versions, licences and how to get in touch.",
+            "metadata": {
+                "created": 1797395987,
+                "updated": 1797395987,
+                "published": true,
+                "locked": false,
+                "status": "",
+                "pageType": "",
+                "overridePathauto": false,
+                "hideInMenu": false,
+                "readtime": 6,
+                "videos": [],
+                "images": []
+            }
+        },
+        {
             "id": "item-7cab202c-92ec-4555-a7a8-d6a1474198d7",
             "indent": 0,
             "location": "pages/item-7cab202c-92ec-4555-a7a8-d6a1474198d7/index.html",
-            "slug": "d-arts-oer-overview",
-            "order": 0,
+            "slug": "about-this-cms",
+            "order": 29,
             "parent": null,
-            "title": "D.Arts OER Overview",
-            "description": "This site runs on HAXcms with a custom theme that brings the features of the learning-materials-decapcms platform to HAX: content types with fields, pathways, versions, books, embedding and open licen",
+            "title": "About this CMS",
+            "description": "For authors: how the editing site works and where things are. Readers never see this page.",
             "metadata": {
                 "created": 1790801562,
-                "updated": 1791488698,
-                "published": true,
+                "updated": 1797395987,
+                "published": false,
                 "locked": false,
                 "status": "",
                 "pageType": "",
@@ -63,7 +86,7 @@
                 ],
                 "oerSaveTiming": "",
                 "overridePathauto": false,
-                "hideInMenu": false,
+                "hideInMenu": true,
                 "readtime": 16,
                 "videos": [],
                 "images": []
