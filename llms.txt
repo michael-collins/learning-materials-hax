@@ -13,7 +13,7 @@ Managed files (feeds, search indexes, manifests, and this `llms.txt`) are genera
 - [AGENTS.md](https://michaelcollins.xyz/learning-materials-hax/AGENTS.md): Instructions for AI agents working on this site's files.
 
 ## Pages
-- [D.Arts OER Overview](https://michaelcollins.xyz/learning-materials-hax/pages/item-7cab202c-92ec-4555-a7a8-d6a1474198d7/index.md): This site runs on HAXcms with a custom theme that brings the features of the learning-materials-decapcms platform to HAX: content types with fields, pathways, versions, books, embedding and open licensing, plus an editor redesigned in the…
+- [About](https://michaelcollins.xyz/learning-materials-hax/pages/item-5d2c7e1a-0b4f-4c8e-9a61-3f7b2e8d4a10/index.md): Open educational resources for the digital arts courses of the Penn State School of Visual Arts: what is here, how to find, use and embed it, versions, licenses and how to get in touch.
 - [Animation Principles](https://michaelcollins.xyz/learning-materials-hax/pages/item-1903f5ba-d051-49cf-9836-073992c93548/index.md): Learn the twelve principles of animation and how to apply them to create believable movement in 3D animation.
 - [Animating a bouncing ball](https://michaelcollins.xyz/learning-materials-hax/pages/item-21d4a4b1-6588-4417-a049-a7a1a9d69626/index.md): In this exercise, level 1 students will practice keyframe animation to animate a bouncing ball Learning Objectives ------------------- Practice keyframe animation of translation, rotation, and scale properties.
 - [Introduction to Modeling](https://michaelcollins.xyz/learning-materials-hax/pages/item-1cf78d9c-eb3c-4ba7-bef8-086cc6de1866/index.md): Presentation ------------ Topics Covered -------------- 1. Presentation: 2.
