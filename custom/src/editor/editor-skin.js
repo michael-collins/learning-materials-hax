@@ -7,6 +7,7 @@
  * prefers-reduced-motion.
  */
 import { css, unsafeCSS } from "../lit.js";
+import { LUCIDE_ICONS } from "./lucide-icons.generated.js";
 
 const noMotion = css`
   *,
@@ -140,6 +141,47 @@ const focusRing = css`
   outline-offset: 2px;
 `;
 
+// HAX's admin colours (--hax-ui-*), which each part of the command dialog
+// sets again for itself, pointed at our tokens. Each part also takes its
+// colour scheme from --hax-ui-color-scheme, which HAX writes as "dark" into
+// the dialog's style attribute: they follow the site's light or dark mode
+// instead (important here outranks the attribute)
+const DAEMON_COLOURS = css`
+  :host {
+    color-scheme: inherit !important;
+      --hax-ui-surface: var(--popover);
+      --hax-ui-sunken: var(--popover);
+      --hax-ui-text: var(--popover-foreground);
+      --hax-ui-text-muted: var(--muted-foreground);
+      --hax-ui-line: var(--border);
+      --hax-ui-line-strong: var(--input-border);
+      --hax-ui-line-float: var(--border);
+      --hax-ui-hover: var(--accent);
+      --hax-ui-control-hover: var(--accent);
+      --hax-ui-selected: var(--accent);
+      --hax-ui-pressed: var(--accent);
+      --hax-ui-primary: var(--primary);
+      --hax-ui-primary-hover: color-mix(in oklab, var(--primary) 90%, var(--foreground));
+      --hax-ui-on-primary: var(--primary-foreground);
+      --hax-ui-accent: var(--primary);
+      --hax-ui-accent-strong: var(--primary);
+      --hax-ui-accent-soft: var(--muted);
+      --hax-ui-accent-text: var(--foreground);
+      --hax-ui-on-accent: var(--primary-foreground);
+      --hax-ui-focus: var(--ring);
+      --hax-ui-titlebar: var(--popover);
+      --hax-ui-on-titlebar: var(--popover-foreground);
+      --hax-ui-font-family: var(--font-sans);
+      --hax-ui-admin-font-family: var(--font-sans);
+      --hax-ui-admin-font-size: 0.875rem;
+      --hax-ui-admin-font-size-xs: 0.75rem;
+      --hax-ui-radius: var(--radius-sm);
+      --hax-ui-radius-lg: var(--radius-lg);
+      --hax-ui-shadow-popover: 0 0 0 1px var(--border), 0 16px 40px rgb(0 0 0 / 0.18);
+    color: var(--popover-foreground);
+  }
+`;
+
 export const editorSkin = {
   [EDITOR_TAGS]: noMotion,
 
@@ -245,11 +287,15 @@ export const editorSkin = {
       color: var(--muted-foreground) !important;
       font-style: normal !important;
     }
-    /* Merlin's filter field sits bare in the Command header */
-    :host([part="filter"][role="combobox"]) {
+    /* Merlin's filter field sits bare in the Command header (26.12's has
+       no role on it: #inputfilter) */
+    :host([part="filter"][role="combobox"]),
+    :host(#inputfilter) {
       background: transparent !important;
       padding: 0 !important;
+      margin: 0 !important;
     }
+    :host(#inputfilter) input.field:not([type="checkbox"]),
     :host([part="filter"][role="combobox"])
       input.field.box-input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not(
         [type="color"]
@@ -260,7 +306,8 @@ export const editorSkin = {
       padding-left: 0 !important;
       height: 2.75rem !important;
     }
-    :host([part="filter"][role="combobox"]) input.field:focus-visible {
+    :host([part="filter"][role="combobox"]) input.field:focus-visible,
+    :host(#inputfilter) input.field:focus-visible {
       outline: none !important;
     }
     simple-icon-lite,
@@ -2352,181 +2399,310 @@ export const editorSkin = {
     }
   `,
 
-  /* ---------- Merlin: shadcn Command dialog ---------- */
+  /* ---------- Merlin: shadcn Command dialog ----------
+     HAX 26.12's super-daemon: a title bar with Merlin, an 880px window
+     with a details pane (description and Run), a bordered search field,
+     a footer of key hints. It's drawn in HAX's admin colours
+     (--hax-ui-*, which made it dark on a light page): here those point
+     at our tokens, and it's shadcn's Command dialog: the search row, the
+     list, the hints. Command search (Mod+Shift+K) and the rail's Symbol…
+     and Emoji… (HAX's insert-symbol and insert-emoji programs) use it. */
   "super-daemon": css`
+    ${DAEMON_COLOURS}
     web-dialog {
       --dialog-border-radius: var(--radius-lg);
-      --dialog-padding: 0;
-      --dialog-max-width: 40rem;
-      --dialog-width: min(40rem, calc(100vw - 2rem));
-      --dialog-background: var(--popover);
-      --dialog-color: var(--popover-foreground);
       --dialog-backdrop-bg: rgb(0 0 0 / 0.5);
-      --dialog-box-shadow: 0 16px 40px rgb(0 0 0 / 0.18);
-    }
-    web-dialog {
-      --dialog-box-shadow: 0 0 0 1px var(--border), 0 16px 40px rgb(0 0 0 / 0.18);
-      --dialog-bg: var(--popover);
-      --dialog-color: var(--popover-foreground);
       --dialog-animation-duration: 0s;
+      color: var(--popover-foreground);
+    }
+    web-dialog::part(dialog) {
+      --dialog-width: min(40rem, calc(100vw - 2rem));
+      --dialog-height: min(30rem, calc(100dvh - 4rem));
+      color: var(--popover-foreground);
+      background-color: var(--popover);
+      box-shadow: 0 0 0 1px var(--border), 0 16px 40px rgb(0 0 0 / 0.18);
+      color-scheme: inherit;
     }
     web-dialog[open] {
       background: rgb(0 0 0 / 0.5) !important;
     }
-    /* shadcn Dialog close: small ghost X in the corner */
-    #cancel {
+    @media screen and (max-width: 768px) {
+      web-dialog::part(dialog) {
+        --dialog-width: 100vw;
+        --dialog-height: 100dvh;
+        --dialog-border-radius: 0;
+      }
+    }
+    /* the title bar is only its close button, in the search row's corner
+       (the dialog keeps its name for screen readers: aria-label) */
+    .titlebar {
       position: absolute !important;
-      top: 0.625rem !important;
-      right: 0.625rem !important;
+      top: 0.5rem;
+      right: 0.5rem;
       z-index: 2;
-      width: 1.75rem !important;
-      height: 1.75rem !important;
+      min-height: 0 !important;
+      height: auto !important;
       padding: 0 !important;
+      background: transparent !important;
+      border: 0 !important;
+    }
+    .titlebar > svg,
+    .titlebar h2,
+    .titlebar .keys {
+      display: none !important;
+    }
+    /* shadcn Dialog close: small ghost X */
+    #cancel {
+      display: inline-grid !important;
+      place-items: center;
+      margin: 0 !important;
+      width: 2rem !important;
+      height: 2rem !important;
+      padding: 0 !important;
+      border: 0 !important;
       border-radius: var(--radius-sm) !important;
       background: transparent !important;
       color: var(--muted-foreground) !important;
-      opacity: 0.8;
+      cursor: pointer;
       --simple-icon-height: 1rem;
       --simple-icon-width: 1rem;
       --simple-icon-color: var(--muted-foreground);
-      --simple-icon-button-border-radius: var(--radius-sm);
     }
     #cancel:hover {
-      opacity: 1;
       background: var(--accent) !important;
+      color: var(--foreground) !important;
+    }
+    #cancel:focus-visible {
+      outline: 2px solid var(--ring) !important;
+      outline-offset: 2px;
     }
   `,
   "super-daemon-ui": css`
+    ${DAEMON_COLOURS}
     :host {
       font-family: var(--font-sans) !important;
+      font-size: 0.875rem;
       color: var(--popover-foreground) !important;
       background: var(--popover) !important;
-      border-radius: var(--radius-lg);
     }
-    super-daemon-search {
-      border-bottom: 1px solid var(--border) !important;
-      padding-right: 2.75rem !important;
+    /* the search row: no box of its own, a rule under it (HAX's
+       super-daemon-search.merlin rule takes away the search's own border,
+       so the rule is the list's) */
+    super-daemon-search,
+    :host([mini]) super-daemon-search {
+      margin: 0 !important;
+      padding: 0 3rem 0 0.75rem !important;
     }
-    super-daemon-row,
-    super-daemon-row:nth-child(even),
-    super-daemon-row:nth-child(odd) {
-      background: transparent !important;
+    .body,
+    :host([mini]) .body {
+      border-top: 1px solid var(--border) !important;
+    }
+    /* the details pane repeats the row (its name, where it is in HAX) and
+       its Run button what Enter and a click do */
+    .details {
+      display: none !important;
     }
     .results {
-      padding: 0.25rem !important;
+      padding: 0.25rem 0 !important;
     }
-    .no-results,
+    .no-results {
+      margin: 2rem 1rem !important;
+      font-weight: 400 !important;
+      color: var(--muted-foreground);
+    }
     .loading {
-      padding: 1.5rem !important;
       text-align: center;
       font-size: 0.875rem !important;
-      font-style: normal !important;
       color: var(--muted-foreground) !important;
+    }
+    .footer,
+    :host([mini]) .footer {
+      min-height: 2.25rem;
+      gap: 1rem;
+      padding: 0 0.75rem;
+      font-size: 0.75rem;
+      color: var(--muted-foreground);
+      background: transparent !important;
+      border-top: 1px solid var(--border);
+    }
+    /* shadcn Kbd */
+    kbd,
+    .hax-ui-kbd {
+      display: inline-grid;
+      place-items: center;
+      min-width: 1.25rem;
+      height: 1.25rem;
+      padding: 0 0.25rem;
+      box-sizing: border-box;
+      font-family: var(--font-sans);
+      font-size: 0.75rem;
+      font-weight: 500;
+      line-height: 1;
+      color: var(--muted-foreground);
+      background: var(--muted);
+      border: 0;
+      border-radius: var(--radius-sm);
+      box-shadow: none;
     }
     .results-stats,
     .mini-results-counter {
-      font-family: var(--font-sans) !important;
       font-size: 0.75rem !important;
       color: var(--muted-foreground) !important;
-      background: transparent !important;
-      border-top: 1px solid var(--border) !important;
-      padding: 0.375rem 0.75rem !important;
     }
   `,
   "super-daemon-search": css`
+    ${DAEMON_COLOURS}
     :host {
-      display: flex !important;
-      align-items: center !important;
-      gap: 0.5rem !important;
-      padding: 0 0.75rem !important;
+      font-family: var(--font-sans) !important;
+    }
+    .field,
+    :host([mini]) .field {
+      width: 100% !important;
       height: 3rem !important;
-      --simple-icon-height: 1rem !important;
-      --simple-icon-width: 1rem !important;
-      background: transparent !important;
+      gap: 0.5rem !important;
+      padding: 0 !important;
       border: 0 !important;
       border-radius: 0 !important;
-      font-family: var(--font-sans) !important;
-      --simple-icon-height: 1rem;
-      --simple-icon-width: 1rem;
-      --simple-icon-color: var(--muted-foreground);
+      background: transparent !important;
+      box-shadow: none !important;
+    }
+    .field:hover,
+    .field:focus-within {
+      border: 0 !important;
+      box-shadow: none !important;
+    }
+    /* shadcn's search icon in place of Merlin */
+    .field > svg,
+    .merlin-traveler {
+      display: none !important;
+    }
+    .field::before {
+      content: "";
+      flex: none;
+      width: 1rem;
+      height: 1rem;
+      background: var(--muted-foreground);
+      mask: url("${unsafeCSS(LUCIDE_ICONS["icons:search"] || "")}") center / contain no-repeat;
     }
     simple-fields-field {
-      flex: 1;
-      margin: 0 !important;
-      padding: 0 !important;
-      background: transparent !important;
-      --simple-fields-font-size: 0.875rem;
+      --simple-fields-color: var(--popover-foreground);
+      --simple-fields-placeholder-color: var(--muted-foreground);
+      --simple-fields-placeholder-focus-color: var(--muted-foreground);
     }
-    .program {
+    simple-fields-field::part(option-input) {
+      font-size: 0.875rem !important;
+      height: 2.5rem !important;
+      padding: 0 !important;
+      color: var(--popover-foreground) !important;
+      background: transparent !important;
+      border: 0 !important;
+      box-shadow: none !important;
+      outline: none !important;
+    }
+    /* what the search is for ("Insert symbol"): a muted badge */
+    .program,
+    :host([mini]) .program {
+      height: 1.375rem !important;
+      padding: 0 0.5rem !important;
       font-size: 0.75rem !important;
       font-weight: 500 !important;
-      padding: 0.125rem 0.5rem !important;
-      border-radius: var(--radius-sm) !important;
-      background: var(--muted) !important;
       color: var(--foreground) !important;
+      background: var(--muted) !important;
+      border-radius: var(--radius-sm) !important;
+    }
+    .shortcut {
+      font-size: 0.75rem !important;
+      font-weight: 500 !important;
+      border: 0 !important;
+      background: var(--muted) !important;
+      color: var(--muted-foreground) !important;
     }
     .voice {
       display: none !important;
     }
   `,
   "super-daemon-row": css`
+    ${DAEMON_COLOURS}
     :host {
-      display: block;
+      margin: 0 0.25rem !important;
       font-family: var(--font-sans) !important;
-      --simple-icon-height: 1rem;
-      --simple-icon-width: 1rem;
-      --simple-icon-color: var(--muted-foreground);
+      font-size: 0.875rem !important;
+      --super-daemon-row-icon: 1rem;
     }
-    button {
-      display: flex !important;
-      align-items: center !important;
+    .row,
+    :host([mini]) .row {
       gap: 0.75rem !important;
-      width: 100% !important;
-      min-height: 2.25rem !important;
-      padding: 0.375rem 0.75rem !important;
-      border: 0 !important;
+      min-height: 2.5rem !important;
+      padding: 0.25rem 0.5rem !important;
       border-radius: var(--radius-sm) !important;
-      background: transparent !important;
-      color: var(--popover-foreground) !important;
-      text-align: start !important;
-      cursor: pointer;
+      transition: none !important;
     }
-    :host([active]) button,
-    :host([aria-selected="true"]) button,
-    button:hover,
-    button:focus-visible {
+    :host([hovered]:not([active])) .row {
+      background: color-mix(in oklab, var(--accent) 50%, transparent) !important;
+    }
+    :host([active]) .row {
       background: var(--accent) !important;
       color: var(--accent-foreground) !important;
-      outline: none !important;
+      box-shadow: none !important;
     }
-    .result-icon,
-    .result-image {
-      flex: none;
-      width: 1rem !important;
-      height: 1rem !important;
-      --simple-icon-height: 1rem !important;
-      --simple-icon-width: 1rem !important;
+    :host(:focus-visible) .row {
+      outline: 2px solid var(--ring) !important;
+      outline-offset: -2px !important;
     }
-    .label-wrap {
-      flex: 1;
-      min-width: 0;
+    /* a symbol or an emoji in a tile, big enough to tell apart; an icon
+       on its own */
+    .tile {
+      width: 2rem !important;
+      height: 2rem !important;
+      border-radius: var(--radius-sm) !important;
+      color: var(--foreground) !important;
+      background: var(--muted) !important;
     }
-    .action {
+    :host([active]) .tile {
+      color: var(--foreground) !important;
+      background: var(--background) !important;
+    }
+    .result-textCharacter {
+      font-size: 1.125rem !important;
+    }
+    .label-wrap .action,
+    :host([active]) .label-wrap .action {
       font-size: 0.875rem !important;
       font-weight: 400 !important;
       line-height: 1.25rem !important;
     }
-    .path {
+    .label-wrap .path {
       font-size: 0.75rem !important;
-      font-style: normal !important;
       color: var(--muted-foreground) !important;
-      line-height: 1rem !important;
+    }
+    /* where a symbol or emoji is in HAX ("HAX › text › symbol › ¡") says
+       nothing the tile doesn't */
+    :host([text-character]:not([text-character=""])) .path {
+      display: none !important;
+    }
+    .group-label {
+      font-size: 0.75rem !important;
+      font-weight: 500 !important;
+      letter-spacing: 0 !important;
+      text-transform: none !important;
+      color: var(--muted-foreground) !important;
+      padding: 0.5rem 0.5rem 0.25rem !important;
+    }
+    .group-label::after {
+      display: none !important;
+    }
+    .shortcut {
+      font-size: 0.75rem !important;
+      font-weight: 500 !important;
+      border: 0 !important;
+      background: var(--muted) !important;
+      color: var(--muted-foreground) !important;
+    }
+    .enter-icon {
+      color: var(--muted-foreground) !important;
     }
     .tags {
       display: none !important;
-    }
-    .more {
-      flex: none;
     }
   `,
 
