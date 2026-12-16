@@ -69,7 +69,7 @@ export class OerCredit extends LitElement {
         : html`<span class="license">${this.license}</span>`
       : "";
     if (!this.title && !this.creator && !this.license) {
-      return html`<p class="empty">Credit: add the title, creator and licence in the block settings.</p>`;
+      return html`<p class="empty">Credit: add the title, creator and license in the block settings.</p>`;
     }
     const parts = [];
     if (this.title) parts.push(html`“${link(this.title, this.source)}”`);
@@ -85,7 +85,7 @@ export class OerCredit extends LitElement {
       canEditSource: true,
       gizmo: {
         title: "Credit",
-        description: "Attribution for third-party material placed above it: title, creator, source and licence.",
+        description: "Attribution for third-party material placed above it: title, creator, source and license.",
         icon: "icons:copyright",
         color: "blue",
         tags: ["Text", "credit", "attribution", "license", "creative commons", "copyright", "source"],

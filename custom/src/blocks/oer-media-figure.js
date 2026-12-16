@@ -39,7 +39,7 @@ export class OerMediaFigure extends LitElement {
       { property: "caption", title: "Caption", inputMethod: "textarea" },
       { property: "credit", title: "Credit", description: "Who made it, shown after the caption.", inputMethod: "textfield" },
       { property: "creditUrl", title: "Credit link", description: "Link to the original source.", inputMethod: "textfield", validationType: "url" },
-      { property: "license", title: "License", description: "The media's own licence, if it differs from the page's. Listed in the page footer's credits.", inputMethod: "select", options: LICENSE_OPTIONS },
+      { property: "license", title: "License", description: "The media's own license, if it differs from the page's. Listed in the page footer's credits.", inputMethod: "select", options: LICENSE_OPTIONS },
       { property: "size", title: "Size", inputMethod: "select", options: SIZES },
     ];
   }
