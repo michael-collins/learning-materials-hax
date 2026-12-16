@@ -16,7 +16,7 @@
 //    so the files come from an installed @haxtheweb/haxcms-nodejs (its
 //    dist/public/build), the version the theme was made for, not HAX's CDN,
 //    which serves whatever HAX releases next. --hax-build points at that
-//    folder (the publish workflow downloads 26.8.1's).
+//    folder (the publish workflows download 26.12.0's).
 // 4. Each published page gets <slug>/index.html with its title,
 //    description, canonical link, citation tags and its own licence link
 //    (in place of the site-wide one HAX writes) in real HTML (crawlers
@@ -27,6 +27,8 @@ import path from "node:path";
 import { createRequire } from "node:module";
 // the licence list and deed addresses the theme uses (a file with no imports)
 import { ccLicense } from "../custom/src/types/licenses.js";
+// the theme's page-level styles (it adds them itself once its code runs)
+import { CSS as PAGE_STYLES } from "../custom/src/page-styles.js";
 
 const SITE_DIR = path.resolve(new URL("..", import.meta.url).pathname);
 const args = process.argv.slice(2);
@@ -321,7 +323,11 @@ const BASE = DOMAIN !== "/" ? new URL(DOMAIN).pathname.replace(/\/?$/, "/") : "/
 // frame (custom/src/theme-choice.js decides the same, later; on the
 // editing server there's no way in before it)
 const SCHEME = `<script>try{var c=localStorage.getItem("oer-theme");document.documentElement.dataset.oerScheme=(c?c==="dark":matchMedia("(prefers-color-scheme: dark)").matches||JSON.parse(localStorage.getItem("app-hax-darkMode"))===true)?"dark":"light"}catch(e){}</script>`;
-const withBase = (html) => html.replace(/<head>/, `<head>\n  <base href="${esc(BASE)}" />\n  ${SCHEME}`);
+// and the theme's page-level styles, after HAX's loading-screen styles, so
+// the loading screen is ours from the first frame too (HAX 26.12 loads
+// nothing from theme/, so they come with the theme's code, later)
+const withStyles = (html) => html.replace(/(<style id="loadingstyles">[\s\S]*?<\/style>)/, (m) => `${m}\n  <style id="oer-page-styles">${PAGE_STYLES}</style>`);
+const withBase = (html) => withStyles(html.replace(/<head>/, `<head>\n  <base href="${esc(BASE)}" />\n  ${SCHEME}`));
 const template = withBase(readFileSync(path.join(SITE_DIR, "index.html"), "utf8")).replace(LICENSE_LINK, "");
 // the site's address opens its first page (HAX's home): that page's licence
 const home = licenseLink(items.find((i) => i.id !== undefined));

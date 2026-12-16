@@ -1201,6 +1201,66 @@ export const editorSkin = {
       border-color: var(--border) !important;
       color: var(--foreground) !important;
     }
+
+    /* HAX 26.12 draws the strip as a band (page-break/lib/page-break-band.js):
+       a dashed "PAGE DETAILS · click to edit" frame, the page's title again,
+       chips for status, lock, tags and address, and a first-time tip
+       (.pd-callout) over the content. Ours is the same compact button as
+       before, "Page details"; the page's details are in the dialog it opens
+       (page-break-details.js), and the tip isn't shown (also marked seen,
+       editor/index.js) */
+    .pd-frame,
+    .pd-legend,
+    .pd-callout,
+    .pb-rule,
+    .pb-title,
+    .pb-meta,
+    .pb-key {
+      display: none !important;
+    }
+    :host([data-hax-ray]) .pb-row {
+      display: flex !important;
+    }
+    .pb {
+      flex: 0 0 auto !important;
+      display: inline-flex !important;
+      align-items: center !important;
+      gap: 0.5rem !important;
+      height: 2rem !important;
+      min-height: 0 !important;
+      font-family: var(--font-sans) !important;
+      font-size: 0.8125rem !important;
+      font-weight: 500 !important;
+      color: var(--muted-foreground) !important;
+      background: var(--background) !important;
+      border: 1px solid var(--input-border) !important;
+      border-radius: var(--radius-md) !important;
+      box-shadow: 0 1px 2px rgb(0 0 0 / 0.05) !important;
+      padding: 0 0.625rem !important;
+    }
+    .pb::before {
+      content: "";
+      width: 1rem;
+      height: 1rem;
+      flex: none;
+      background: currentColor;
+      /* lucide "sliders-horizontal", as the page menu's Page details */
+      mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cline x1='21' x2='14' y1='4' y2='4'/%3E%3Cline x1='10' x2='3' y1='4' y2='4'/%3E%3Cline x1='21' x2='12' y1='12' y2='12'/%3E%3Cline x1='8' x2='3' y1='12' y2='12'/%3E%3Cline x1='21' x2='16' y1='20' y2='20'/%3E%3Cline x1='12' x2='3' y1='20' y2='20'/%3E%3Cline x1='14' x2='14' y1='2' y2='6'/%3E%3Cline x1='8' x2='8' y1='10' y2='14'/%3E%3Cline x1='16' x2='16' y1='18' y2='22'/%3E%3C/svg%3E") center / contain no-repeat;
+    }
+    .pb::after {
+      content: "Page details";
+    }
+    .pb:hover {
+      background: var(--accent) !important;
+    }
+    .pb:focus-visible {
+      outline: 2px solid var(--ring) !important;
+      outline-offset: 2px !important;
+    }
+    :host([data-hax-active]) .pb {
+      border-color: var(--primary) !important;
+      color: var(--foreground) !important;
+    }
   `,
 
   /* page outline panel: a layers list, full-width rows, clear current row */

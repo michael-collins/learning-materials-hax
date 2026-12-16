@@ -778,6 +778,14 @@ class OerBlockRail extends LitElement {
   _openGrid(spec, el) {
     const inner = el.shadowRoot?.querySelector("simple-symbol-picker, simple-emoji-picker, simple-picker");
     const options = (inner?.options || []).flat().filter((o) => o && o.value);
+    // HAX 26.12's symbol and emoji buttons have no grid of their own: they
+    // open HAX's search for one (rich-text-editor-emoji-picker.js
+    // _handleClick, an inline super-daemon program), at the selection
+    if (!inner && typeof el._handleClick === "function") {
+      this._close();
+      el._handleClick(new Event("click"));
+      return;
+    }
     this._grid = { label: spec.label.replace("…", ""), filter: spec.filter, options, el };
     this.updateComplete.then(() => this.shadowRoot.querySelector(".grid input, .grid button")?.focus());
   }

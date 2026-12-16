@@ -13,5 +13,8 @@
     "ghpages:build": "rm -f index.html && mv ghpages.html index.html && rm -f assets/babel* && rm -f build && rm -f wc-registry.json",
     "serve": "npx @haxtheweb/haxcms-nodejs",
     "dev": "NODE_ENV=development npm run serve"
+  },
+  "devDependencies": {
+    "@haxtheweb/haxcms-nodejs": "26.12.0"
   }
 }

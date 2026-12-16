@@ -119,7 +119,7 @@ export function drawFigure(host, figure, s) {
 
 /**
  * Dissolve the loading screen: the figure and its words fade, then the
- * screen (styles: theme/theme.css, keyed on .oer-dissolve). done() once
+ * screen (styles: page-styles.js, keyed on .oer-dissolve). done() once
  * it's gone.
  */
 export function dissolve(screen, s, done) {

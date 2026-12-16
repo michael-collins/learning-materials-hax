@@ -180,7 +180,7 @@ const kindOf = (el) => (el.localName === "p" ? "paragraph" : /^h[1-6]$/.test(el.
  * nothing the section draws can be selected as text.
  *
  * - hidden-from-readers (hiddenFromReaders): readers get nothing (and
- *   theme/theme.css hides it before it loads); while editing it's a strip
+ *   page-styles.js hides it before it loads); while editing it's a strip
  *   saying so, which opens while it (or something in it) is selected.
  * - Editing begins (HAX's editModeChanged): its old markup is upgraded
  *   (cs-normalize.js), with an empty heading to type into; saving leaves an

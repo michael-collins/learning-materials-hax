@@ -4,6 +4,11 @@
  * shows our `oer:` page types as blank (saving that field could clear a
  * page's type). The strip reads "Page details".
  *
+ * HAX 26.12's first-time tip about its band ("Page details are showing",
+ * over the first block every time the editor opened, since only its Got it
+ * remembers) is for the band our skin replaces: it's marked seen here, in
+ * HAX's own preference, so it never opens (editor-skin.js hides it too).
+ *
  * While the page is being edited, the page-break's attributes are what the
  * next content save writes back to the page, so after Page details saves we
  * copy the new type and description onto it.
@@ -11,8 +16,11 @@
 import { store } from "@haxtheweb/haxcms-elements/lib/core/haxcms-site-store.js";
 import { autorun } from "@haxtheweb/haxcms-elements/lib/core/HAXCMSLitElementTheme.js";
 import { pageDetails } from "../types/oer-page-details.js";
+import { readPreference, writePreference } from "@haxtheweb/utils/lib/user-preferences.js";
 
 const LABEL = "Page details";
+// page-break/lib/page-break-band.js, HAX 26.12
+const INTRO = "page-break.pageDetailsIntro";
 
 const pageBreakIn = (e) => e.composedPath().find((n) => n?.localName === "page-break" && n.closest?.("hax-body"));
 
@@ -40,6 +48,11 @@ let installed = false;
 export function installPageBreakDetails() {
   if (installed) return;
   installed = true;
+  try {
+    if (readPreference(INTRO, false) !== true) writePreference(INTRO, true);
+  } catch {
+    // no such preference (another HAX): its tip is hidden all the same
+  }
   const win = globalThis;
   // keep HAX from selecting the page-break (that opens its stock form)
   const swallow = (e) => {

@@ -3,7 +3,9 @@
 // and theme skins switch on only when custom-oer-docs-theme connects (see
 // installEditorChrome); blocks register everywhere, since content that uses
 // them must keep working under any theme.
-// first: it takes over the loading screen while the rest starts
+// first: the page-level styles (the loading screen's among them), then the
+// loader, which takes over the loading screen while the rest starts
+import "./page-styles.js";
 import "./loader/site-loader.js";
 import "./editor/index.js";
 import "./layout-breakpoints.js";

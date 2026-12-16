@@ -134,6 +134,15 @@ export function normalizedHtml(html) {
       continue;
     }
     const skip = unsaved(el.localName);
+    // HAX 26.12's text toolbar names the field being typed in for screen
+    // readers ("Paragraph, editing"), and takes it out again on save
+    // (rich-text-editor-toolbar.js setEditingName; haxcms-elements
+    // lib/core/utils/editor-artifacts.js): an aria-label of the page's own
+    // has no data-rte-editing-name beside it, and stays
+    if (el.hasAttribute("data-rte-editing-name")) {
+      el.removeAttribute("data-rte-editing-name");
+      el.removeAttribute("aria-label");
+    }
     for (const a of [...el.attributes]) {
       if (a.name.startsWith("data-hax-") || a.name === "contenteditable" || a.name === "draggable" || a.name === "element-visible" || skip.includes(a.name)) el.removeAttribute(a.name);
     }

@@ -20,6 +20,27 @@ const FIELD_BUTTON_HOSTS = new Set(["hax-upload-field", "simple-fields-upload", 
 const FIELD_BUTTON_LABELS = { "Expand All": "Expand all", "Collapse All": "Collapse all", "Add Item": "Add item" };
 
 export function installUxTweaks() {
+  // HAX 26.12's in-place editing (haxcms-elements/lib/core/micros/
+  // haxcms-in-place.js) wraps the page title, site title, tags and media
+  // banner for signed-in readers: a dashed box on hover, a pencil over the
+  // title's end, double-click to change an icon or image, drop an image on
+  // it. Here a page's title and details change in Page details, so under
+  // this theme it's never available (_updateAvailable, which follows the
+  // store, decides it), and it draws just the text it wraps.
+  onDefined("haxcms-in-place", (Cls) => {
+    const proto = Cls.prototype;
+    const update = proto._updateAvailable;
+    if (typeof update !== "function" || proto.__oerOff) return;
+    proto.__oerOff = true;
+    proto._updateAvailable = function (...args) {
+      update.apply(this, args);
+      if (this.available && globalThis.document.querySelector("custom-oer-docs-theme")) {
+        if (this.open) this._close?.(false);
+        this.available = false;
+      }
+    };
+    for (const el of globalThis.document.querySelectorAll("custom-oer-docs-theme haxcms-in-place, custom-oer-docs-theme * haxcms-in-place")) el._updateAvailable();
+  });
   // Text formatting toolbar: stock collapses every formatting control into a
   // "more" (⋮) button. SimpleToolbar supports alwaysExpanded; force it on at
   // the class level (instances are created lazily inside hax-body, so

@@ -1,7 +1,9 @@
 /**
  * Fixes to HAX's editor, made from the theme: HAX's own files are never
- * edited. Each wraps (or relies on) a method of HAX 26.8.1 and is pinned to
- * it: pinned() checks the method is there and its source still holds a
+ * edited. Each wraps (or relies on) a method of HAX 26.12.0 (they were
+ * written for 26.8.1; on 26.12.0 the keys fix has a new marker, the picker
+ * fix stands aside, and the rest found their markers unchanged) and is
+ * pinned to it: pinned() checks the method is there and its source still holds a
  * marker from that version, and otherwise leaves the fix off with one
  * console warning naming it, so a HAX update can't run a fix against code
  * it wasn't written for. Each names the lines of HAX's source it relies on
@@ -114,7 +116,7 @@ const warned = new Set();
  * has changed), and the file to check it in (spec.file, which defaults to
  * this one). Returns false.
  */
-export function fixOff({ fix, owner, method, file = "editor/hax-fixes.js" }, why = `${owner} ${method}() isn't HAX 26.8.1's any more`) {
+export function fixOff({ fix, owner, method, file = "editor/hax-fixes.js" }, why = `${owner} ${method}() isn't HAX 26.12.0's any more`) {
   if (!warned.has(fix)) {
     warned.add(fix);
     console.warn(`Editor fix off: ${fix}. ${why}; check the fix in ${file} against it.`);
@@ -130,7 +132,7 @@ function haxOwn(fn) {
 
 /**
  * Whether target[method] (owner names it: "hax-body") is still HAX
- * 26.8.1's: there, and its source holding marker (a property name or a
+ * 26.12.0's: there, and its source holding marker (a property name or a
  * string, which survive HAX's minified build). If not, warns once that the
  * fix is off (see fixOff).
  */
@@ -373,7 +375,10 @@ export function installHaxFixes() {
     const at = (method, marker, fix) => ({ fix, owner: "hax-body", target: proto, method, marker });
 
     for (const [method, marker] of [
-      ["_onKeyDown", "RICH-TEXT-EDITOR-PROMPT"],
+      // 26.12 moved 26.8.1's own check on where focus is into
+      // _isFocusOutsideEditingContext (hax-body.js), unchanged but for the
+      // tray: keys from a block's controls or our toolbar still get in
+      ["_onKeyDown", "_isFocusOutsideEditingContext"],
       ["_onKeyUp", "timesClicked"],
     ]) {
       pinned(
@@ -489,6 +494,9 @@ export function installHaxFixes() {
 
   for (const tag of ["rich-text-editor-emoji-picker", "rich-text-editor-symbol-picker"]) {
     onDefined(tag, (Picker) => {
+      // HAX 26.12's are buttons that open HAX's search instead (no value
+      // to empty): nothing to fix
+      if (!("_pickerChange" in Picker.prototype)) return;
       pinned(
         { fix: `a picker emptied isn't a pick (${tag})`, owner: tag, target: Picker.prototype, method: "_pickerChange", marker: "commandVal" },
         (original) =>

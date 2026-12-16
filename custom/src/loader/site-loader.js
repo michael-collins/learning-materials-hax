@@ -3,8 +3,8 @@
  * soon as the first page's content arrives, which cut the building figure
  * off part-way. From here:
  *  - the figure is drawn in the page, in the site's light/dark choice (as
- *    an image it could only follow the system's), starting from the empty
- *    plate theme/theme.css shows until now;
+ *    an image it could only follow the system's), in place of HAX's own
+ *    figure, which page-styles.js hides;
  *  - once HAX says the page is ready, the figure gets to its built page as
  *    loader-settings.js says (by default, playing the rest faster), looping
  *    meanwhile on slow loads, then the screen dissolves into the site,
