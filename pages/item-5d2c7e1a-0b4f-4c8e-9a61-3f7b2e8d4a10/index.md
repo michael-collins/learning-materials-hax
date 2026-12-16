@@ -1,4 +1,4 @@
-Digital Arts OER serves open educational resources for digital arts courses in the Penn State School of Visual Arts including lessons, lectures, tutorials, exercises, projects and more, free to read, use and adapt under open licenses.
+The Digital Arts OER platform serves open educational resources for digital arts courses in the Penn State School of Visual Arts including lessons, lectures, tutorials, exercises, projects and more. Resources are free to read, use, and adapt under their respective rights and licenses.
 
 The materials come from courses in the [Digital Arts and Media Design (B.Des.)](programs/dart) and [Digital Multimedia Design (B.Des.)](programs/dmd) programs, among them DART 203, DART 303, DMD 100, DMD 300 and DMD 400. Instructors can link to them or embed them in a course, students can read them on their own, and anyone can adapt them for their own teaching, as each page's licence allows.
 
