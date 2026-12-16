@@ -3,7 +3,7 @@
 # folder Apache serves for oer.dmd.psu.edu. Run it on the server.
 #
 #   ./deploy-release.sh /path/to/OER                         the latest release
-#   ./deploy-release.sh /path/to/OER site-2026-12-15-1630    a given one (to go back)
+#   ./deploy-release.sh /path/to/OER site-2026-12-15-163012  a given one (to go back)
 #
 # Get it once on the server:
 #   curl -fsSLo ~/deploy-release.sh https://raw.githubusercontent.com/michael-collins/learning-materials-hax/main/scripts/deploy-release.sh && chmod +x ~/deploy-release.sh

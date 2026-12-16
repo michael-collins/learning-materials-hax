@@ -54,7 +54,7 @@ jobs:
       # off folder listings (deploy-release.sh removes it if Apache refuses it)
       - name: Apache settings and the deploy marker
         run: |
-          TAG="site-$(date -u +%Y-%m-%d-%H%M)"
+          TAG="site-$(date -u +%Y-%m-%d-%H%M%S)"
           echo "TAG=$TAG" >> "$GITHUB_ENV"
           cd "$RUNNER_TEMP/site"
           rm -f .nojekyll
